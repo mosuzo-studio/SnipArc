@@ -4,6 +4,8 @@ export const LATEST_RELEASE_API = 'https://api.github.com/repos/mosuzo-studio/Sn
 export const RELEASES_URL = PUBLIC_RELEASES_URL;
 export const LATEST_RELEASE_URL = `${RELEASES_URL}/latest`;
 const DOWNLOAD_PREFIX = `${RELEASES_URL}/download/`;
+// The first public Universal DMG, used when the latest release cannot supply one.
+export const VERIFIED_MAC_DOWNLOAD_URL = `${DOWNLOAD_PREFIX}v8.4.0/SnipArc-8.4.0-macos-universal.dmg`;
 
 interface GitHubRelease {
   tag_name?: string;

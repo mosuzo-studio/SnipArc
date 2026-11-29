@@ -67,6 +67,16 @@ const { tag, urls, mac } = await getReleaseDownloads();
             }
           </p>
         </div>
+        <div>
+          <h3>{zh ? '平台功能' : 'Platform features'}</h3>
+          <p>
+            {
+              zh
+                ? 'macOS 版支持区域和窗口截图、标注、贴图与离线 OCR。v8.4.0 的长截图、录屏和 GIF 录制可在 Windows 版使用。'
+                : 'On macOS, you can capture a region or window, annotate, pin, and use offline OCR. Scrolling capture, screen recording, and GIF recording are available on Windows in v8.4.0.'
+            }
+          </p>
+        </div>
       </div>
     </article>
   </div>

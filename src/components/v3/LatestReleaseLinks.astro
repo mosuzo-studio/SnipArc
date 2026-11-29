@@ -1,5 +1,5 @@
 <script>
-  import { LATEST_RELEASE_API, LATEST_RELEASE_URL, RELEASES_URL, readReleaseAssets } from '~/utils/release-assets';
+  import { LATEST_RELEASE_API, LATEST_RELEASE_URL, readReleaseAssets } from '~/utils/release-assets';
 
   let latestRelease: Promise<ReturnType<typeof readReleaseAssets>> | undefined;
 
@@ -23,9 +23,7 @@
     for (const button of document.querySelectorAll<HTMLAnchorElement>('[data-release-asset]')) {
       const kind = button.dataset.releaseAsset;
       if (kind === 'mac') {
-        button.href = assets.mac ?? RELEASES_URL;
-        const label = assets.mac ? button.dataset.downloadLabel : button.dataset.fallbackLabel;
-        if (label) button.textContent = label;
+        if (assets.mac) button.href = assets.mac;
       } else if (kind === 'setup' || kind === 'portable') {
         button.href = assets[kind] ?? LATEST_RELEASE_URL;
       }
