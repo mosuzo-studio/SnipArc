@@ -1,6 +1,7 @@
 ---
 import LatestReleaseLinks from './LatestReleaseLinks.astro';
 import MacDownloadLink from './MacDownloadLink.astro';
+import { QUARK_DOWNLOAD_URL } from '~/data/sniparc-distribution';
 import { localizedPath, type Lang } from '~/i18n/utils';
 import { getReleaseDownloads } from '~/utils/download';
 import { LATEST_RELEASE_URL } from '~/utils/release-assets';
@@ -81,6 +82,9 @@ const { tag, urls, mac } = await getReleaseDownloads();
     </article>
   </div>
   <div class="sx-download-note">
+    <a class="sx-text-link" href={QUARK_DOWNLOAD_URL}>
+      {zh ? '夸克网盘备用下载' : 'Quark Drive (alternative download)'} <span aria-hidden="true">↗</span>
+    </a>
     <a class="sx-text-link" href={localizedPath(lang, '/guide')}
       >{zh ? '查看快速开始' : 'Read the quick start'} <span aria-hidden="true">↗</span></a
     >

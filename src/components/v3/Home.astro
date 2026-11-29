@@ -1,6 +1,7 @@
 ---
 import LatestReleaseLinks from './LatestReleaseLinks.astro';
 import MacDownloadLink from './MacDownloadLink.astro';
+import { QUARK_DOWNLOAD_URL } from '~/data/sniparc-distribution';
 import QqGroup from '../QqGroup.astro';
 import { getImage } from 'astro:assets';
 import { localizedPath } from '~/i18n/utils';
@@ -166,6 +167,7 @@ const shotData = JSON.stringify({
             <span>{zh ? 'macOS 15.0+（Intel 与 Apple Silicon）' : 'macOS 15.0+ (Intel & Apple Silicon)'}</span>
           </p>
           <div class="hero-release-links">
+            <a href={QUARK_DOWNLOAD_URL}>{zh ? '夸克网盘备用下载' : 'Quark Drive (alternative download)'}</a>
             <a href={l('/changelog')}>{zh ? '更新日志' : 'Changelog'}</a>
             <QqGroup />
           </div>
