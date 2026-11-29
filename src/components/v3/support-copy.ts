@@ -21,9 +21,9 @@ export function getSupportCopy(lang: string) {
             a: '截图、标注与复制使用本机功能。文字提取需要对应的本地识别资源；图片翻译是否联网取决于所选服务，使用前请查看软件中的服务设置。',
           },
           {
-            id: 'portable',
-            q: 'Windows 安装版和便携版有什么区别？',
-            a: '安装版通过安装向导设置软件；便携版解压后运行 SnipArc.exe。它们描述的是分发方式，不能据此推断功能或授权差异。',
+            id: 'platform-features',
+            q: 'Windows 版和 macOS 版有哪些功能差异？',
+            a: '两版都支持区域与窗口截图、标注、贴图和离线 OCR。v8.4.0 的长截图、录屏与 GIF 录制可在 Windows 版使用。',
           },
           {
             id: 'feedback',
@@ -48,9 +48,9 @@ export function getSupportCopy(lang: string) {
             a: 'Capture, annotation, and copying use local functionality. Text extraction requires the corresponding local recognition resources. Image translation may connect to a service, depending on your selected provider; check the service settings before use.',
           },
           {
-            id: 'portable',
-            q: 'What is the difference between the Windows installer and portable package?',
-            a: 'An installer sets up the app through a wizard. A portable package is extracted before running SnipArc.exe. These are distribution formats, rather than a statement about features or licensing.',
+            id: 'platform-features',
+            q: 'How do the Windows and macOS versions differ?',
+            a: 'Both support region and window capture, annotation, Pin to Desktop, and offline OCR. In v8.4.0, scrolling capture, screen recording, and GIF recording are available on Windows.',
           },
           {
             id: 'feedback',
