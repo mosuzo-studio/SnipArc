@@ -9,7 +9,7 @@ site:
 # Default SEO metadata
 metadata:
   title:
-    default: SnipArc — Fast, local-first screenshots and annotation for Windows
+    default: SnipArc — Screenshots and annotation for Windows and macOS
     template: '%s — SnipArc'
   description: 'SnipArc is a native Windows capture tool for region screenshots, annotation, clipboard workflow, global hotkeys, and on-device AI for OCR, cutout, and object erase.'
   robots:

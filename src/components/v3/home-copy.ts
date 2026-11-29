@@ -10,27 +10,27 @@ export function getHomeCopy(lang: string): V3Copy {
     ...base,
     hero: {
       ...base.hero,
-      announce: zh ? '为 Windows 打造的截图工具' : 'Screen capture, made for Windows',
+      announce: zh ? '适用于 Windows 与 macOS' : 'For Windows and macOS',
       h1: zh
         ? [[{ text: '截下所见，' }], [{ text: '把想法说清楚。', hl: true }]]
         : [[{ text: 'Capture a moment.' }], [{ text: 'Make your point.', hl: true }]],
       sub: zh
-        ? '框选、标注、复制，让一张截图清楚传达你的想法。需要时，还能贴图对照、录制操作或提取图片中的文字。'
-        : 'Select, annotate, and copy. Turn what’s on your screen into something worth sharing—with pinned references, recording, and text extraction when you need them.',
-      primary: zh ? '下载 Windows 版' : 'Download for Windows',
+        ? '框选、标注、复制，让一张截图清楚传达你的想法。需要时，还能贴图对照或提取图片中的文字。'
+        : 'Select, annotate, and copy. Pin a screenshot for reference or extract text from it when you need to.',
+      primary: zh ? '下载 SnipArc' : 'Download SnipArc',
       secondary: zh ? '探索功能' : 'Explore the features',
-      metaStrong: 'Windows',
-      metaRest: zh ? '安装版与便携版' : 'Installer and portable editions',
+      metaStrong: 'Windows · macOS',
+      metaRest: zh ? 'EXE、7z 与 DMG' : 'EXE, 7z, and DMG',
       modes: [
         {
           key: 'capture',
           label: zh ? '截图与标注' : 'Capture',
-          caption: zh ? '真实 SnipArc 界面 · 选区与标注工具栏' : 'Actual SnipArc capture interface · Chinese UI shown',
+          caption: zh ? 'Windows 实际界面 · 选区与标注工具栏' : 'Windows capture interface · Chinese UI shown',
         },
         {
           key: 'ai',
           label: zh ? '文字提取' : 'Extract text',
-          caption: zh ? '真实 SnipArc 界面 · 识别图片中的文字' : 'Actual SnipArc text extraction · Chinese UI shown',
+          caption: zh ? 'Windows 实际界面 · 识别图片中的文字' : 'Windows text extraction · Chinese UI shown',
         },
       ],
     },
@@ -38,13 +38,13 @@ export function getHomeCopy(lang: string): V3Copy {
       ? [
           { value: '截图', label: '框选与标注' },
           { value: '贴图', label: '随手对照' },
-          { value: '录屏', label: '分享操作过程' },
+          { value: '录屏', label: 'Windows 版' },
           { value: 'OCR', label: '提取图片文字' },
         ]
       : [
           { value: 'Capture', label: 'and annotate' },
           { value: 'Pin', label: 'a reference' },
-          { value: 'Record', label: 'a walkthrough' },
+          { value: 'Record', label: 'on Windows' },
           { value: 'OCR', label: 'to extract text' },
         ],
     modesSection: {
@@ -74,7 +74,7 @@ export function getHomeCopy(lang: string): V3Copy {
             {
               icon: 'record',
               title: '把过程演示出来',
-              one: '需要解释连续步骤时，用录制呈现操作。',
+              one: '在 Windows 上录屏，呈现连续操作步骤。',
               steps: ['确定要展示的区域', '录制一次操作过程', '按当前版本支持的格式保存'],
               bestFor: '操作指引、问题复现',
             },
@@ -101,7 +101,7 @@ export function getHomeCopy(lang: string): V3Copy {
             {
               icon: 'record',
               title: 'Show the steps',
-              one: 'Use a recording when the sequence of actions tells the story.',
+              one: 'Record a walkthrough on Windows to show a sequence of actions.',
               steps: ['Choose the area to show', 'Record the workflow', 'Save in a format supported by your version'],
               bestFor: 'Walkthroughs and reproducing issues',
             },
@@ -164,9 +164,9 @@ export function getHomeCopy(lang: string): V3Copy {
       ...base.cta,
       eyebrow: zh ? '开始使用 SnipArc' : 'YOUR NEXT SCREENSHOT',
       title: zh ? '让下一张截图，更有用。' : 'Make your next screenshot count.',
-      lead: zh ? '选择适合你的 Windows 版本，开始截图。' : 'Choose the Windows edition that fits your workflow.',
-      primary: zh ? '下载 Windows 版' : 'Download for Windows',
-      note: zh ? '也可以选择免安装的便携版' : 'Prefer no installation? Choose the portable edition.',
+      lead: zh ? '选择 Windows 安装版、Windows 便携版或 macOS 通用安装包。' : 'Choose a Windows installer, Windows portable package, or macOS Universal DMG.',
+      primary: zh ? '下载 SnipArc' : 'Download SnipArc',
+      note: '',
     },
   };
   return { ...result, features: result.features.filter((feature) => feature.image !== 'capture') };

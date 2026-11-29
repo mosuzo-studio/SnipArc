@@ -1,0 +1,21 @@
+---
+import { RELEASES_URL } from '~/utils/release-assets';
+
+interface Props {
+  url: string | null;
+  zh: boolean;
+  class: string;
+}
+
+const { url, zh, class: className } = Astro.props;
+const downloadLabel = zh ? '下载 macOS 通用安装包（DMG）' : 'Download macOS Universal DMG';
+const fallbackLabel = zh ? '在 GitHub 查找 macOS 版' : 'Find macOS downloads on GitHub';
+---
+
+<a
+  class={className}
+  href={url ?? RELEASES_URL}
+  data-release-asset="mac"
+  data-download-label={downloadLabel}
+  data-fallback-label={fallbackLabel}
+>{url ? downloadLabel : fallbackLabel}</a>

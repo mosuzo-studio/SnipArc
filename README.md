@@ -6,12 +6,12 @@
 
 <p align="center">
   <strong>Capture precisely. Explain clearly. Keep work moving.</strong><br/>
-  Screenshot · Scrolling capture · Pin to Desktop · Recording & GIF · Offline OCR · AI cutout & eraser
+  Screenshot · Annotation · Pin to Desktop · Offline OCR
 </p>
 
 <p align="center">
-  A Windows capture app: grab it fast, mark it up fast, keep it close;<br/>
-  copy at once, or annotate right away.
+  A screenshot and annotation tool for Windows and macOS.<br/>
+  Capture, annotate, copy, or pin an image for reference.
 </p>
 
 <p align="center">
@@ -22,6 +22,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/platform-Windows_10%2F11%2B-748aa0?logo=windows&logoColor=white" alt="Windows 10/11+" />
+  <img src="https://img.shields.io/badge/platform-macOS_15%2B-748aa0?logo=apple&logoColor=white" alt="macOS 15 or later" />
   <img src="https://img.shields.io/badge/languages-15-55a868" alt="15 interface languages" />
 </p>
 
@@ -46,7 +47,7 @@
 <br/>
 
 <p align="center">
-  <strong>Download SnipArc</strong> · Windows 10 / 11 (64-bit)
+  <a href="https://sniparc.mosuzo.com/download"><strong>Download SnipArc</strong></a> · Windows and macOS
 </p>
 
 <p align="center">
@@ -285,9 +286,12 @@ SnipArc; SnipArc AI; Mosuzo Studio; screenshot tool; scrolling capture; long scr
   </a>
 </p>
 
-> **Requirements:** Windows 10 / 11 (64-bit).
->
-> **Editions:** Standard and Lite — see the [edition comparison](https://sniparc.mosuzo.com/versions).
+| Platform | Requirements | Packages |
+| --- | --- | --- |
+| Windows | Windows 10 / 11 (x64) | Installer (EXE) and portable (7z) |
+| macOS | macOS 15.0 or later, Intel and Apple Silicon | Universal DMG, starting with v8.4.0 |
+
+The feature screenshots were captured on Windows. For macOS features and platform differences, see the [v8.4.0 changelog](https://sniparc.mosuzo.com/changelog#v840--sniparc-for-macos).
 
 <br/>
 
@@ -329,7 +333,7 @@ If SnipArc makes your work easier, support us on Ko-fi — we also share develop
     <img src="src/assets/images/readme/mosuzo-studio-logo.svg" width="24" align="middle" alt="Mosuzo Studio logo" />
   </a>
   <strong>Mosuzo Studio</strong> · © 2026 All rights reserved<br/>
-  Built for Windows, making screenshots, visual explanations and desktop references faster.
+  Screenshots, visual explanations, and desktop references on Windows and macOS.
 </p>
 
 <p align="center">

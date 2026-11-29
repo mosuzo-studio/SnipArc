@@ -1,5 +1,6 @@
 ---
 import LatestReleaseLinks from './LatestReleaseLinks.astro';
+import MacDownloadLink from './MacDownloadLink.astro';
 import QqGroup from '../QqGroup.astro';
 import { getImage } from 'astro:assets';
 import { localizedPath } from '~/i18n/utils';
@@ -46,7 +47,7 @@ const zh = lang === 'zh-cn';
 const storeAvailable = !STORE_URL.includes('TBD_');
 const l = (path: string) => localizedPath(lang, path);
 
-const { urls: downloadUrls, tag: releaseTag } = await getReleaseDownloads();
+const { urls: downloadUrls, tag: releaseTag, mac } = await getReleaseDownloads();
 /* null when the lookup failed and nothing is cached; the slot then stays out. */
 const downloadTotal = await getTotalDownloads();
 const downloadTotalText = downloadTotal === null ? null : new Intl.NumberFormat(lang).format(downloadTotal);
@@ -152,15 +153,17 @@ const shotData = JSON.stringify({
               >
                 <path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5" />
               </svg>
-              {zh ? '安装版（EXE）' : 'Installer (EXE)'}
+              {zh ? 'Windows 安装版（EXE）' : 'Windows installer (EXE)'}
             </a>
             <a class="v3-btn v3-btn-sub" href={downloadUrls.portable} data-release-asset="portable">
-              {zh ? '便携版（7z）' : 'Portable (7z)'}
+              {zh ? 'Windows 便携版（7z）' : 'Windows portable (7z)'}
             </a>
+            <MacDownloadLink url={mac} zh={zh} class="v3-btn v3-btn-sub" />
           </div>
           <p class="hero-release-meta">
             <span data-release-version>{releaseTag}</span>
-            <span>Windows 10 / 11 · x64</span>
+            <span>Windows 10 / 11 (x64)</span>
+            <span>{zh ? 'macOS 15.0+（Intel 与 Apple Silicon）' : 'macOS 15.0+ (Intel & Apple Silicon)'}</span>
           </p>
           <div class="hero-release-links">
             <a href={l('/changelog')}>{zh ? '更新日志' : 'Changelog'}</a>
@@ -548,15 +551,11 @@ const shotData = JSON.stringify({
           </>
           <div class="v3-cta">
             <>
-              <a class="v3-btn v3-btn-main" href={downloadUrl} data-release-asset="setup">
+              <a class="v3-btn v3-btn-main" href={l('/download')}>
                 {c.cta.primary}
-              </a>
-              <a class="sx-text-link" href={l('/download#sx-format-title')}>
-                {zh ? '其他下载方式' : 'Other download options'} <span aria-hidden="true">↗</span>
               </a>
             </>
           </div>
-          <p class="v3-other">{c.cta.note}</p>
         </div>
       </div>
     </section>

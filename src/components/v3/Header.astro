@@ -14,7 +14,7 @@ export interface Props {
 const { lang, downloadUrl } = Astro.props;
 const c = getV3Copy(lang);
 const refreshed = lang === 'en' || lang === 'zh-cn';
-const downloadLabel = refreshed ? (lang === 'zh-cn' ? '下载 Windows 版' : 'Download for Windows') : c.nav.cta;
+const downloadLabel = refreshed ? (lang === 'zh-cn' ? '下载 SnipArc' : 'Download SnipArc') : c.nav.cta;
 const l = (path: string) => localizedPagePath(lang, path);
 const navItems = refreshed
   ? [

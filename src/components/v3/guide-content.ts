@@ -30,11 +30,11 @@ export function getGuideContent(lang: string) {
       ? [
           {
             title: '运行 SnipArc',
-            text: '便携版需要先完整解压，再运行 SnipArc.exe。程序运行后会提供托盘入口；具体安装包与系统要求以对应版本说明为准。',
+            text: 'Windows 安装版按向导完成安装，便携版需解压后运行 SnipArc.exe。在 macOS 上打开 DMG，把 SnipArc 和 ImagePerch 拖到「应用程序」，然后启动 SnipArc。',
           },
           {
             title: '按 F1，框选需要的内容',
-            text: 'F1 是默认截图快捷键。拖动选出区域，检查边界是否包含需要说明的内容。若已自定义快捷键，请使用设置中的按键。',
+            text: 'F1 是默认截图快捷键。若 Mac 将 F1 用作亮度键，试按 Fn+F1，或从菜单栏选择「截图」。首次启动截图时，按 macOS 提示授权，再拖出选区。',
           },
           {
             title: '用标注突出重点',
@@ -42,7 +42,7 @@ export function getGuideContent(lang: string) {
           },
           {
             title: '复制或保存',
-            text: '普通截图状态下，按 Ctrl+C 复制截图，或按 Ctrl+S 选择保存位置。文字输入或 OCR 状态可能改变复制对象，请留意当前工具。',
+            text: '在选区工具栏点击「复制」或「保存」。文字输入或 OCR 状态下，请留意当前工具的复制对象。',
           },
           {
             title: '需要对照时，试试贴图',
@@ -52,11 +52,11 @@ export function getGuideContent(lang: string) {
       : [
           {
             title: 'Run SnipArc',
-            text: 'For a portable build, extract the complete package before running SnipArc.exe. The running app provides a tray entry. Check the release information for package availability and system requirements.',
+            text: 'On Windows, follow the setup wizard or extract the portable package and run SnipArc.exe. On macOS, open the DMG, drag SnipArc and ImagePerch to Applications, then launch SnipArc.',
           },
           {
             title: 'Press F1 and select a region',
-            text: 'F1 is the default capture shortcut. Drag to select an area and check that its boundaries include what you want to explain. Use your configured shortcut if you changed it.',
+            text: 'F1 is the default capture shortcut. If your Mac uses F1 for brightness, press Fn+F1 or choose Screenshot from the menu bar. Grant screen capture permission when prompted, then drag to select an area.',
           },
           {
             title: 'Mark the important detail',
@@ -64,7 +64,7 @@ export function getGuideContent(lang: string) {
           },
           {
             title: 'Copy or save',
-            text: 'During a normal capture, press Ctrl+C to copy the image, or Ctrl+S to choose a save location. Text editing and OCR can change what gets copied; check the active tool.',
+            text: 'Select Copy or Save in the selection toolbar. Text editing and OCR can change what gets copied, so check the active tool.',
           },
           {
             title: 'Keep a reference close',
@@ -140,7 +140,7 @@ export function getGuideContent(lang: string) {
             title: '程序无法启动',
             checks: [
               '确认已完整解压便携包，不要只运行压缩包里的 EXE。',
-              '保留同目录的组件与资源，核对该版本要求的 Windows 环境。',
+              '在 macOS 上将 SnipArc 和 ImagePerch 拖到「应用程序」，然后从该目录启动。',
               '如果有错误提示，记录完整信息与软件版本；不要反复覆盖个人配置。',
             ],
           },
@@ -148,7 +148,7 @@ export function getGuideContent(lang: string) {
             id: 'hotkey',
             title: '按快捷键没有反应',
             checks: [
-              '先确认 SnipArc 已运行，再尝试从托盘入口开始截图。',
+              '先从 Windows 托盘或 macOS 菜单栏尝试截图。在 Mac 上也可试按 Fn+F1。',
               '检查设置中的当前按键及注册状态，留意是否与其他截图工具冲突。',
               '可调整冲突按键后重试；提交反馈时说明托盘入口是否可用。',
             ],
@@ -157,7 +157,7 @@ export function getGuideContent(lang: string) {
             id: 'capture',
             title: '截图内容黑屏、错位或不完整',
             checks: [
-              '比较普通桌面与目标窗口，确认是否只有特定应用出现问题。',
+              '在 macOS 上，先到「系统设置 → 隐私与安全性 → 录屏与系统录音」检查 SnipArc 的授权。',
               '记录显示器数量、分辨率与缩放比例，并尝试在单个屏幕上复现。',
               '部分窗口可能限制捕获；不要为了截图关闭系统安全保护。',
             ],
@@ -173,7 +173,7 @@ export function getGuideContent(lang: string) {
           },
           {
             id: 'recording',
-            title: '录制无法开始或保存失败',
+            title: 'Windows 录制无法开始或保存失败',
             checks: [
               '检查是否已经选择录制区域，以及当前录制状态。',
               '确认保存位置可写且磁盘有空间，先录制一小段中性测试内容。',
@@ -187,7 +187,7 @@ export function getGuideContent(lang: string) {
             title: 'The app will not start',
             checks: [
               'Extract the complete portable package instead of running the EXE inside an archive.',
-              'Keep companion components and resources together. Check the release requirements for your Windows environment.',
+              'On macOS, drag SnipArc and ImagePerch to Applications, then launch SnipArc from that folder.',
               'Record the complete error and app version. Avoid repeatedly overwriting your personal configuration.',
             ],
           },
@@ -195,7 +195,7 @@ export function getGuideContent(lang: string) {
             id: 'hotkey',
             title: 'The capture shortcut does nothing',
             checks: [
-              'Confirm SnipArc is running, then try starting capture from its tray entry.',
+              'Start a capture from the Windows tray or the macOS menu bar. On a Mac, you can also try Fn+F1.',
               'Check the configured key and its registration status. Look for conflicts with other capture tools.',
               'Try a different binding if there is a conflict. Note whether tray capture works when reporting the issue.',
             ],
@@ -204,7 +204,7 @@ export function getGuideContent(lang: string) {
             id: 'capture',
             title: 'A capture is black, offset, or incomplete',
             checks: [
-              'Compare your desktop with the affected window to see whether the issue is limited to one app.',
+              'On macOS, check whether SnipArc has access in System Settings → Privacy & Security → Screen & System Audio Recording.',
               'Record the number of monitors, resolution, and display scaling. Try reproducing it on one screen.',
               'Some windows restrict capture. Do not disable system security protections to work around it.',
             ],
@@ -220,7 +220,7 @@ export function getGuideContent(lang: string) {
           },
           {
             id: 'recording',
-            title: 'Recording cannot start or save',
+            title: 'Recording cannot start or save on Windows',
             checks: [
               'Check that you have selected a recording area and review the current recording state.',
               'Check that the output folder is writable and disk space is available. Try a short, neutral test recording.',

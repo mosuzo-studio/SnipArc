@@ -15,8 +15,8 @@ const zh = lang === 'zh-cn';
 const c = getV3Copy(lang);
 const blurb = homeRefresh
   ? lang === 'zh-cn'
-    ? '为 Windows 打造的截图与标注工具，让日常沟通更清楚。'
-    : 'Capture and annotation for Windows. Make everyday communication a little clearer.'
+    ? '适用于 Windows 与 macOS 的截图与标注工具。'
+    : 'Screenshot and annotation tool for Windows and macOS.'
   : c.footer.blurb;
 const l = (path: string, hash?: string) => `${localizedPagePath(lang, path)}${hash ? `#${hash}` : ''}`;
 type FooterLink = { text: string; path?: string; hash?: string; href?: string };
@@ -27,7 +27,7 @@ const cols: FooterCol[] = homeRefresh
         title: zh ? '产品' : 'Product',
         links: [
           { text: c.nav.features, path: '/', hash: 'features' },
-          { text: zh ? '下载 Windows 版' : 'Download for Windows', path: '/download' },
+          { text: zh ? '下载 SnipArc' : 'Download SnipArc', path: '/download' },
         ],
       },
       {
@@ -76,7 +76,7 @@ const cols: FooterCol[] = homeRefresh
     <div class="v3-footer-base">
       <span dir="ltr">{homeRefresh ? '© 2026 Mosuzo Studio' : c.footer.rights}</span>
       {c.footer.legal.map((link) => <a href={l(link.path)}>{link.text}</a>)}
-      <span class="v3-sp">{homeRefresh ? <span>Windows · Mosuzo Studio</span> : c.footer.system}</span>
+      <span class="v3-sp">{homeRefresh ? 'Windows · macOS' : c.footer.system}</span>
     </div>
   </div>
 </footer>

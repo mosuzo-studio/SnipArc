@@ -128,7 +128,7 @@ export interface V3Copy {
 
 export const v3Copy: Record<V3Lang, V3Copy> = {
   en: {
-    home: 'SnipArc — Fast, local-first screenshots and annotation for Windows',
+    home: 'SnipArc — Screenshots and annotation for Windows and macOS',
     nav: {
       features: 'Features',
       versions: 'Versions',
@@ -462,7 +462,7 @@ export const v3Copy: Record<V3Lang, V3Copy> = {
   },
 
   'zh-cn': {
-    home: 'SnipArc — 快速、本地优先的 Windows 截图与标注工具',
+    home: 'SnipArc — Windows 与 macOS 截图与标注工具',
     nav: {
       features: '功能',
       versions: '版本对比',

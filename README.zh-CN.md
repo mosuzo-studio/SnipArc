@@ -6,12 +6,12 @@
 
 <p align="center">
   <strong>精准截图，清晰表达，让工作持续向前。</strong><br/>
-  截图 · 长截图 · 贴图 · 录屏 & GIF · 离线 OCR · AI 抠图与擦图
+  截图 · 标注 · 贴图 · 离线 OCR
 </p>
 
 <p align="center">
-  Windows 上的截图工具：截得准、标得快、存得方便；<br/>
-  截完即复制，或立即标注。
+  适用于 Windows 与 macOS 的截图与标注工具。<br/>
+  截图、标注、复制，或贴到桌面随时对照。
 </p>
 
 <p align="center">
@@ -22,6 +22,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/platform-Windows_10%2F11%2B-748aa0?logo=windows&logoColor=white" alt="Windows 10/11+" />
+  <img src="https://img.shields.io/badge/platform-macOS_15%2B-748aa0?logo=apple&logoColor=white" alt="macOS 15 或更新版本" />
   <img src="https://img.shields.io/badge/languages-15-55a868" alt="支持 15 种界面语言" />
 </p>
 
@@ -46,7 +47,7 @@
 <br/>
 
 <p align="center">
-  <strong>下载 SnipArc</strong> · Windows 10 / 11（64 位）
+  <a href="https://sniparc.mosuzo.com/zh-cn/download"><strong>下载 SnipArc</strong></a> · Windows 与 macOS
 </p>
 
 <p align="center">
@@ -285,9 +286,12 @@ SnipArc；SnipArc AI；Mosuzo Studio；截图工具；长截图；滚动截图�
   </a>
 </p>
 
-> **系统要求：** Windows 10 / 11（64 位）。
->
-> **版本说明：** 基础版与标准版的功能差异见[版本对比](https://sniparc.mosuzo.com/zh-cn/versions)，以实际发布版本为准。
+| 平台 | 系统要求 | 安装包 |
+| --- | --- | --- |
+| Windows | Windows 10 / 11（x64） | 安装版（EXE）、便携版（7z） |
+| macOS | macOS 15.0 或更新版本，Intel 与 Apple Silicon | 通用安装包（DMG），自 v8.4.0 起支持 |
+
+本文的功能截图来自 Windows。macOS 版功能和平台差异见 [v8.4.0 更新说明](https://sniparc.mosuzo.com/zh-cn/changelog)。
 
 <br/>
 
@@ -329,7 +333,7 @@ SnipArc；SnipArc AI；Mosuzo Studio；截图工具；长截图；滚动截图�
     <img src="src/assets/images/readme/mosuzo-studio-logo.svg" width="24" align="middle" alt="Mosuzo Studio 标志" />
   </a>
   <strong>Mosuzo Studio</strong> · © 2026 保留所有权利<br/>
-  SnipArc 专为 Windows 打造，让截图、视觉表达与桌面参考更加高效。
+  在 Windows 与 macOS 上截图、标注和贴图。
 </p>
 
 <p align="center">

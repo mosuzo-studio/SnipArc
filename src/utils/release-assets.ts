@@ -1,5 +1,9 @@
-const DOWNLOAD_PREFIX = 'https://github.com/mosuzo-studio/SnipArc/releases/download/';
+import { PUBLIC_RELEASES_URL } from '../data/sniparc-distribution';
+
 export const LATEST_RELEASE_API = 'https://api.github.com/repos/mosuzo-studio/SnipArc/releases/latest';
+export const RELEASES_URL = PUBLIC_RELEASES_URL;
+export const LATEST_RELEASE_URL = `${RELEASES_URL}/latest`;
+const DOWNLOAD_PREFIX = `${RELEASES_URL}/download/`;
 
 interface GitHubRelease {
   tag_name?: string;
@@ -8,13 +12,18 @@ interface GitHubRelease {
 
 export function readReleaseAssets(release: GitHubRelease) {
   const tag = release.tag_name;
-  if (!tag || !/^v?\d+\.\d+\.\d+$/i.test(tag)) return { tag: null, setup: null, portable: null };
+  if (!tag || !/^v?\d+\.\d+\.\d+$/i.test(tag)) return { tag: null, setup: null, portable: null, mac: null };
   const version = tag.replace(/^v/i, '');
   const assetUrl = (suffix: string) => {
-    const name = `SnipArc-${version}-windows-x64-${suffix}`;
+    const name = `SnipArc-${version}-${suffix}`;
     const asset = release.assets?.find((asset) => asset.name === name);
     const expectedUrl = `${DOWNLOAD_PREFIX}${tag}/${name}`;
     return asset?.browser_download_url === expectedUrl ? expectedUrl : null;
   };
-  return { tag, setup: assetUrl('setup.exe'), portable: assetUrl('portable.7z') };
+  return {
+    tag,
+    setup: assetUrl('windows-x64-setup.exe'),
+    portable: assetUrl('windows-x64-portable.7z'),
+    mac: assetUrl('macos-universal.dmg'),
+  };
 }

@@ -7,13 +7,13 @@ export function getSupportCopy(lang: string) {
       ? [
           {
             id: 'windows',
-            q: '应该下载哪个 Windows 版本？',
-            a: '日常使用可优先选择发行页提供的安装包；希望解压后直接运行，可以选择便携包。具体格式与系统要求以对应版本的发行说明为准。',
+            q: '应该下载哪个安装包？',
+            a: 'Windows 10 / 11（x64）可选择安装版 EXE 或便携版 7z。macOS 15.0 或更新版本使用通用安装包（DMG），Intel 和 Apple Silicon 共用。',
           },
           {
             id: 'start',
             q: '如何开始截图？',
-            a: '运行 SnipArc 后，默认按 F1 开始截图。框选区域后，在工具栏中标注、复制或保存。若快捷键已被修改，请在软件设置中查看。',
+            a: '默认按 F1 截图。在 Mac 上也可以从菜单栏选择「截图」，并在首次截图时按提示授权。框选后可用工具栏标注、复制或保存。',
           },
           {
             id: 'offline',
@@ -22,25 +22,25 @@ export function getSupportCopy(lang: string) {
           },
           {
             id: 'portable',
-            q: '安装版和便携版有什么区别？',
+            q: 'Windows 安装版和便携版有什么区别？',
             a: '安装版通过安装向导设置软件；便携版解压后运行 SnipArc.exe。它们描述的是分发方式，不能据此推断功能或授权差异。',
           },
           {
             id: 'feedback',
             q: '遇到问题，应该提供什么信息？',
-            a: '请记录软件版本、Windows 版本和复现步骤，并在方便时附上截图。发送前请检查图片中是否包含个人信息。',
+            a: '请记录 SnipArc 版本、Windows 或 macOS 版本和复现步骤，并在方便时附上截图。发送前请检查图片中是否包含个人信息。',
           },
         ]
       : [
           {
             id: 'windows',
-            q: 'Which Windows download should I choose?',
-            a: 'For everyday use, choose an installer offered on the release page. Prefer to extract and run the app? Choose a portable package. Available formats and system requirements are listed with each release.',
+            q: 'Which download should I choose?',
+            a: 'On Windows 10 or 11 (x64), choose the installer EXE or the portable 7z. On macOS 15.0 or later, use the Universal DMG for both Intel and Apple Silicon Macs.',
           },
           {
             id: 'start',
             q: 'How do I take my first screenshot?',
-            a: 'Run SnipArc and press F1, the default capture shortcut. Select a region, then annotate, copy, or save from the toolbar. If you changed the shortcut, check the app’s settings.',
+            a: 'Press F1 to start a capture. On a Mac, you can also choose Screenshot from the menu bar and grant permission when prompted. Select a region, then annotate, copy, or save from the toolbar.',
           },
           {
             id: 'offline',
@@ -49,13 +49,13 @@ export function getSupportCopy(lang: string) {
           },
           {
             id: 'portable',
-            q: 'What is the difference between installer and portable?',
+            q: 'What is the difference between the Windows installer and portable package?',
             a: 'An installer sets up the app through a wizard. A portable package is extracted before running SnipArc.exe. These are distribution formats, rather than a statement about features or licensing.',
           },
           {
             id: 'feedback',
             q: 'What should I include in a bug report?',
-            a: 'Include your SnipArc version, Windows version, and steps to reproduce the problem. A screenshot can help, but check it for personal information before sharing.',
+            a: 'Include your SnipArc version, your Windows or macOS version, and steps to reproduce the problem. A screenshot can help, but check it for personal information before sharing.',
           },
         ],
   };

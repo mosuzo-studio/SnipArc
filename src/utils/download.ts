@@ -1,14 +1,12 @@
-import { LATEST_RELEASE_API, readReleaseAssets } from './release-assets';
+import { LATEST_RELEASE_API, LATEST_RELEASE_URL, RELEASES_URL, readReleaseAssets } from './release-assets';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 /** Releases list page — also the fallback target when resolution fails. */
-export const RELEASES_URL = 'https://github.com/mosuzo-studio/SnipArc/releases';
+export { RELEASES_URL };
 
 /** Microsoft Store listing for the app; hidden until a real listing exists. */
 export const STORE_URL = 'https://apps.microsoft.com/detail/TBD_SNIPARC_STORE_ID';
-
-const LATEST_RELEASE_URL = `${RELEASES_URL}/latest`;
 
 const FETCH_TIMEOUT_MS = 8000;
 
@@ -24,6 +22,8 @@ export interface ReleaseDownloads {
   version: string | null;
   /** Public asset URLs with a release page fallback. */
   urls: Record<AssetKind, string>;
+  /** Verified Universal DMG from the current public release. */
+  mac: string | null;
   /** Public download URLs for the Lite edition, same behaviour. */
   liteUrls: Record<AssetKind, string>;
   /** True when `urls` are verified direct asset links rather than the Releases page. */
@@ -34,6 +34,7 @@ const FALLBACK: ReleaseDownloads = {
   tag: null,
   version: null,
   urls: { setup: LATEST_RELEASE_URL, msi: RELEASES_URL, portable: LATEST_RELEASE_URL },
+  mac: null,
   liteUrls: { setup: RELEASES_URL, msi: RELEASES_URL, portable: RELEASES_URL },
   resolved: false,
 };
@@ -64,13 +65,14 @@ const resolveLatestRelease = async (): Promise<ReleaseDownloads> => {
   });
   if (!response.ok) throw new Error(`GitHub status ${response.status}`);
 
-  const { tag, setup, portable } = readReleaseAssets(await response.json());
+  const { tag, setup, portable, mac } = readReleaseAssets(await response.json());
   if (!tag) return FALLBACK;
 
   return {
     tag,
     version: tag.replace(/^v/i, ''),
     urls: { setup: setup ?? LATEST_RELEASE_URL, portable: portable ?? LATEST_RELEASE_URL, msi: RELEASES_URL },
+    mac,
     liteUrls: FALLBACK.liteUrls,
     resolved: Boolean(setup && portable),
   };

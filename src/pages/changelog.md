@@ -3,7 +3,15 @@ title: 'Release information'
 layout: '~/layouts/MarkdownLayout.astro'
 ---
 
-Check the [download page](/download) for public release availability. Software screenshots and the historical entry below do not establish the latest publicly released version.
+Check the [download page](/download) for available packages.
+
+## v8.4.0 — SnipArc for macOS
+
+- The first macOS version supports macOS 15.0 or later. One Universal DMG works on Intel and Apple Silicon Macs and includes SnipArc and ImagePerch.
+- Capture a region or a window, add annotations, pin images to the desktop, and extract text with offline OCR. The menu bar provides quick access to capture and settings.
+- macOS adds login startup, update checks, and verified DMG downloads. Install an update by replacing the apps in Applications.
+- Scrolling capture, screen recording, GIF recording, and WindowSift remain available on Windows. AI cutout and AI eraser on macOS require their runtime and models.
+- The updater retains partial downloads so an interrupted transfer can resume.
 
 ## v8.3.0
 

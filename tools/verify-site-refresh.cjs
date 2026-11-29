@@ -28,8 +28,8 @@ for (const prefix of ['', 'zh-cn/']) {
     assert(!/snipx\.mosuzo\.com/i.test(html), `${current}: old domain`);
     assert(html.includes('data-v3-studio-trigger'), `${current}: studio menu trigger`);
     assert(
-      html.includes('https://github.com/mosuzo-studio/Shotera/releases'),
-      `${current}: Shotera releases fallback`
+      html.includes('https://github.com/mosuzo-studio/SnipArc'),
+      `${current}: SnipArc GitHub destination`
     );
     assert(html.includes('https://sniparc.mosuzo.com'), `${current}: production canonical domain`);
     const header = html.match(/<header[\s\S]*?<\/header>/)?.[0] || '';
@@ -71,6 +71,13 @@ for (const prefix of ['', 'zh-cn/']) {
     `${prefix}: confirmed release destination`
   );
   assert(!download.includes('apps.microsoft.com'), `${prefix}: unverified store listing hidden`);
+  assert(download.includes('id="windows-download"'), `${prefix}: Windows download section`);
+  assert(download.includes('id="macos"'), `${prefix}: macOS download section`);
+  assert(download.includes('macOS 15.0') && download.includes('Intel') && download.includes('Apple Silicon'));
+  for (const kind of ['setup', 'portable', 'mac']) {
+    assert(home.includes(`data-release-asset="${kind}"`), `${prefix}: home download link for ${kind}`);
+    assert(download.includes(`data-release-asset="${kind}"`), `${prefix}: download page link for ${kind}`);
+  }
   assert(!download.includes('/ja/download'), `${prefix}: language fallback for new page`);
   const shortcuts = read(prefix + 'guide/shortcuts');
   assert.equal((shortcuts.match(/<tr data-shortcut-row/g) || []).length, 6, `${prefix}: shortcut rows`);

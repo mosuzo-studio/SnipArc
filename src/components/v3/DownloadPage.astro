@@ -1,102 +1,111 @@
 ---
 import LatestReleaseLinks from './LatestReleaseLinks.astro';
-import type { Lang } from '~/i18n/utils';
-import { localizedPath } from '~/i18n/utils';
-import { PUBLIC_RELEASES_URL } from '~/data/sniparc-distribution';
+import MacDownloadLink from './MacDownloadLink.astro';
+import { localizedPath, type Lang } from '~/i18n/utils';
 import { getReleaseDownloads } from '~/utils/download';
+import { LATEST_RELEASE_URL } from '~/utils/release-assets';
+
 interface Props {
   lang: Lang;
 }
 const { lang } = Astro.props;
 const zh = lang === 'zh-cn';
-const { tag, urls } = await getReleaseDownloads();
-const latestReleaseUrl = PUBLIC_RELEASES_URL + '/latest';
-const formats = zh
-  ? [
-      { n: '01', title: '安装版', format: '.exe', note: '适合日常使用，通过安装向导完成设置。', label: '日常使用' },
-      {
-        n: '02',
-        title: '便携版',
-        format: '.7z',
-        note: '解压后运行 SnipArc.exe，适合希望免安装使用的用户。',
-        label: '解压即用',
-      },
-    ]
-  : [
-      {
-        n: '01',
-        title: 'Installer',
-        format: '.exe',
-        note: 'A familiar setup wizard for everyday use on your Windows PC.',
-        label: 'EVERYDAY USE',
-      },
-      {
-        n: '02',
-        title: 'Portable',
-        format: '.7z',
-        note: 'Extract the package and run SnipArc.exe. A convenient option without an installation step.',
-        label: 'EXTRACT & RUN',
-      },
-    ];
+const { tag, urls, mac } = await getReleaseDownloads();
 ---
 
 <section class="sx-page-head v3-wrap">
-  <p class="v3-eyebrow">SNIPARC / WINDOWS</p>
-  <h1>{zh ? '准备好，开始截图。' : 'Ready for your next capture.'}</h1>
-  <p class="v3-lead">{zh ? 'Windows x64 最新正式版' : 'Latest stable release for Windows x64'} <span data-release-version>{tag}</span></p>
-  <div class="v3-cta">
-    <a class="v3-btn v3-btn-main" href={urls.setup} data-release-asset="setup">
-      {zh ? '下载安装版（EXE）' : 'Download installer (EXE)'}
-    </a>
-    <a class="v3-btn v3-btn-sub" href={urls.portable} data-release-asset="portable">
-      {zh ? '下载便携版（7z）' : 'Download portable (7z)'}
-    </a>
-  </div>
-  <a class="sx-text-link" href={latestReleaseUrl}>
-    {zh ? '在 GitHub 查看发行说明' : 'View release notes on GitHub'} ↗
+  <h1>{zh ? '下载 SnipArc' : 'Download SnipArc'}</h1>
+  <p class="v3-lead">{zh ? '选择适合你设备的安装包。' : 'Choose the package for your device.'}</p>
+  <a class="sx-text-link" href={LATEST_RELEASE_URL}>
+    {zh ? '在 GitHub 查看最新发行说明' : 'View the latest release on GitHub'}
+    <span data-release-version>{tag}</span> <span aria-hidden="true">↗</span>
   </a>
 </section>
-<section class="v3-wrap sx-download-formats" aria-labelledby="sx-format-title">
-  <h2 id="sx-format-title">{zh ? '如何选择下载包？' : 'Which package is right for you?'}</h2>
-  <p class="v3-lead">
-    {
-      zh
-        ? '以下说明常见分发方式；请以发行页面实际列出的文件为准。'
-        : 'These describe common package formats. Availability depends on the files listed with each release.'
-    }
-  </p>
+
+<section class="v3-wrap sx-download-formats" aria-label={zh ? '按系统下载' : 'Downloads by platform'}>
   <div class="sx-format-grid">
-    {
-      formats.map((f) => (
-        <article>
-          <>
-            <span class="sx-format-label">
-              {f.n} / {f.label}
-            </span>
-            <h3>
-              {f.title}
-              <span>{f.format}</span>
-            </h3>
-            <p>{f.note}</p>
-          </>
-        </article>
-      ))
-    }
+    <article id="windows-download" aria-labelledby="windows-title">
+      <h2 id="windows-title">Windows</h2>
+      <p>Windows 10 / 11 · x64</p>
+      <div class="platform-options">
+        <div>
+          <a class="v3-btn v3-btn-main" href={urls.setup} data-release-asset="setup">
+            {zh ? '下载安装版（EXE）' : 'Download installer (EXE)'}
+          </a>
+          <p>{zh ? '使用安装向导完成设置。' : 'Use the setup wizard for a standard installation.'}</p>
+        </div>
+        <div>
+          <a class="v3-btn v3-btn-sub" href={urls.portable} data-release-asset="portable">
+            {zh ? '下载便携版（7z）' : 'Download portable (7z)'}
+          </a>
+          <p>{zh ? '解压后运行 SnipArc.exe。' : 'Extract the package and run SnipArc.exe.'}</p>
+        </div>
+      </div>
+    </article>
+
+    <article id="macos" aria-labelledby="macos-title">
+      <h2 id="macos-title">macOS</h2>
+      <p>{zh ? 'macOS 15.0 或更新版本 · Intel 与 Apple Silicon' : 'macOS 15.0 or later · Intel and Apple Silicon'}</p>
+      <div class="platform-options">
+        <div>
+          <MacDownloadLink url={mac} zh={zh} class="v3-btn v3-btn-main" />
+          <p>
+            {
+              zh
+                ? '两种芯片共用一个 DMG。打开后，将 SnipArc 和 ImagePerch 拖到「应用程序」。'
+                : 'One DMG for both chip families. Open it and drag SnipArc and ImagePerch to Applications.'
+            }
+          </p>
+        </div>
+        <div>
+          <h3>{zh ? '首次截图' : 'Your first screenshot'}</h3>
+          <p>
+            {
+              zh
+                ? '从菜单栏打开 SnipArc。首次截图时，按提示在「系统设置 → 隐私与安全性 → 录屏与系统录音」中授权。'
+                : 'Open SnipArc from the menu bar. When prompted on your first capture, allow access in System Settings → Privacy & Security → Screen & System Audio Recording.'
+            }
+          </p>
+        </div>
+      </div>
+    </article>
   </div>
   <div class="sx-download-note">
     <a class="sx-text-link" href={localizedPath(lang, '/guide')}
-      >{zh ? '第一次使用？查看快速开始' : 'First time here? Read the quick start'} ↗</a
+      >{zh ? '查看快速开始' : 'Read the quick start'} <span aria-hidden="true">↗</span></a
     >
-    <h3>{zh ? '已经在使用 SnipArc？' : 'Already using SnipArc?'}</h3><p>
-      {
-        zh
-          ? '先查看当前软件版本，再阅读发行说明。升级前妥善保存进行中的截图、编辑或录制。'
-          : 'Check your installed version and read the release notes. Save any capture, editing, or recording work before upgrading.'
-      }
-    </p><a class="sx-text-link" href={localizedPath(lang, '/changelog')}
-      >{zh ? '查看更新说明' : 'Read release information'} <span aria-hidden="true">↗</span></a
+    <a class="sx-text-link" href={localizedPath(lang, '/changelog')}
+      >{zh ? '查看更新说明' : 'Read the changelog'} <span aria-hidden="true">↗</span></a
     >
   </div>
 </section>
 
 <LatestReleaseLinks />
+
+<style>
+  .sx-format-grid article {
+    scroll-margin-top: 96px;
+  }
+  .sx-format-grid h2 {
+    font-size: 26px;
+    font-weight: 650;
+    margin-bottom: 6px;
+  }
+  .platform-options {
+    display: grid;
+    gap: 20px;
+    margin-top: 20px;
+  }
+  .platform-options h3 {
+    font-size: 16px;
+    margin: 0;
+  }
+  .platform-options .v3-btn + p {
+    margin-top: 7px;
+  }
+  .sx-download-note {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+  }
+</style>

@@ -1,26 +1,36 @@
 <script>
-  import { LATEST_RELEASE_API, readReleaseAssets } from '~/utils/release-assets';
+  import { LATEST_RELEASE_API, LATEST_RELEASE_URL, RELEASES_URL, readReleaseAssets } from '~/utils/release-assets';
 
-  const buttons = document.querySelectorAll<HTMLAnchorElement>('[data-release-asset]');
-  if (buttons.length) {
-    fetch(LATEST_RELEASE_API, { signal: AbortSignal.timeout(5000) })
-      .then((response) => {
-        if (!response.ok) throw new Error(`GitHub status ${response.status}`);
-        return response.json();
-      })
-      .then((release) => {
-        const assets = readReleaseAssets(release);
-        if (!assets.tag) return;
-        for (const label of document.querySelectorAll('[data-release-version]')) {
-          label.textContent = assets.tag;
-        }
-        for (const button of buttons) {
-          const kind = button.dataset.releaseAsset === 'setup' ? 'setup' : 'portable';
-          button.href = assets[kind] ?? 'https://github.com/mosuzo-studio/SnipArc/releases/latest';
-        }
-      })
-      .catch(() => {
-        // Keep the links resolved during the static build.
-      });
+  let latestRelease: Promise<ReturnType<typeof readReleaseAssets>> | undefined;
+
+  async function refreshReleaseLinks() {
+    if (!document.querySelector('[data-release-asset]')) return;
+
+    latestRelease ??= fetch(LATEST_RELEASE_API, { signal: AbortSignal.timeout(5000) }).then(async (response) => {
+      if (!response.ok) throw new Error(`GitHub status ${response.status}`);
+      return readReleaseAssets(await response.json());
+    });
+
+    const assets = await latestRelease.catch(() => {
+      latestRelease = undefined;
+      // Keep the links resolved during the static build.
+    });
+    if (!assets?.tag) return;
+
+    for (const label of document.querySelectorAll('[data-release-version]')) {
+      label.textContent = assets.tag;
+    }
+    for (const button of document.querySelectorAll<HTMLAnchorElement>('[data-release-asset]')) {
+      const kind = button.dataset.releaseAsset;
+      if (kind === 'mac') {
+        button.href = assets.mac ?? RELEASES_URL;
+        const label = assets.mac ? button.dataset.downloadLabel : button.dataset.fallbackLabel;
+        if (label) button.textContent = label;
+      } else if (kind === 'setup' || kind === 'portable') {
+        button.href = assets[kind] ?? LATEST_RELEASE_URL;
+      }
+    }
   }
+
+  document.addEventListener('astro:page-load', refreshReleaseLinks);
 </script>
