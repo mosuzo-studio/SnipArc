@@ -5,6 +5,14 @@ layout: '~/layouts/MarkdownLayout.astro'
 
 可用安装包请参见[下载页面](/zh-cn/download)。
 
+## v8.4.1
+
+- OCR、AI 抠图和 AI 擦图改为首次使用时按需下载，显示进度和实时网速，支持断点续传和代理。Windows 安装版缩小到约 13 MB。
+- 第一次截图时引导你选择工具栏布局，并在同一窗口内显示 AI 组件下载进度。
+- 看图和编辑窗口现在直接在 SnipArc 内运行，打开截图不再启动单独的程序。
+- 在中国大陆，AI 组件优先从国内镜像下载，失败时自动回退到 GitHub。
+- 修复 AI 下载中途卡住、后台下载完成无提示和代理设置不生效的问题；补齐 44 条缺失翻译。
+
 ## v8.4.0 — SnipArc 首次支持 macOS
 
 - 首个 macOS 版本支持 macOS 15.0 或更新版本。Intel 和 Apple Silicon 共用一个通用安装包（DMG），内含 SnipArc 和 ImagePerch。
