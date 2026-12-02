@@ -108,3 +108,17 @@
 - 体验反馈 / In-app feedback
 - 脱敏诊断包 / Redacted diagnostics package
 - 贴纸快捷位 / Sticker shortcuts
+
+## 截图工具栏展示
+
+| 简体中文 | English |
+| --- | --- |
+| 截图工具栏 | Capture toolbar |
+| 一级工具栏 | Primary toolbar |
+| 二级工具栏 | Secondary toolbars |
+| 经典工具栏 | Classic toolbar |
+| 完整工具栏 | Full toolbar |
+| 形状、直线 / 箭头、画笔、荧光笔、马赛克 / 模糊 | Shape, Line / arrow, Pencil, Highlighter, Mosaic / blur |
+| 文字、序号、放大镜、橡皮擦 | Text, Step marker, Magnifier, Eraser |
+
+Emoji 贴纸、AI 擦图、图片翻译沿用上文术语。控件提示沿用 SnipArc 的 `ToolbarCatalog` 和 `StylePanel` 界面用语。

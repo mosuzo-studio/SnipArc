@@ -10,6 +10,7 @@ import { getReleaseDownloads, getTotalDownloads, RELEASES_URL, STORE_URL } from 
 import { getHomeCopy } from './home-copy';
 import QuickHelp from './QuickHelp.astro';
 import WorksWellWith from './WorksWellWith.astro';
+import CaptureToolbarShowcase from './CaptureToolbarShowcase.astro';
 import captureFull from '~/assets/images/real/capture-full.zh-cn.png';
 import annotateFull from '~/assets/images/real/annotate-full.zh-cn.png';
 import ocrFull from '~/assets/images/real/ocr-full.zh-cn.png';
@@ -169,6 +170,7 @@ const shotData = JSON.stringify({
           <div class="hero-release-links">
             <a href={QUARK_DOWNLOAD_URL}>{zh ? '夸克网盘备用下载' : 'Quark Drive (alternative download)'}</a>
             <a href={l('/changelog')}>{zh ? '更新日志' : 'Changelog'}</a>
+            <a href="#capture-toolbar">{zh ? '查看截图工具栏' : 'Explore the capture toolbar'}</a>
             <QqGroup />
           </div>
         </div>
@@ -415,6 +417,8 @@ const shotData = JSON.stringify({
     </div>
   )
 }
+
+{refreshed && <CaptureToolbarShowcase zh={zh} />}
 
 <section class="v3-section v3-center" id="features">
   <div class="v3-wrap">

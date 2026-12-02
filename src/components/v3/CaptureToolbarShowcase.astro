@@ -1,0 +1,403 @@
+---
+import { capturePalette, captureTools, primaryToolbars } from './capture-toolbar';
+import icons from '~/assets/capture-toolbar-icons.svg?url';
+
+interface Props {
+  zh: boolean;
+}
+
+const { zh } = Astro.props;
+const tr = (label: readonly [string, string]) => label[zh ? 1 : 0];
+const glyph = (name: string) => `${icons}#capture-icon-${name}`;
+---
+
+<section class="v3-section toolbar-showcase" id="capture-toolbar" aria-labelledby="capture-toolbar-title">
+  <div class="v3-wrap">
+    <header class="showcase-heading">
+      <h2 class="v3-h2" id="capture-toolbar-title">{zh ? '截图工具栏' : 'Capture toolbar'}</h2>
+      <p class="v3-lead">
+        {
+          zh
+            ? '首次截图时可选经典或完整布局。点一级工具栏的工具图标，可跳到对应的二级工具栏。'
+            : 'Choose the Classic or Full layout on your first Windows capture. Select a tool icon below to find its secondary toolbar.'
+        }
+      </p>
+    </header>
+
+    <div class="showcase-board">
+      <h3 class="board-heading">{zh ? '一级工具栏' : 'Primary toolbar'}</h3>
+      <div class="primary-list">
+        {
+          primaryToolbars.map(({ label, groups }) => (
+            <div class="primary-row">
+              <h4>{tr(label)}</h4>
+              <div class="toolbar-strip primary-strip" role="group" aria-label={tr(label)}>
+                {groups.map((group) => (
+                  <div class="control-group">
+                    {group.map((action) =>
+                      action.target ? (
+                        <a
+                          class:list={['cell', action.tone]}
+                          href={`#capture-tool-${action.target}`}
+                          title={tr(action.label)}
+                          aria-label={tr(action.label)}
+                        >
+                          <svg aria-hidden="true">
+                            <use href={glyph(action.icon)} />
+                          </svg>
+                        </a>
+                      ) : (
+                        <span
+                          class:list={['cell', action.tone]}
+                          title={tr(action.label)}
+                          role="img"
+                          aria-label={tr(action.label)}
+                        >
+                          <svg aria-hidden="true">
+                            <use href={glyph(action.icon)} />
+                          </svg>
+                        </span>
+                      )
+                    )}
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))
+        }
+      </div>
+
+      <h3 class="board-heading secondary-heading">{zh ? '二级工具栏' : 'Secondary toolbars'}</h3>
+      <ul class="secondary-list">
+        {
+          Object.entries(captureTools).map(([id, tool]) => (
+            <li class="tool-card" id={`capture-tool-${id}`}>
+              <h4>
+                <svg aria-hidden="true">
+                  <use href={glyph(tool.icon)} />
+                </svg>
+                {tr(tool.label)}
+              </h4>
+              <div class="toolbar-strip secondary-strip" role="group" aria-label={tr(tool.label)}>
+                {tool.groups.map((group) => (
+                  <div class="control-group">
+                    {group.map((control) => (
+                      <span
+                        class:list={['control', control.kind, { selected: 'selected' in control && control.selected }]}
+                        role="img"
+                        aria-label={
+                          'value' in control
+                            ? `${tr(control.label)} · ${typeof control.value === 'string' ? control.value : tr(control.value)}`
+                            : tr(control.label)
+                        }
+                        title={tr(control.label)}
+                      >
+                        {control.kind === 'icon' && (
+                          <svg aria-hidden="true">
+                            <use href={glyph(control.icon)} />
+                          </svg>
+                        )}
+                        {control.kind === 'slider' && (
+                          <>
+                            <span class="slider-track" style={`--position:${control.position}%`} aria-hidden="true" />
+                            <span>{control.value}</span>
+                          </>
+                        )}
+                        {control.kind === 'field' && (
+                          <>
+                            {tr(control.value)}
+                            {control.dropdown && <span class="chevron" aria-hidden="true" />}
+                          </>
+                        )}
+                        {control.kind === 'palette' && (
+                          <>
+                            <span class="current-color" style={`--swatch:${control.color}`} />
+                            <span class="swatches" aria-hidden="true">
+                              {capturePalette.map((color) => (
+                                <span style={`--swatch:${color}`} />
+                              ))}
+                            </span>
+                          </>
+                        )}
+                        {(control.kind === 'emoji' || control.kind === 'glyph' || control.kind === 'number') &&
+                          control.value}
+                      </span>
+                    ))}
+                  </div>
+                ))}
+              </div>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="preview-note">
+        {
+          zh
+            ? '以 Windows 版为例。二级栏展示的是一组可用参数状态，实际内容随所选工具和模式变化。'
+            : 'Windows toolbar preview. The options shown reflect the selected tool and mode.'
+        }
+      </p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .toolbar-showcase {
+    padding-block: clamp(3rem, 6vw, 5rem);
+    scroll-margin-top: 72px;
+  }
+  .showcase-heading {
+    margin-bottom: 1.5rem;
+  }
+  .showcase-heading .v3-lead {
+    max-width: 65ch;
+    margin-bottom: 0;
+  }
+  .showcase-board {
+    --toolbar-accent: #0867de;
+    --toolbar-ink: #323232;
+    --toolbar-border: #d7dde5;
+    padding: clamp(0.75rem, 2.5vw, 2rem);
+    border: 1px solid #e3eaf2;
+    border-radius: 20px;
+    background: #f5f8fc;
+    color: #182433;
+  }
+  .board-heading {
+    margin: 0 0 0.75rem;
+    font-size: 1.125rem;
+    font-weight: 700;
+  }
+  .secondary-heading {
+    margin-top: 1.5rem;
+  }
+  .primary-list,
+  .secondary-list {
+    display: grid;
+    gap: 0.625rem;
+  }
+  .secondary-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .primary-row,
+  .tool-card {
+    min-width: 0;
+    padding: 0.75rem;
+    border: 1px solid #e3eaf2;
+    border-radius: 10px;
+    background: #fff;
+  }
+  .primary-row {
+    display: grid;
+    grid-template-columns: minmax(9rem, max-content) minmax(0, 1fr);
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+  }
+  .primary-row h4,
+  .tool-card h4 {
+    margin: 0;
+    font-size: 0.875rem;
+    font-weight: 650;
+  }
+  .tool-card {
+    scroll-margin-top: 88px;
+  }
+  .tool-card:target {
+    border-color: var(--toolbar-accent);
+    box-shadow: 0 0 0 2px #0867de24;
+    background: #f8fbff;
+  }
+  .tool-card h4 {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin-bottom: 0.5rem;
+  }
+  .tool-card h4 svg {
+    color: var(--toolbar-accent);
+  }
+  .toolbar-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    width: fit-content;
+    max-width: 100%;
+    padding: 1px 3px;
+    border: 1px solid var(--toolbar-border);
+    border-radius: 6px;
+    background: #fff;
+    color: var(--toolbar-ink);
+    box-shadow: 0 2px 5px #20334b0b;
+    font:
+      0.8125rem 'Segoe UI',
+      system-ui,
+      sans-serif;
+  }
+  .control-group {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    max-width: 100%;
+    min-height: 34px;
+  }
+  .control-group + .control-group {
+    position: relative;
+    margin-left: 4px;
+    padding-left: 5px;
+  }
+  .control-group + .control-group::before {
+    position: absolute;
+    inset: 8px auto 8px 0;
+    width: 1px;
+    background: var(--toolbar-border);
+    content: '';
+  }
+  .cell,
+  .control {
+    display: inline-grid;
+    place-items: center;
+    height: 32px;
+    min-width: 30px;
+    color: inherit;
+  }
+  .cell {
+    border-radius: 4px;
+  }
+  a.cell:hover,
+  a.cell:focus-visible {
+    color: var(--toolbar-accent);
+    background: #eaf3ff;
+  }
+  a.cell:focus-visible {
+    outline: 2px solid var(--toolbar-accent);
+    outline-offset: -2px;
+  }
+  .cell.local-ai {
+    color: #075bbb;
+    background: #eaf3ff;
+  }
+  .cell.recording {
+    color: #87500e;
+  }
+  .cell.extra {
+    color: #a4313d;
+  }
+  svg {
+    display: block;
+    width: 18px;
+    height: 18px;
+  }
+  .control.selected {
+    height: 28px;
+    color: #fff;
+    background: var(--toolbar-accent);
+  }
+  .control.slider,
+  .control.field,
+  .control.palette {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-inline: 2px;
+  }
+  .control.slider {
+    padding-inline: 3px;
+    font-variant-numeric: tabular-nums;
+  }
+  .slider-track {
+    position: relative;
+    width: 62px;
+    height: 3px;
+    border-radius: 2px;
+    background: linear-gradient(to right, var(--toolbar-accent) var(--position), #dfe5ec var(--position));
+  }
+  .slider-track::after {
+    position: absolute;
+    top: 50%;
+    left: var(--position);
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--toolbar-accent);
+    transform: translate(-50%, -50%);
+    content: '';
+  }
+  .control.field {
+    height: 24px;
+    min-width: 0;
+    padding-inline: 5px;
+    border: 1px solid var(--toolbar-border);
+    white-space: nowrap;
+  }
+  .chevron {
+    width: 6px;
+    height: 6px;
+    margin: -3px 2px 0 1px;
+    border-right: 1px solid;
+    border-bottom: 1px solid;
+    transform: rotate(45deg);
+  }
+  .current-color {
+    width: 22px;
+    height: 22px;
+  }
+  .current-color,
+  .swatches span {
+    border: 1px solid #18243338;
+    background: var(--swatch);
+  }
+  .swatches {
+    display: grid;
+    grid-template-columns: repeat(10, 9px);
+    grid-auto-rows: 9px;
+    gap: 2px;
+  }
+  .control.emoji {
+    min-width: 27px;
+    font:
+      17px 'Segoe UI Emoji',
+      'Apple Color Emoji',
+      sans-serif;
+  }
+  .control.number {
+    width: 22px;
+    height: 22px;
+    min-width: 0;
+    margin-inline: 3px;
+    border-radius: 50%;
+    color: #fff;
+    background: #c21820;
+    font-weight: 700;
+  }
+  .preview-note {
+    margin: 0.875rem 0 0;
+    color: #586777;
+    font-size: 0.8125rem;
+  }
+  @media (max-width: 1080px) {
+    .primary-row {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (max-width: 980px) {
+    .secondary-list {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (max-width: 430px) {
+    .primary-row,
+    .tool-card {
+      padding-inline: 0.5rem;
+    }
+    .primary-strip .cell {
+      min-width: 24px;
+    }
+    .primary-strip .cell svg {
+      width: 16px;
+      height: 16px;
+    }
+  }
+</style>
