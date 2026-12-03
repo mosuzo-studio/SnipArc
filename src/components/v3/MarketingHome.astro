@@ -12,6 +12,8 @@ import annotateEn from '~/assets/images/real/windows-8.4.1/live-annotation.en.pn
 import annotateZh from '~/assets/images/real/windows-8.4.1/live-annotation.zh-cn.png';
 import scrollingEn from '~/assets/images/real/windows-8.4.1/scrolling-capture.en.png';
 import scrollingZh from '~/assets/images/real/windows-8.4.1/scrolling-capture.zh-cn.png';
+import scrollingActiveEn from '~/assets/images/real/windows-8.4.1/scrolling-capture-active.en.png';
+import scrollingActiveZh from '~/assets/images/real/windows-8.4.1/scrolling-capture-active.zh-cn.png';
 import ocrEn from '~/assets/images/real/windows-8.4.1/offline-ocr.en.png';
 import ocrZh from '~/assets/images/real/windows-8.4.1/offline-ocr.zh-cn.png';
 import editorEn from '~/assets/images/real/windows-8.4.1/image-editor.en.png';
@@ -96,22 +98,22 @@ const shots: ReadonlyArray<{ id: string; image: ImageMetadata; label: string; al
   {
     id: 'annotate',
     image: chinese ? annotateZh : annotateEn,
-    label: t('Live annotate', '所见即所得'),
+    label: t('Annotate in place', '在选区内标注'),
     alt: t('A red rectangle and arrow added inside the SnipArc screenshot selection', '在 SnipArc 截图选区内直接画出的红色矩形和箭头'),
   },
   {
     id: 'scrolling',
-    image: chinese ? scrollingZh : scrollingEn,
-    label: t('Scrolling Capture', '长截图'),
+    image: chinese ? scrollingActiveZh : scrollingActiveEn,
+    label: t('Capture long pages', '截取长页面'),
     alt: t(
-      'The completed scrolling capture in SnipArc, with a full-length preview on the right',
-      'SnipArc 长截图结果窗口，右侧显示完整长图的缩略预览'
+      'SnipArc’s scrolling capture in progress, with the toolbar above the selected area and a stitched preview on the right',
+      'SnipArc 正在采集长截图，选区上方显示工具栏，右侧显示实时拼接预览'
     ),
   },
   {
     id: 'ocr',
     image: chinese ? ocrZh : ocrEn,
-    label: t('Offline OCR', '离线 OCR'),
+    label: t('Extract text offline', '离线提取文字'),
     alt: t(
       'The selected document and its extracted text side by side in the Windows interface',
       '截图选区中的原文与离线 OCR 提取的文字并排显示'
@@ -120,7 +122,7 @@ const shots: ReadonlyArray<{ id: string; image: ImageMetadata; label: string; al
   {
     id: 'editor',
     image: chinese ? editorZh : editorEn,
-    label: t('Image viewer & editor', '图片查看与编辑'),
+    label: t('View and edit images', '查看与编辑图片'),
     alt: t(
       'SnipArc’s image editor showing an annotated route briefing',
       'SnipArc 图片编辑器正在标注一张路线简报'
@@ -329,6 +331,11 @@ const features = [
           </span>
           <h3>{title}</h3>
           <p>{text}</p>
+          {localizedShots && id === 'long' && (
+            <a class="sx-text-link" href={(chinese ? scrollingZh : scrollingEn).src} target="_blank" rel="noopener">
+              {t('View the completed capture', '查看长截图结果')}
+            </a>
+          )}
         </article>
       ))
     }
