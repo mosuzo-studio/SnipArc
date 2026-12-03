@@ -252,6 +252,24 @@
   object-fit: contain;
 }
 
+.snip-demo--wide .snip-demo-frame img {
+  aspect-ratio: 16 / 9;
+}
+
+.snip-demo--wide .snip-demo-picker {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.snip-demo--wide .snip-demo-picker label {
+  display: grid;
+  place-items: center;
+  overflow-wrap: anywhere;
+}
+
+.snip-demo--wide #snip-preview-editor:checked + label + .snip-demo-frame {
+  background: #e5ebed;
+}
+
 .snip-demo-frame span {
   position: absolute;
   right: 10px;

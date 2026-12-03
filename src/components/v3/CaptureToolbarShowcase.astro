@@ -6,9 +6,10 @@ import icons from '~/assets/capture-toolbar-icons.svg?url';
 interface Props {
   lang?: import('~/i18n/utils').Lang;
   zh?: boolean;
+  screenshotUrl?: string;
 }
 
-const { lang = Astro.props.zh ? 'zh-cn' : 'en' } = Astro.props;
+const { lang = Astro.props.zh ? 'zh-cn' : 'en', screenshotUrl } = Astro.props;
 const t = siteTranslator(lang);
 const tr = ([en, zh]: readonly [string, string]) => t(en, zh);
 const glyph = (name: string) => `${icons}#capture-icon-${name}`;
@@ -23,6 +24,11 @@ const glyph = (name: string) => `${icons}#capture-icon-${name}`;
           t('Choose the Classic or Full layout on your first Windows capture. Select a tool icon below to find its secondary toolbar.', '首次截图时可选经典或完整布局。点一级工具栏的工具图标，可跳到对应的二级工具栏。')
         }
       </p>
+      {screenshotUrl && (
+        <a class="sx-text-link" href={screenshotUrl} target="_blank" rel="noopener">
+          {t('View the capture toolbar screenshot', '查看截图工具栏实机图')}
+        </a>
+      )}
     </header>
 
     <div class="showcase-board">
