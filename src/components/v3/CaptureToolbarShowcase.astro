@@ -1,31 +1,32 @@
 ---
+import { siteTranslator } from '~/i18n/refresh';
 import { capturePalette, captureTools, primaryToolbars } from './capture-toolbar';
 import icons from '~/assets/capture-toolbar-icons.svg?url';
 
 interface Props {
-  zh: boolean;
+  lang?: import('~/i18n/utils').Lang;
+  zh?: boolean;
 }
 
-const { zh } = Astro.props;
-const tr = (label: readonly [string, string]) => label[zh ? 1 : 0];
+const { lang = Astro.props.zh ? 'zh-cn' : 'en' } = Astro.props;
+const t = siteTranslator(lang);
+const tr = ([en, zh]: readonly [string, string]) => t(en, zh);
 const glyph = (name: string) => `${icons}#capture-icon-${name}`;
 ---
 
 <section class="v3-section toolbar-showcase" id="capture-toolbar" aria-labelledby="capture-toolbar-title">
   <div class="v3-wrap">
     <header class="showcase-heading">
-      <h2 class="v3-h2" id="capture-toolbar-title">{zh ? '截图工具栏' : 'Capture toolbar'}</h2>
+      <h2 class="v3-h2" id="capture-toolbar-title">{t('Capture toolbar', '截图工具栏')}</h2>
       <p class="v3-lead">
         {
-          zh
-            ? '首次截图时可选经典或完整布局。点一级工具栏的工具图标，可跳到对应的二级工具栏。'
-            : 'Choose the Classic or Full layout on your first Windows capture. Select a tool icon below to find its secondary toolbar.'
+          t('Choose the Classic or Full layout on your first Windows capture. Select a tool icon below to find its secondary toolbar.', '首次截图时可选经典或完整布局。点一级工具栏的工具图标，可跳到对应的二级工具栏。')
         }
       </p>
     </header>
 
     <div class="showcase-board">
-      <h3 class="board-heading">{zh ? '一级工具栏' : 'Primary toolbar'}</h3>
+      <h3 class="board-heading">{t('Primary toolbar', '一级工具栏')}</h3>
       <div class="primary-list">
         {
           primaryToolbars.map(({ label, groups }) => (
@@ -67,7 +68,7 @@ const glyph = (name: string) => `${icons}#capture-icon-${name}`;
         }
       </div>
 
-      <h3 class="board-heading secondary-heading">{zh ? '二级工具栏' : 'Secondary toolbars'}</h3>
+      <h3 class="board-heading secondary-heading">{t('Secondary toolbars', '二级工具栏')}</h3>
       <ul class="secondary-list">
         {
           Object.entries(captureTools).map(([id, tool]) => (
@@ -132,9 +133,7 @@ const glyph = (name: string) => `${icons}#capture-icon-${name}`;
       </ul>
       <p class="preview-note">
         {
-          zh
-            ? '以 Windows 版为例。二级栏展示的是一组可用参数状态，实际内容随所选工具和模式变化。'
-            : 'Windows toolbar preview. The options shown reflect the selected tool and mode.'
+          t('Windows toolbar preview. The options shown reflect the selected tool and mode.', '以 Windows 版为例。二级栏展示的是一组可用参数状态，实际内容随所选工具和模式变化。')
         }
       </p>
     </div>

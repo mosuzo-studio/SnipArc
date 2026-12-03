@@ -1,6 +1,10 @@
-export function getSupportCopy(lang: string) {
+import type { Lang } from '~/i18n/utils';
+import { siteTranslator } from '~/i18n/refresh';
+
+export function getSupportCopy(lang: Lang) {
   const zh = lang === 'zh-cn';
-  return {
+  const t = siteTranslator(lang);
+  const copy = {
     title: zh ? '下载前，你可能想知道' : 'A few things before you download',
     lead: zh ? '从选择下载包到开始第一张截图。' : 'From choosing a package to taking your first screenshot.',
     items: zh
@@ -58,5 +62,10 @@ export function getSupportCopy(lang: string) {
             a: 'Include your SnipArc version, your Windows or macOS version, and steps to reproduce the problem. A screenshot can help, but check it for personal information before sharing.',
           },
         ],
+  };
+  return {
+    title: t(copy.title),
+    lead: t(copy.lead),
+    items: copy.items.map((item) => ({ id: item.id, q: t(item.q), a: t(item.a) })),
   };
 }

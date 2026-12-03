@@ -2,6 +2,7 @@
 import { localizedPagePath } from '~/i18n/utils';
 import type { Lang } from '~/i18n/utils';
 import { studioContactUrl, studioHome, studioProductsUrl } from '~/data/studio';
+import { siteTranslator } from '~/i18n/refresh';
 import { getV3Copy } from './copy-intl';
 
 export interface Props {
@@ -10,48 +11,42 @@ export interface Props {
 }
 
 const { lang } = Astro.props;
-const homeRefresh = lang === 'en' || lang === 'zh-cn';
-const zh = lang === 'zh-cn';
+const t = siteTranslator(lang);
+const studioLang = lang === 'zh-cn' ? 'zh-cn' : 'en';
 const c = getV3Copy(lang);
-const blurb = homeRefresh
-  ? lang === 'zh-cn'
-    ? '适用于 Windows 与 macOS 的截图与标注工具。'
-    : 'Screenshot and annotation tool for Windows and macOS.'
-  : c.footer.blurb;
+const blurb = t('Screenshot and annotation tool for Windows and macOS.', '适用于 Windows 与 macOS 的截图与标注工具。');
 const l = (path: string, hash?: string) => `${localizedPagePath(lang, path)}${hash ? `#${hash}` : ''}`;
 type FooterLink = { text: string; path?: string; hash?: string; href?: string };
 type FooterCol = { title: string; links: FooterLink[] };
-const cols: FooterCol[] = homeRefresh
-  ? [
+const cols: FooterCol[] = [
       {
-        title: zh ? '产品' : 'Product',
+        title: t('Product', '产品'),
         links: [
           { text: c.nav.features, path: '/', hash: 'features' },
-          { text: zh ? '所有下载' : 'All downloads', path: '/download' },
+          { text: t('All downloads', '所有下载'), path: '/download' },
         ],
       },
       {
-        title: zh ? '支持' : 'Support',
+        title: t('Support', '支持'),
         links: [
-          { text: zh ? '使用帮助' : 'Help', path: '/faq' },
-          { text: zh ? '快速开始' : 'Quick start', path: '/guide' },
-          { text: zh ? '快捷键' : 'Shortcuts', path: '/guide/shortcuts' },
-          { text: zh ? '问题排查' : 'Troubleshooting', path: '/guide/troubleshooting' },
+          { text: t('Help', '使用帮助'), path: '/faq' },
+          { text: t('Quick start', '快速开始'), path: '/guide' },
+          { text: t('Shortcuts', '快捷键'), path: '/guide/shortcuts' },
+          { text: t('Troubleshooting', '问题排查'), path: '/guide/troubleshooting' },
           { text: c.nav.changelog, path: '/changelog' },
         ],
       },
       {
-        title: zh ? '工作室' : 'Studio',
+        title: t('Studio', '工作室'),
         links: [
           { text: c.nav.about, path: '/about' },
-          { text: zh ? '联系与反馈' : 'Contact and feedback', path: '/contact' },
-          { text: zh ? '工作室首页' : 'Studio home', href: studioHome(lang) },
-          { text: zh ? '全部产品' : 'All products', href: studioProductsUrl(lang) },
-          { text: zh ? '联系工作室' : 'Contact the studio', href: studioContactUrl(lang) },
+          { text: t('Contact and feedback', '联系与反馈'), path: '/contact' },
+          { text: t('Studio home', '工作室首页'), href: studioHome(studioLang) },
+          { text: t('All products', '全部产品'), href: studioProductsUrl(studioLang) },
+          { text: t('Contact the studio', '联系工作室'), href: studioContactUrl(studioLang) },
         ],
       },
-    ]
-  : c.footer.cols;
+    ];
 ---
 
 <footer class="v3-footer">
@@ -74,9 +69,9 @@ const cols: FooterCol[] = homeRefresh
     </div>
 
     <div class="v3-footer-base">
-      <span dir="ltr">{homeRefresh ? '© 2026 Mosuzo Studio' : c.footer.rights}</span>
+      <span dir="ltr">© 2026 Mosuzo Studio</span>
       {c.footer.legal.map((link) => <a href={l(link.path)}>{link.text}</a>)}
-      <span class="v3-sp">{homeRefresh ? 'Windows · macOS' : c.footer.system}</span>
+      <span class="v3-sp">Windows · macOS</span>
     </div>
   </div>
 </footer>

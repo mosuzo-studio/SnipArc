@@ -1,4 +1,5 @@
 ---
+import { siteTranslator } from '~/i18n/refresh';
 import LatestReleaseLinks from './LatestReleaseLinks.astro';
 import MacDownloadLink from './MacDownloadLink.astro';
 import { Icon } from 'astro-icon/components';
@@ -11,22 +12,22 @@ interface Props {
   lang: Lang;
 }
 const { lang } = Astro.props;
-const zh = lang === 'zh-cn';
+const t = siteTranslator(lang);
 const { tag, urls, mac } = await getReleaseDownloads();
 ---
 
 <div class="snip-download-banner">
   <section class="sx-page-head snip-download-head v3-wrap">
-    <h1>{zh ? '下载 SnipArc' : 'Download SnipArc'}</h1>
-    <p class="v3-lead">{zh ? '为 Windows 或 macOS 选择安装包。' : 'Choose your installer for Windows or macOS.'}</p>
+    <h1>{t('Download SnipArc', '下载 SnipArc')}</h1>
+    <p class="v3-lead">{t('Choose your installer for Windows or macOS.', '为 Windows 或 macOS 选择安装包。')}</p>
     <a class="sx-text-link" href={LATEST_RELEASE_URL}>
-      {zh ? 'GitHub 最新发布' : 'Latest GitHub release'}
+      {t('Latest GitHub release', 'GitHub 最新发布')}
       <span data-release-version>{tag}</span>
     </a>
   </section>
 </div>
 
-<section class="v3-wrap sx-download-formats" aria-label={zh ? '按系统下载' : 'Downloads by platform'}>
+<section class="v3-wrap sx-download-formats" aria-label={t('Downloads by platform', '按系统下载')}>
   <div class="sx-format-grid">
     <article id="windows-download" aria-labelledby="windows-title">
       <h2 id="windows-title"><Icon name="tabler:brand-windows" aria-hidden="true" /> Windows</h2>
@@ -34,47 +35,41 @@ const { tag, urls, mac } = await getReleaseDownloads();
       <div class="platform-options">
         <div class="snip-package">
           <a class="v3-btn v3-btn-main" href={urls.setup} data-release-asset="setup">
-            {zh ? '下载安装版（EXE）' : 'Download installer (EXE)'}
+            {t('Download installer (EXE)', '下载安装版（EXE）')}
           </a>
-          <p>{zh ? '使用安装向导完成设置。' : 'Use the setup wizard for a standard installation.'}</p>
+          <p>{t('Use the setup wizard for a standard installation.', '使用安装向导完成设置。')}</p>
         </div>
         <div class="snip-package">
           <a class="v3-btn v3-btn-sub" href={urls.portable} data-release-asset="portable">
-            {zh ? '下载便携版（7z）' : 'Download portable (7z)'}
+            {t('Download portable (7z)', '下载便携版（7z）')}
           </a>
-          <p>{zh ? '解压后运行 SnipArc.exe。' : 'Extract the package and run SnipArc.exe.'}</p>
+          <p>{t('Extract the package and run SnipArc.exe.', '解压后运行 SnipArc.exe。')}</p>
         </div>
       </div>
     </article>
 
     <article id="macos" aria-labelledby="macos-title">
       <h2 id="macos-title"><Icon name="tabler:brand-apple" aria-hidden="true" /> macOS</h2>
-      <p>{zh ? 'macOS 15.0 或更新版本 · Intel 与 Apple Silicon' : 'macOS 15.0 or later · Intel and Apple Silicon'}</p>
+      <p>{t('macOS 15.0 or later · Intel and Apple Silicon', 'macOS 15.0 或更新版本 · Intel 与 Apple Silicon')}</p>
       <div class="platform-options">
         <div class="snip-package">
-          <MacDownloadLink url={mac} zh={zh} class="v3-btn v3-btn-main" />
+          <MacDownloadLink url={mac} label={t('Download macOS Universal DMG', '下载 macOS 通用安装包（DMG）')} class="v3-btn v3-btn-main" />
           <p>
             {
-              zh
-                ? '打开 DMG，把 SnipArc 拖入「应用程序」。'
-                : 'Open the DMG and drag SnipArc to Applications.'
+              t('Open the DMG and drag SnipArc to Applications.', '打开 DMG，把 SnipArc 拖入「应用程序」。')
             }
           </p>
         </div>
         <details>
-          <summary>{zh ? '首次截图与平台差异' : 'First capture and platform differences'}</summary>
+          <summary>{t('First capture and platform differences', '首次截图与平台差异')}</summary>
           <p>
             {
-              zh
-                ? '从菜单栏打开 SnipArc。首次截图时，按提示在「系统设置 → 隐私与安全性 → 录屏与系统录音」中授权。'
-                : 'Open SnipArc from the menu bar. When prompted on your first capture, allow access in System Settings → Privacy & Security → Screen & System Audio Recording.'
+              t('Open SnipArc from the menu bar. When prompted on your first capture, allow access in System Settings → Privacy & Security → Screen & System Audio Recording.', '从菜单栏打开 SnipArc。首次截图时，按提示在「系统设置 → 隐私与安全性 → 录屏与系统录音」中授权。')
             }
           </p>
           <p>
             {
-              zh
-                ? 'macOS 版支持区域和窗口截图、标注、贴图与离线 OCR。长截图、录屏和 GIF 录制可在 Windows 版使用。'
-                : 'On macOS, you can capture a region or window, annotate, pin, and use offline OCR. Scrolling capture, screen recording, and GIF recording are available on Windows.'
+              t('On macOS, you can capture a region or window, annotate, pin, and use offline OCR. Scrolling capture, screen recording, and GIF recording are available on Windows.', 'macOS 版支持区域和窗口截图、标注、贴图与离线 OCR。长截图、录屏和 GIF 录制可在 Windows 版使用。')
             }
           </p>
         </details>
@@ -83,10 +78,10 @@ const { tag, urls, mac } = await getReleaseDownloads();
   </div>
   <div class="sx-download-note">
     <a class="sx-text-link" href={QUARK_DOWNLOAD_URL}>
-      {zh ? '夸克网盘备用下载' : 'Quark Drive (alternative download)'}
+      {t('Quark Drive (alternative download)', '夸克网盘备用下载')}
     </a>
-    <a class="sx-text-link" href={localizedPath(lang, '/guide')}>{zh ? '快速开始' : 'Quick start'}</a>
-    <a class="sx-text-link" href={localizedPath(lang, '/changelog')}>{zh ? '更新日志' : 'Changelog'}</a>
+    <a class="sx-text-link" href={localizedPath(lang, '/guide')}>{t('Quick start', '快速开始')}</a>
+    <a class="sx-text-link" href={localizedPath(lang, '/changelog')}>{t('Changelog', '更新日志')}</a>
   </div>
 </section>
 

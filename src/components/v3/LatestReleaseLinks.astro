@@ -26,5 +26,18 @@
     }
   }
 
-  document.addEventListener('astro:page-load', refreshReleaseLinks);
+  function scheduleRefresh() {
+    if (!document.querySelector('[data-release-asset]')) return;
+    if ('requestIdleCallback' in window) {
+      window.requestIdleCallback(refreshReleaseLinks, { timeout: 2500 });
+    } else {
+      setTimeout(refreshReleaseLinks, 750);
+    }
+  }
+
+  if (document.readyState === 'complete') scheduleRefresh();
+  else window.addEventListener('load', scheduleRefresh, { once: true });
+  document.addEventListener('astro:page-load', () => {
+    if (document.readyState === 'complete') scheduleRefresh();
+  });
 </script>

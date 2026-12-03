@@ -4,6 +4,7 @@ import type { ImageMetadata } from 'astro';
 import { Icon } from 'astro-icon/components';
 import { localizedPagePath } from '~/i18n/utils';
 import type { Lang } from '~/i18n/utils';
+import { siteTranslator } from '~/i18n/refresh';
 import { getV3Copy } from './copy-intl';
 
 import xiaohongshuLogo from '~/assets/images/brand-xiaohongshu.png';
@@ -14,19 +15,14 @@ export interface Props {
 
 const { lang } = Astro.props;
 const baseCopy = getV3Copy(lang);
-const refreshed = lang === 'en' || lang === 'zh-cn';
-const c = refreshed
-  ? {
-      ...baseCopy,
-      contact: {
-        ...baseCopy.contact,
-        replyNote:
-          lang === 'zh-cn'
-            ? '欢迎提供具体的使用场景与复现步骤，方便定位问题。'
-            : 'Include your workflow and reproduction steps so we can understand the issue.',
-      },
-    }
-  : baseCopy;
+const t = siteTranslator(lang);
+const c = {
+  ...baseCopy,
+  contact: {
+    ...baseCopy.contact,
+    replyNote: t('Include your workflow and reproduction steps so we can understand the issue.', '欢迎提供具体的使用场景与复现步骤，方便定位问题。'),
+  },
+};
 const faqHref = localizedPagePath(lang, '/faq');
 
 // Marks that are not in the tabler set ship their own artwork instead.

@@ -1,71 +1,59 @@
 ---
-import Layout from '~/layouts/Layout.astro';
 import PageLayoutV3 from '~/layouts/PageLayoutV3.astro';
-import Header from '~/components/v3/Header.astro';
-import Home from '~/components/v3/Home.astro';
-import Footer from '~/components/v3/Footer.astro';
+import MarketingHome from '~/components/v3/MarketingHome.astro';
+import AboutPage from '~/components/v3/AboutPage.astro';
 import Contact from '~/components/v3/Contact.astro';
+import DownloadPage from '~/components/v3/DownloadPage.astro';
+import GuidePage from '~/components/v3/GuidePage.astro';
+import { getGuideContent } from '~/components/v3/guide-content';
+import HelpHub from '~/components/v3/HelpHub.astro';
+import NotFound from '~/components/v3/NotFound.astro';
+import QuickHelp from '~/components/v3/QuickHelp.astro';
 import { getV3Copy } from '~/components/v3/copy-intl';
-import LocalizedAbout from '~/components/localization/LocalizedAbout.astro';
-import LocalizedFaq from '~/components/localization/LocalizedFaq.astro';
-import LocalizedPage from '~/components/localization/LocalizedPage.astro';
-import LocalizedVersions from '~/components/localization/LocalizedVersions.astro';
-import { publishedLocales } from '~/i18n/locales';
-import { localizedSiteContent, type LocalizedLocale } from '~/i18n/site-content';
-import { versionsContent } from '~/i18n/versions-content';
-import { getSetupDownloadUrl } from '~/utils/download';
-
-import '~/assets/styles/v3-home.css';
+import { siteTranslator } from '~/i18n/refresh';
+import { publishedLocales, type PublishedLocale } from '~/i18n/locales';
 
 export function getStaticPaths() {
-  const localizedLocales = publishedLocales.filter(
-    (locale): locale is LocalizedLocale => locale !== 'en' && locale !== 'zh-cn'
-  );
-  const localizedPaths = ['', '404', 'about', 'contact', 'faq', 'versions'] as const;
-
-  return localizedLocales.flatMap((locale) =>
-    localizedPaths.map((path) => ({
-      params: { locale, path: path || undefined },
-      props: { locale, path },
-    }))
+  const paths = ['', '404', 'about', 'contact', 'download', 'faq', 'guide', 'guide/shortcuts', 'guide/troubleshooting', 'versions'] as const;
+  return publishedLocales.filter((locale) => locale !== 'en' && locale !== 'zh-cn').flatMap((locale) =>
+    paths.map((path) => ({ params: { locale, path: path || undefined }, props: { locale, path } }))
   );
 }
 
 interface Props {
-  locale: LocalizedLocale;
+  locale: PublishedLocale;
   path: string;
 }
 
 const { locale, path } = Astro.props;
-const content = localizedSiteContent[locale];
-const downloadUrl = await getSetupDownloadUrl();
-const v3 = getV3Copy(locale);
+const t = siteTranslator(locale);
+const copy = getV3Copy(locale);
+const guide = getGuideContent(locale);
+const currentGuide = guide.nav.find((item) => item.path === '/' + path);
+const titles: Record<string, string> = {
+  '': 'SnipArc · ' + t('Screenshot tool for Windows and macOS'),
+  '404': '404',
+  about: copy.nav.about,
+  contact: copy.contact.title,
+  download: t('Download for Windows and macOS'),
+  faq: t('Help center'),
+  versions: t('Download'),
+};
+const metadata = {
+  title: currentGuide?.title ?? titles[path],
+  description: currentGuide?.note ?? t('Capture, annotate, and pin screenshots with SnipArc for Windows and macOS. Extract text from screenshots with offline OCR.'),
+  ignoreTitleTemplate: path === '',
+  robots: path === '404' ? { index: false, follow: true } : undefined,
+};
 ---
 
-{
-  path === '' ? (
-    /* The homepage leads the v3 migration; the inner pages still render on the
-       previous design until their own pass. */
-    <Layout metadata={{ title: v3.home, ignoreTitleTemplate: true }} language={locale}>
-      <div class="v3">
-        <Header lang={locale} downloadUrl={downloadUrl} />
-        <main>
-          <Home lang={locale} downloadUrl={downloadUrl} />
-        </main>
-        <Footer lang={locale} />
-      </div>
-    </Layout>
-  ) : path === 'about' ? (
-    <LocalizedAbout locale={locale} content={content} />
-  ) : path === 'faq' ? (
-    <LocalizedFaq locale={locale} />
-  ) : path === 'contact' ? (
-    <PageLayoutV3 metadata={{ title: `${v3.contact.title}` }} lang={locale}>
-      <Contact lang={locale} />
-    </PageLayoutV3>
-  ) : path === 'versions' ? (
-    <LocalizedVersions locale={locale} content={versionsContent[locale]} />
-  ) : (
-    <LocalizedPage locale={locale} path={path} content={content} />
-  )
-}
+<PageLayoutV3 metadata={metadata} lang={locale}>
+  {path === '' && <MarketingHome lang={locale} />}
+  {path === 'about' && <AboutPage lang={locale} />}
+  {path === 'contact' && <Contact lang={locale} />}
+  {(path === 'download' || path === 'versions') && <DownloadPage lang={locale} />}
+  {path === 'download' && <QuickHelp lang={locale} />}
+  {path === 'faq' && <HelpHub lang={locale} />}
+  {currentGuide && <GuidePage lang={locale} kind={currentGuide.key} />}
+  {path === '404' && <NotFound lang={locale} />}
+</PageLayoutV3>

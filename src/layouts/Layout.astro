@@ -9,6 +9,7 @@ import Metadata from '~/components/common/Metadata.astro';
 import SiteVerification from '~/components/common/SiteVerification.astro';
 import Analytics from '~/components/common/Analytics.astro';
 import BasicScripts from '~/components/common/BasicScripts.astro';
+import HashScroll from '~/components/common/HashScroll.astro';
 
 // Comment the line below to disable View Transitions
 import { ClientRouter } from 'astro:transitions';
@@ -20,9 +21,11 @@ import { defaultLang, getLocaleDirection, type Lang } from '~/i18n/utils';
 export interface Props {
   metadata?: MetaDataType;
   language?: Lang;
+  /** v3 pages skip the AstroWind menu and scroll-animation runtime. */
+  boot?: 'full' | 'lite';
 }
 
-const { metadata = {}, language: explicitLanguage } = Astro.props;
+const { metadata = {}, language: explicitLanguage, boot = 'full' } = Astro.props;
 const language = explicitLanguage ?? ((Astro.currentLocale ?? defaultLang) as Lang);
 const textDirection = getLocaleDirection(language);
 ---
@@ -38,8 +41,6 @@ const textDirection = getLocaleDirection(language);
     <SiteVerification />
     <Analytics />
 
-    <link rel="preconnect" href="https://images.unsplash.com" />
-
     <!-- Comment the line below to disable View Transitions -->
     <ClientRouter fallback="swap" />
   </head>
@@ -47,6 +48,6 @@ const textDirection = getLocaleDirection(language);
   <body class="antialiased text-default bg-page tracking-tight">
     <slot />
 
-    <BasicScripts />
+    {boot === 'full' ? <BasicScripts /> : <HashScroll />}
   </body>
 </html>

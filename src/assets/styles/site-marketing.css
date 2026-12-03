@@ -430,3 +430,10 @@
     flex-direction: column;
   }
 }
+
+/* Below-fold blocks stay out of the first render. Hash targets are excluded. */
+.snip-site .toolbar-showcase,
+.snip-site .snip-end {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
+}

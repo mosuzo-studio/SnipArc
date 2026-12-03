@@ -15,7 +15,11 @@ import type { AstroIntegration } from 'astro';
 
 import astrowind from './vendor/integration';
 
-import { readingTimeRemarkPlugin, releaseDatesRehypePlugin, responsiveTablesRehypePlugin } from './src/utils/frontmatter';
+import {
+  readingTimeRemarkPlugin,
+  releaseDatesRehypePlugin,
+  responsiveTablesRehypePlugin,
+} from './src/utils/frontmatter';
 import { defaultLocale, publishedLocales } from './src/i18n/locales';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -39,6 +43,11 @@ const whenExternalScripts = (items: (() => AstroIntegration) | (() => AstroInteg
 export default defineConfig({
   output: 'static',
   site: 'https://sniparc.mosuzo.com',
+  // Hover only. A viewport strategy would download every visible link during the first paint.
+  prefetch: {
+    prefetchAll: false,
+    defaultStrategy: 'hover',
+  },
   base: '/',
   redirects,
 

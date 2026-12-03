@@ -1,12 +1,14 @@
 ---
+import { siteTranslator } from '~/i18n/refresh';
 import type { Lang } from '~/i18n/utils';
 import { localizedPath } from '~/i18n/utils';
 interface Props {
   lang: Lang;
 }
 const { lang } = Astro.props;
+const t = siteTranslator(lang);
 const zh = lang === 'zh-cn';
-const items = zh
+const items = (zh
   ? [
       { title: '截图之后，继续表达', text: '框选需要的区域，用标注突出重点，再复制到正在进行的对话或文档中。' },
       { title: '把参考放在眼前', text: '通过贴图保留参考，用文字提取减少手动录入。' },
@@ -28,17 +30,15 @@ const items = zh
         title: 'Show the real interface',
         text: 'The website uses actual SnipArc screens to illustrate workflows. Check the app and release notes for the features and resources included in your version.',
       },
-    ];
+    ]).map(({ title, text }) => ({ title: t(title), text: t(text) }));
 ---
 
 <section class="sx-page-head v3-wrap">
   <p class="v3-eyebrow">MOSUZO STUDIO / SNIPARC</p><h1>
-    {zh ? '让屏幕上的信息，更容易传达。' : 'Make what’s on your screen easier to share.'}
+    {t('Make what’s on your screen easier to share.', '让屏幕上的信息，更容易传达。')}
   </h1><p class="v3-lead">
     {
-      zh
-        ? 'SnipArc 是 Mosuzo Studio 使用 Qt 开发的 Windows 与 macOS 截图与标注工具。'
-        : 'SnipArc is a Qt screenshot and annotation tool for Windows and macOS, developed by Mosuzo Studio.'
+      t('SnipArc is a Qt screenshot and annotation tool for Windows and macOS, developed by Mosuzo Studio.', 'SnipArc 是 Mosuzo Studio 使用 Qt 开发的 Windows 与 macOS 截图与标注工具。')
     }
   </p>
 </section>
@@ -53,11 +53,9 @@ const items = zh
   }
 </section>
 <section class="v3-wrap sx-about-contact">
-  <h2>{zh ? '一起把细节打磨好。' : 'Help shape the details.'}</h2><p class="v3-lead">
+  <h2>{t('Help shape the details.', '一起把细节打磨好。')}</h2><p class="v3-lead">
     {
-      zh
-        ? '遇到问题或有改进想法，欢迎带上使用场景与具体步骤反馈。'
-        : 'Have a problem or an idea? Tell us what you were trying to do and the steps involved.'
+      t('Have a problem or an idea? Tell us what you were trying to do and the steps involved.', '遇到问题或有改进想法，欢迎带上使用场景与具体步骤反馈。')
     }
-  </p><a class="sx-text-link" href={localizedPath(lang, '/contact')}>{zh ? '反馈与联系' : 'Feedback and contact'} ↗</a>
+  </p><a class="sx-text-link" href={localizedPath(lang, '/contact')}>{t('Feedback and contact', '反馈与联系')} ↗</a>
 </section>

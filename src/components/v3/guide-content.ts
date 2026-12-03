@@ -1,7 +1,11 @@
+import type { Lang } from '~/i18n/utils';
+import { siteTranslator } from '~/i18n/refresh';
+
 export type GuideKind = 'start' | 'shortcuts' | 'troubleshooting';
-export function getGuideContent(lang: string) {
+export function getGuideContent(lang: Lang) {
   const zh = lang === 'zh-cn';
-  return {
+  const t = siteTranslator(lang);
+  const guide = {
     title: zh ? '从第一张截图开始。' : 'Start with your first capture.',
     lead: zh
       ? '用几个简单步骤，把屏幕内容变成清楚的说明。'
@@ -228,5 +232,13 @@ export function getGuideContent(lang: string) {
             ],
           },
         ],
+  };
+  return {
+    title: t(guide.title),
+    lead: t(guide.lead),
+    nav: guide.nav.map((item) => ({ ...item, title: t(item.title), note: t(item.note) })),
+    steps: guide.steps.map((item) => ({ title: t(item.title), text: t(item.text) })),
+    shortcuts: guide.shortcuts.map((row) => ({ ...row, group: t(row.group), action: t(row.action), note: t(row.note) })),
+    problems: guide.problems.map((item) => ({ ...item, title: t(item.title), checks: item.checks.map((check) => t(check)) })),
   };
 }

@@ -1,4 +1,5 @@
 ---
+import { siteTranslator } from '~/i18n/refresh';
 import { localizedPagePath } from '~/i18n/utils';
 import {
   productMenuHref,
@@ -9,30 +10,31 @@ import {
 } from '~/data/studio';
 
 export interface Props {
-  lang: StudioLang;
+  lang: import('~/i18n/utils').Lang;
   current: string;
   id: string;
   variant: 'desktop' | 'mobile';
 }
 
 const { lang, current, id, variant } = Astro.props;
-const zh = lang === 'zh-cn';
+const t = siteTranslator(lang);
+const studioLang: StudioLang = lang === 'zh-cn' ? 'zh-cn' : 'en';
 ---
 
 <div
   class:list={['v3-studio-panel', `v3-studio-panel--${variant}`]}
   id={id}
-  aria-label={zh ? '工作室与产品' : 'Studio and products'}
+  aria-label={t('Studio and products', '工作室与产品')}
   data-v3-studio-panel
   hidden
 >
-  <a class="v3-studio-home" href={studioHome(lang)}>
+  <a class="v3-studio-home" href={studioHome(studioLang)}>
     <img src="/studio/mosuzo.svg" width="34" height="34" alt="" />
     <span class="v3-studio-home-copy">
       <span class="v3-studio-wordmark">Mosuzo <b>Studio</b></span>
-      <span class="v3-studio-home-label">{zh ? '工作室首页' : 'Studio home'}</span>
+      <span class="v3-studio-home-label">{t('Studio home', '工作室首页')}</span>
       <span class="v3-studio-home-note">
-        {zh ? '浏览 Mosuzo Studio 的产品。' : 'Browse products from Mosuzo Studio.'}
+        {t('Browse products from Mosuzo Studio.', '浏览 Mosuzo Studio 的产品。')}
       </span>
     </span>
     <span class="v3-studio-arrow" aria-hidden="true">↗</span>
@@ -45,16 +47,16 @@ const zh = lang === 'zh-cn';
         return (
           <a
             class="v3-studio-product"
-            href={active ? localizedPagePath(lang, '/') : productMenuHref(lang, product)}
+            href={active ? localizedPagePath(lang, '/') : productMenuHref(studioLang, product)}
             aria-current={active ? 'page' : undefined}
           >
             <img src={product.icon} width="30" height="30" alt="" />
             <span class="v3-studio-product-copy">
               <span class="v3-studio-product-name">{product.name}</span>
-              <span class="v3-studio-product-purpose">{product.purpose[lang]}</span>
+              <span class="v3-studio-product-purpose">{t(product.purpose.en, product.purpose['zh-cn'])}</span>
             </span>
             {active && (
-              <span class="v3-studio-chip">{zh ? '当前产品' : 'Current product'}</span>
+              <span class="v3-studio-chip">{t('Current product', '当前产品')}</span>
             )}
             {!active && product.siteUnavailable && (
               <span class="v3-studio-chip v3-studio-chip--alt">GitHub Releases</span>
@@ -65,8 +67,8 @@ const zh = lang === 'zh-cn';
     }
   </div>
 
-  <a class="v3-studio-all" href={studioProductsUrl(lang)}>
-    <span>{zh ? '查看全部产品' : 'View all products'}</span>
+  <a class="v3-studio-all" href={studioProductsUrl(studioLang)}>
+    <span>{t('View all products', '查看全部产品')}</span>
     <span aria-hidden="true">↗</span>
   </a>
 </div>

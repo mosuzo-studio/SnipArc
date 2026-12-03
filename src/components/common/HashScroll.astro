@@ -1,0 +1,7 @@
+<script is:inline>
+  document.addEventListener('astro:page-load', function () {
+    if (!location.hash) return;
+    const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (target) target.scrollIntoView({ behavior: 'instant' });
+  });
+</script>

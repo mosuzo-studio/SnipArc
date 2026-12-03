@@ -1,12 +1,13 @@
 ---
 interface Props {
   url: string;
-  zh: boolean;
+  zh?: boolean;
+  label?: string;
   class: string;
 }
 
-const { url, zh, class: className } = Astro.props;
-const downloadLabel = zh ? '下载 macOS 通用安装包（DMG）' : 'Download macOS Universal DMG';
+const { url, zh, label, class: className } = Astro.props;
+const downloadLabel = label ?? (zh ? '下载 macOS 通用安装包（DMG）' : 'Download macOS Universal DMG');
 ---
 
 <a

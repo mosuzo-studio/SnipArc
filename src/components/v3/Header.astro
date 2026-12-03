@@ -2,33 +2,25 @@
 import { languages, localizedPagePath, switchLocalePath } from '~/i18n/utils';
 import type { Lang } from '~/i18n/utils';
 import appMark from '~/assets/favicons/favicon.svg';
+import { siteTranslator } from '~/i18n/refresh';
 import StudioPanel from './StudioPanel.astro';
 import { getV3Copy } from './copy-intl';
 
 export interface Props {
   lang: Lang;
-  downloadUrl: string;
   homeRefresh?: boolean;
 }
 
-const { lang, downloadUrl } = Astro.props;
+const { lang } = Astro.props;
 const c = getV3Copy(lang);
-const refreshed = lang === 'en' || lang === 'zh-cn';
-const downloadLabel = refreshed ? (lang === 'zh-cn' ? '所有下载' : 'All downloads') : c.nav.cta;
+const t = siteTranslator(lang);
+const downloadLabel = t('All downloads', '所有下载');
 const l = (path: string) => localizedPagePath(lang, path);
-const navItems = refreshed
-  ? [
-      { text: c.nav.features, path: '/#features' },
-      { text: lang === 'zh-cn' ? '帮助' : 'Help', path: '/faq' },
-      { text: c.nav.changelog, path: '/changelog' },
-    ]
-  : [
-      { text: c.nav.features, path: '/#features' },
-      { text: c.nav.versions, path: '/versions' },
-      { text: c.nav.changelog, path: '/changelog' },
-      { text: c.nav.faq, path: '/faq' },
-      { text: c.nav.about, path: '/about' },
-    ];
+const navItems = [
+  { text: c.nav.features, path: '/#features' },
+  { text: t('Help', '帮助'), path: '/faq' },
+  { text: c.nav.changelog, path: '/changelog' },
+];
 
 /* The trigger carries a short code; the menu spells each language out. */
 const shortLabels: Record<Lang, string> = {
@@ -50,7 +42,7 @@ const shortLabels: Record<Lang, string> = {
 };
 
 const localeEntries = Object.entries(languages) as [Lang, string][];
-const studioLabel = lang === 'zh-cn' ? '工作室与产品' : 'Studio & products';
+const studioLabel = t('Studio & products', '工作室与产品');
 ---
 
 <header class="v3-header">
@@ -65,7 +57,7 @@ const studioLabel = lang === 'zh-cn' ? '工作室与产品' : 'Studio & products
         <a
           class="v3-navlink"
           href={l(item.path)}
-          data-astro-reload={refreshed && item.path.includes('#')}
+          data-astro-reload={item.path.includes('#')}
           aria-current={Astro.url.pathname.replace(/\/$/, '') === l(item.path) ? 'page' : undefined}
         >
           {item.text}
@@ -74,7 +66,7 @@ const studioLabel = lang === 'zh-cn' ? '工作室与产品' : 'Studio & products
     }
 
     {
-      refreshed && (
+      (
         <button
           class="v3-studio-trigger v3-studio-trigger--desktop"
           type="button"
@@ -98,7 +90,7 @@ const studioLabel = lang === 'zh-cn' ? '工作室与产品' : 'Studio & products
     }
 
     <div class="v3-nav-right">
-      <div class="v3-lang" data-v3-lang data-menu-behavior={refreshed ? 'click' : 'hover'}>
+      <div class="v3-lang" data-v3-lang data-menu-behavior="click">
         <button
           class="v3-lang-btn"
           type="button"
@@ -121,7 +113,12 @@ const studioLabel = lang === 'zh-cn' ? '工作室与产品' : 'Studio & products
         <div class="v3-lang-menu" data-v3-lang-menu>
           {
             localeEntries.map(([code, label]) => (
-              <a href={switchLocalePath(Astro.url, code)} lang={code} aria-current={code === lang ? 'true' : undefined}>
+              <a
+                href={switchLocalePath(Astro.url, code)}
+                lang={code}
+                data-astro-prefetch="false"
+                aria-current={code === lang ? 'true' : undefined}
+              >
                 {label}
               </a>
             ))
@@ -136,24 +133,20 @@ const studioLabel = lang === 'zh-cn' ? '工作室与产品' : 'Studio & products
         aria-label="GitHub"
       >
         <svg width="22" height="22" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
-          <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
+          <path
+            d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A7.995 7.995 0 0 0 16 8c0-4.42-3.58-8-8-8Z"
+          ></path>
         </svg>
       </a>
       <a
         class="v3-pill-dark"
-        href={refreshed ? l('/download') : downloadUrl}
-        aria-current={refreshed && Astro.url.pathname.replace(/\/$/, '') === l('/download') ? 'page' : undefined}
+        href={l('/download')}
+        aria-current={Astro.url.pathname.replace(/\/$/, '') === l('/download') ? 'page' : undefined}
       >
-        {
-          refreshed ? (
-            <>
-              <span class="v3-cta-full">{downloadLabel}</span>
-              <span class="v3-cta-short">{lang === 'zh-cn' ? '下载' : 'Download'}</span>
-            </>
-          ) : (
-            downloadLabel
-          )
-        }
+        <>
+          <span class="v3-cta-full">{downloadLabel}</span>
+          <span class="v3-cta-short">{t('Download', '下载')}</span>
+        </>
       </a>
 
       <button
@@ -168,13 +161,13 @@ const studioLabel = lang === 'zh-cn' ? '工作室与产品' : 'Studio & products
       </button>
     </div>
 
-    {refreshed && <StudioPanel lang={lang} current="sniparc" id="v3-studio-desktop" variant="desktop" />}
+    {(<StudioPanel lang={lang} current="sniparc" id="v3-studio-desktop" variant="desktop" />)}
   </div>
 
   <div class="v3-mobile-menu" id="v3-mobile-menu" hidden data-v3-menu>
     {navItems.map((item) => <a href={l(item.path)}>{item.text}</a>)}
     {
-      refreshed && (
+      (
         <div class="v3-mobile-studio">
           <button
             class="v3-studio-trigger v3-studio-trigger--mobile"
