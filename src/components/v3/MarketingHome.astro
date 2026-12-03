@@ -98,13 +98,13 @@ const shots: ReadonlyArray<{ id: string; image: ImageMetadata; label: string; al
   {
     id: 'annotate',
     image: chinese ? annotateZh : annotateEn,
-    label: t('Annotate in place', '在选区内标注'),
+    label: t('Annotate', '直接标注'),
     alt: t('A red rectangle and arrow added inside the SnipArc screenshot selection', '在 SnipArc 截图选区内直接画出的红色矩形和箭头'),
   },
   {
     id: 'scrolling',
     image: chinese ? scrollingActiveZh : scrollingActiveEn,
-    label: t('Capture long pages', '截取长页面'),
+    label: t('Scrolling Capture', '长截图'),
     alt: t(
       'SnipArc’s scrolling capture in progress, with the toolbar above the selected area and a stitched preview on the right',
       'SnipArc 正在采集长截图，选区上方显示工具栏，右侧显示实时拼接预览'
@@ -113,7 +113,7 @@ const shots: ReadonlyArray<{ id: string; image: ImageMetadata; label: string; al
   {
     id: 'ocr',
     image: chinese ? ocrZh : ocrEn,
-    label: t('Extract text offline', '离线提取文字'),
+    label: t('Offline OCR', '离线 OCR'),
     alt: t(
       'The selected document and its extracted text side by side in the Windows interface',
       '截图选区中的原文与离线 OCR 提取的文字并排显示'
@@ -122,7 +122,7 @@ const shots: ReadonlyArray<{ id: string; image: ImageMetadata; label: string; al
   {
     id: 'editor',
     image: chinese ? editorZh : editorEn,
-    label: t('View and edit images', '查看与编辑图片'),
+    label: t('View & edit', '查看与编辑'),
     alt: t(
       'SnipArc’s image editor showing an annotated route briefing',
       'SnipArc 图片编辑器正在标注一张路线简报'
