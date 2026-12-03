@@ -255,5 +255,15 @@
   "Screenshot, scrolling capture and screen recording, with clear annotations.": "Schermafbeeldingen, scrollopnamen en schermopnamen met annotaties.",
   "Find the app behind a window; inspect the tree and properties.": "Identificeer de app achter een venster en inspecteer de structuur en eigenschappen.",
   "Navigate, trim and edit long images.": "Bekijk lange afbeeldingen, snijd ze bij en bewerk ze.",
-  "Let viewers see your keys and clicks.": "Laat kijkers je toetsaanslagen en klikken zien."
+  "Let viewers see your keys and clicks.": "Laat kijkers je toetsaanslagen en klikken zien.",
+  "View the capture toolbar screenshot": "Schermafbeelding van de opnamewerkbalk bekijken",
+  "Select a region or window, then add arrows or highlight details right in the selection. Copy or save the annotated screenshot when you’re done.": "Selecteer een gebied of venster en voeg direct in de selectie pijlen toe of markeer details. Kopieer of sla de schermafbeelding met annotaties op als je klaar bent.",
+  "Windows screenshots · 8.4.1": "Windows-schermafbeeldingen · 8.4.1",
+  "A red rectangle and arrow added inside the SnipArc screenshot selection": "Rode rechthoek en rode pijl in de selectie van SnipArc",
+  "Scrolling Capture": "Scrollopname",
+  "SnipArc’s scrolling capture in progress, with the toolbar above the selected area and a stitched preview on the right": "Scrollopname in uitvoering in SnipArc, met de werkbalk boven de selectie en rechts een samengevoegd voorbeeld",
+  "The selected document and its extracted text side by side in the Windows interface": "Geselecteerd document en geëxtraheerde tekst naast elkaar in de Windows-interface",
+  "View & edit": "Bekijken en bewerken",
+  "SnipArc’s image editor showing an annotated route briefing": "De afbeeldingseditor van SnipArc toont een geannoteerde routebeschrijving",
+  "View the completed capture": "Resultaat van de scrollopname bekijken"
 }

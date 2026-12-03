@@ -255,5 +255,15 @@
   "Screenshot, scrolling capture and screen recording, with clear annotations.": "Capturas, capturas con desplazamiento y grabaciones con anotaciones.",
   "Find the app behind a window; inspect the tree and properties.": "Identifica la aplicación de una ventana y examina su árbol y sus propiedades.",
   "Navigate, trim and edit long images.": "Explora, recorta y edita imágenes largas.",
-  "Let viewers see your keys and clicks.": "Muestra al público las teclas y los clics."
+  "Let viewers see your keys and clicks.": "Muestra al público las teclas y los clics.",
+  "View the capture toolbar screenshot": "Ver la captura de pantalla de la barra de herramientas de captura",
+  "Select a region or window, then add arrows or highlight details right in the selection. Copy or save the annotated screenshot when you’re done.": "Selecciona un área o ventana y añade flechas o resalta detalles directamente en la selección. Cuando termines, copia o guarda la captura anotada.",
+  "Windows screenshots · 8.4.1": "Capturas de pantalla de Windows · 8.4.1",
+  "A red rectangle and arrow added inside the SnipArc screenshot selection": "Un rectángulo rojo y una flecha dibujados dentro de la selección de la captura de SnipArc",
+  "Scrolling Capture": "Captura con desplazamiento",
+  "SnipArc’s scrolling capture in progress, with the toolbar above the selected area and a stitched preview on the right": "Captura con desplazamiento de SnipArc en curso, con la barra de herramientas sobre el área seleccionada y la vista previa del montaje a la derecha",
+  "The selected document and its extracted text side by side in the Windows interface": "El documento seleccionado y su texto extraído, uno junto al otro en la interfaz de Windows",
+  "View & edit": "Ver y editar",
+  "SnipArc’s image editor showing an annotated route briefing": "El editor de imágenes de SnipArc muestra un informe de ruta con anotaciones",
+  "View the completed capture": "Ver el resultado de la captura con desplazamiento"
 }

@@ -255,5 +255,15 @@
   "Screenshot, scrolling capture and screen recording, with clear annotations.": "Zrzuty ekranu, zrzuty z przewijaniem i nagrania z adnotacjami.",
   "Find the app behind a window; inspect the tree and properties.": "Zidentyfikuj aplikację okna, sprawdź drzewo i właściwości.",
   "Navigate, trim and edit long images.": "Przeglądaj, przycinaj i edytuj długie obrazy.",
-  "Let viewers see your keys and clicks.": "Pokaż widzom naciskane klawisze i kliknięcia."
+  "Let viewers see your keys and clicks.": "Pokaż widzom naciskane klawisze i kliknięcia.",
+  "View the capture toolbar screenshot": "Wyświetl zrzut paska narzędzi przechwytywania",
+  "Select a region or window, then add arrows or highlight details right in the selection. Copy or save the annotated screenshot when you’re done.": "Zaznacz obszar lub okno, a następnie dodaj strzałki albo wyróżnij szczegóły bezpośrednio w zaznaczeniu. Po zakończeniu skopiuj lub zapisz zrzut z adnotacjami.",
+  "Windows screenshots · 8.4.1": "Zrzuty ekranu w Windows · 8.4.1",
+  "A red rectangle and arrow added inside the SnipArc screenshot selection": "Czerwony prostokąt i czerwona strzałka narysowane w zaznaczeniu zrzutu SnipArc",
+  "Scrolling Capture": "Zrzut z przewijaniem",
+  "SnipArc’s scrolling capture in progress, with the toolbar above the selected area and a stitched preview on the right": "SnipArc wykonuje zrzut z przewijaniem: pasek narzędzi znajduje się nad zaznaczonym obszarem, a po prawej widać podgląd połączonego obrazu",
+  "The selected document and its extracted text side by side in the Windows interface": "Zaznaczony dokument i wyodrębniony tekst obok siebie w interfejsie Windows",
+  "View & edit": "Wyświetl i edytuj",
+  "SnipArc’s image editor showing an annotated route briefing": "Edytor obrazów SnipArc pokazuje briefing trasy z adnotacjami",
+  "View the completed capture": "Wyświetl gotowy zrzut"
 }

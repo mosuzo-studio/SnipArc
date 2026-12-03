@@ -255,5 +255,15 @@
   "Screenshot, scrolling capture and screen recording, with clear annotations.": "Skärmbilder, rullande skärmbilder och skärminspelningar med annotering.",
   "Find the app behind a window; inspect the tree and properties.": "Identifiera appen bakom ett fönster och granska träd och egenskaper.",
   "Navigate, trim and edit long images.": "Bläddra i, beskär och redigera långa bilder.",
-  "Let viewers see your keys and clicks.": "Visa dina tangenttryckningar och klick för tittarna."
+  "Let viewers see your keys and clicks.": "Visa dina tangenttryckningar och klick för tittarna.",
+  "View the capture toolbar screenshot": "Visa skärmbilden av verktygsfältet",
+  "Select a region or window, then add arrows or highlight details right in the selection. Copy or save the annotated screenshot when you’re done.": "Markera ett område eller fönster och lägg till pilar eller markera detaljer direkt i markeringen. Kopiera eller spara skärmbilden med annoteringar när du är klar.",
+  "Windows screenshots · 8.4.1": "Skärmbilder från Windows · 8.4.1",
+  "A red rectangle and arrow added inside the SnipArc screenshot selection": "En röd rektangel och en röd pil ritade i markeringen i skärmbilden från SnipArc",
+  "Scrolling Capture": "Rullande skärmbild",
+  "SnipArc’s scrolling capture in progress, with the toolbar above the selected area and a stitched preview on the right": "SnipArc tar en rullande skärmbild, med verktygsfältet ovanför det markerade området och en förhandsvisning av den sammanfogade bilden till höger",
+  "The selected document and its extracted text side by side in the Windows interface": "Det markerade dokumentet och den extraherade texten sida vid sida i Windows-gränssnittet",
+  "View & edit": "Visa och redigera",
+  "SnipArc’s image editor showing an annotated route briefing": "SnipArcs bildredigerare visar en ruttbriefing med annoteringar",
+  "View the completed capture": "Visa den färdiga skärmbilden"
 }

@@ -255,5 +255,15 @@
   "Screenshot, scrolling capture and screen recording, with clear annotations.": "Снимки экрана, снимки с прокруткой и записи с пометками.",
   "Find the app behind a window; inspect the tree and properties.": "Определите приложение окна, изучите дерево и свойства.",
   "Navigate, trim and edit long images.": "Просматривайте, обрезайте и редактируйте длинные изображения.",
-  "Let viewers see your keys and clicks.": "Покажите зрителям нажатия клавиш и щелчки."
+  "Let viewers see your keys and clicks.": "Покажите зрителям нажатия клавиш и щелчки.",
+  "View the capture toolbar screenshot": "Открыть снимок панели инструментов захвата",
+  "Select a region or window, then add arrows or highlight details right in the selection. Copy or save the annotated screenshot when you’re done.": "Выделите область или окно, добавьте стрелки или подсветите важные детали прямо в области выделения. Готовый снимок с пометками можно скопировать или сохранить.",
+  "Windows screenshots · 8.4.1": "Снимки экрана Windows · 8.4.1",
+  "A red rectangle and arrow added inside the SnipArc screenshot selection": "Красный прямоугольник и красная стрелка, нарисованные внутри выделенной области снимка SnipArc",
+  "Scrolling Capture": "Снимок с прокруткой",
+  "SnipArc’s scrolling capture in progress, with the toolbar above the selected area and a stitched preview on the right": "SnipArc выполняет снимок с прокруткой: панель инструментов над выделенной областью, справа — предпросмотр склеенного изображения",
+  "The selected document and its extracted text side by side in the Windows interface": "Выделенный документ и извлечённый из него текст рядом друг с другом в интерфейсе Windows",
+  "View & edit": "Открыть и изменить",
+  "SnipArc’s image editor showing an annotated route briefing": "Редактор изображений SnipArc показывает план маршрута с пометками",
+  "View the completed capture": "Открыть готовый снимок с прокруткой"
 }

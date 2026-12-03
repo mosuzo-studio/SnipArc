@@ -118,7 +118,7 @@
   "Thinking face": "Faccina pensierosa",
   "Grinning face with sweat": "Sorriso con sudore",
   "More emoji": "Altri emoji",
-  "Magnifier": "Lente d'ingrandimento",
+  "Magnifier": "Lente d’ingrandimento",
   "Solid": "Continuo",
   "Dashed": "Tratteggiato",
   "Eraser": "Gomma",
@@ -255,5 +255,15 @@
   "Screenshot, scrolling capture and screen recording, with clear annotations.": "Screenshot, cattura a scorrimento e registrazione con annotazioni.",
   "Find the app behind a window; inspect the tree and properties.": "Identifica l’app di una finestra, esplora l’albero e le proprietà.",
   "Navigate, trim and edit long images.": "Sfoglia, ritaglia e modifica le immagini lunghe.",
-  "Let viewers see your keys and clicks.": "Mostra a chi guarda tasti e clic."
+  "Let viewers see your keys and clicks.": "Mostra a chi guarda tasti e clic.",
+  "View the capture toolbar screenshot": "Mostra lo screenshot della barra degli strumenti di cattura",
+  "Select a region or window, then add arrows or highlight details right in the selection. Copy or save the annotated screenshot when you’re done.": "Seleziona un’area o una finestra, poi aggiungi frecce o metti in risalto i dettagli direttamente nella selezione. Al termine, copia o salva lo screenshot annotato.",
+  "Windows screenshots · 8.4.1": "Screenshot di Windows · 8.4.1",
+  "A red rectangle and arrow added inside the SnipArc screenshot selection": "Rettangolo e freccia rossi nella selezione dello screenshot di SnipArc",
+  "Scrolling Capture": "Cattura a scorrimento",
+  "SnipArc’s scrolling capture in progress, with the toolbar above the selected area and a stitched preview on the right": "Cattura a scorrimento in corso in SnipArc, con la barra degli strumenti sopra la selezione e un’anteprima unita a destra",
+  "The selected document and its extracted text side by side in the Windows interface": "Documento selezionato e testo estratto affiancati nell’interfaccia di Windows",
+  "View & edit": "Visualizza e modifica",
+  "SnipArc’s image editor showing an annotated route briefing": "L’editor di immagini di SnipArc mostra un briefing di percorso annotato",
+  "View the completed capture": "Mostra il risultato della cattura a scorrimento"
 }

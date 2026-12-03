@@ -255,5 +255,15 @@
   "Magnification": "放大倍率",
   "Swap languages": "交換語言",
   "Translate again": "重新翻譯",
-  "Compare": "比較"
+  "Compare": "比較",
+  "View the capture toolbar screenshot": "查看截圖工具列實際畫面",
+  "Select a region or window, then add arrows or highlight details right in the selection. Copy or save the annotated screenshot when you’re done.": "框選區域或視窗，直接在選取範圍裡畫箭頭、標出重點。標註完成後即可複製或儲存截圖。",
+  "Windows screenshots · 8.4.1": "Windows 實機截圖 · 8.4.1",
+  "A red rectangle and arrow added inside the SnipArc screenshot selection": "在 SnipArc 截圖選取範圍內直接畫出的紅色矩形和箭頭",
+  "Scrolling Capture": "捲動截圖",
+  "SnipArc’s scrolling capture in progress, with the toolbar above the selected area and a stitched preview on the right": "SnipArc 正在進行捲動截圖，選取範圍上方顯示工具列，右側顯示即時拼接預覽",
+  "The selected document and its extracted text side by side in the Windows interface": "截圖選取範圍中的文件與離線 OCR 擷取的文字在 Windows 介面中並排顯示",
+  "View & edit": "查看與編輯",
+  "SnipArc’s image editor showing an annotated route briefing": "SnipArc 圖片編輯器正在標註一張路線簡報",
+  "View the completed capture": "查看捲動截圖結果"
 }

@@ -255,5 +255,15 @@
   "Magnification": "Vergrößerung",
   "Swap languages": "Sprachen tauschen",
   "Translate again": "Erneut übersetzen",
-  "Compare": "Vergleichen"
+  "Compare": "Vergleichen",
+  "View the capture toolbar screenshot": "Screenshot der Aufnahme-Symbolleiste anzeigen",
+  "Select a region or window, then add arrows or highlight details right in the selection. Copy or save the annotated screenshot when you’re done.": "Wähle einen Bereich oder ein Fenster aus und füge direkt in der Auswahl Pfeile hinzu oder markiere Details. Kopiere oder speichere den annotierten Screenshot, wenn du fertig bist.",
+  "Windows screenshots · 8.4.1": "Windows-Screenshots · 8.4.1",
+  "A red rectangle and arrow added inside the SnipArc screenshot selection": "Rotes Rechteck und roter Pfeil in der Auswahl von SnipArc",
+  "Scrolling Capture": "Scrollaufnahme",
+  "SnipArc’s scrolling capture in progress, with the toolbar above the selected area and a stitched preview on the right": "Laufende Scrollaufnahme in SnipArc mit Symbolleiste über der Auswahl und zusammengefügter Vorschau rechts",
+  "The selected document and its extracted text side by side in the Windows interface": "Ausgewähltes Dokument und extrahierter Text nebeneinander in der Windows-Oberfläche",
+  "View & edit": "Ansehen und bearbeiten",
+  "SnipArc’s image editor showing an annotated route briefing": "Der Bildeditor von SnipArc zeigt ein annotiertes Routenbriefing",
+  "View the completed capture": "Fertige Scrollaufnahme anzeigen"
 }

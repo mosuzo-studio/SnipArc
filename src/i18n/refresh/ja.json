@@ -57,7 +57,7 @@
   "The link may have changed. Choose a destination below to keep going.": "リンクが変更された可能性があります。以下から行き先を選んでください。",
   "Back to home": "ホームに戻る",
   "Download": "ダウンロード",
-  "GOOD TO KNOW": "よくある質問",
+  "GOOD TO KNOW": "知っておきたいこと",
   "Get started. Keep going.": "SnipArc を使い始める",
   "Capture toolbar": "キャプチャツールバー",
   "Choose the Classic or Full layout on your first Windows capture. Select a tool icon below to find its secondary toolbar.": "Windows で初めて撮影するときは、クラシックまたはフルレイアウトを選べます。下のツールアイコンを選ぶと、対応するサブツールバーが見つかります。",
@@ -255,5 +255,15 @@
   "Magnification": "拡大率",
   "Swap languages": "言語を入れ替える",
   "Translate again": "もう一度翻訳",
-  "Compare": "比較"
+  "Compare": "比較",
+  "View the capture toolbar screenshot": "キャプチャツールバーの実画面を見る",
+  "Select a region or window, then add arrows or highlight details right in the selection. Copy or save the annotated screenshot when you’re done.": "範囲またはウィンドウを選択し、選択範囲に直接矢印を描いたり、要点を強調したりできます。注釈を付けたら、そのままコピーまたは保存できます。",
+  "Windows screenshots · 8.4.1": "Windows の実機スクリーンショット · 8.4.1",
+  "A red rectangle and arrow added inside the SnipArc screenshot selection": "SnipArc の選択範囲内に直接描いた赤い四角形と矢印",
+  "Scrolling Capture": "長尺キャプチャ",
+  "SnipArc’s scrolling capture in progress, with the toolbar above the selected area and a stitched preview on the right": "長尺キャプチャの実行中、選択範囲の上にツールバー、右側につなぎ合わせたプレビューを表示する SnipArc",
+  "The selected document and its extracted text side by side in the Windows interface": "Windows の画面で、選択した文書とオフライン OCR で抽出したテキストを並べて表示",
+  "View & edit": "表示と編集",
+  "SnipArc’s image editor showing an annotated route briefing": "ルートの説明資料に注釈を付けている SnipArc の画像エディター",
+  "View the completed capture": "長尺キャプチャの結果を見る"
 }
