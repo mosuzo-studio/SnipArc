@@ -250,5 +250,10 @@
   "Swap languages": "언어 바꾸기",
   "Translate again": "다시 번역",
   "Compare": "비교",
-  "Capture, annotate, and pin screenshots with SnipArc for Windows and macOS. Extract text from screenshots with offline OCR.": "Windows와 macOS용 SnipArc로 화면을 캡처하고, 주석을 달고, 바탕 화면에 고정하세요. 오프라인 OCR로 스크린샷에서 텍스트를 추출합니다."
+  "Capture, annotate, and pin screenshots with SnipArc for Windows and macOS. Extract text from screenshots with offline OCR.": "Windows와 macOS용 SnipArc로 화면을 캡처하고, 주석을 달고, 바탕 화면에 고정하세요. 오프라인 OCR로 스크린샷에서 텍스트를 추출합니다.",
+  "Capture the point, mark it, share it.": "핵심을 캡처해 표시하고 공유하세요.",
+  "Screenshot, scrolling capture and screen recording, with clear annotations.": "스크린샷, 스크롤 캡처, 화면 녹화에 주석을 추가하세요.",
+  "Find the app behind a window; inspect the tree and properties.": "창을 소유한 앱을 찾아 트리와 속성을 살펴보세요.",
+  "Navigate, trim and edit long images.": "긴 이미지를 탐색하고 자르고 편집하세요.",
+  "Let viewers see your keys and clicks.": "시청자에게 키 입력과 클릭을 보여 주세요."
 }

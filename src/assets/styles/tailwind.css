@@ -1,4 +1,8 @@
-@import 'tailwindcss';
+@import 'tailwindcss' source('../../');
+
+/* These former layouts are retained as references and have no published routes. */
+@source not '../../components/localization';
+@source not '../../components/widgets';
 
 @plugin "@tailwindcss/typography";
 

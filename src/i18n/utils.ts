@@ -72,11 +72,8 @@ export function localizedPath(lang: Lang, path = '/'): string {
   return hash ? `${localized.replace(/\/$/, '') || '/'}#${hash}` : localized;
 }
 
-/** The English and Simplified Chinese legal texts are maintained as source documents. */
-const LEGAL_PATHS = new Set(['/privacy', '/terms']);
-
 export function localizedPagePath(lang: Lang, path: string): string {
-  if (LEGAL_PATHS.has(path) && lang !== 'en' && lang !== 'zh-cn') return localizedPath('en', path);
+  if (path === '/privacy' && lang !== 'en' && lang !== 'zh-cn') return localizedPath('en', path);
   return localizedPath(lang, path);
 }
 

@@ -1,24 +1,41 @@
 ---
-title: 'Updates'
-layout: '~/layouts/MarkdownLayout.astro'
+title: "Release-informatie"
+layout: "~/layouts/MarkdownLayout.astro"
+showReleaseDates: true
 ---
 
-# SnipArc Release Notes
+[Bekijk de downloads](/nl/download)
 
-**📫 Feedback**
+## v8.4.1
 
-Settings → About → Feedback & suggestions
+- Offline OCR, uitsnijden met AI en de AI-gum worden bij het eerste gebruik gedownload, met voortgang, snelheid, hervatten en proxy. Het Windows-installatieprogramma is ongeveer 13 MB.
+- Bij de eerste opname kies je een werkbalkindeling en volg je de download in hetzelfde venster.
+- De afbeeldingsviewer en -editor zijn ingebouwd. Open op macOS de universele DMG en sleep SnipArc naar Apps.
+- Op het Chinese vasteland krijgt een lokale mirror voorrang, met GitHub als alternatief. Vastlopende downloads, meldingen op de achtergrond en proxy-instellingen zijn hersteld. Er zijn 44 vertalingen toegevoegd.
 
-**ℹ️ For the latest release notes, see the [English changelog](/changelog). This localized version will follow with updates.**
+## v8.4.0 — SnipArc voor macOS
 
-<ul class="version-index">
-  <li class="is-new"><a href="#sniparc-v7208">v7.20.8<span class="tag">Current</span></a></li>
-</ul>
+- Ondersteunt macOS 15.0 en nieuwer. De universele DMG voor Intel en Apple Silicon bevat SnipArc en ImagePerch.
+- Gebieds- en vensteropname, annoteren, vastmaken en offline OCR. Gebruik de menubalk om een opname te starten of instellingen te openen.
+- Start bij inloggen, controleer updates, verifieer DMG-downloads en hervat downloads. Vervang de apps in Apps om te updaten.
+- Scrollopname, scherm- en GIF-opname en WindowSift zijn beschikbaar voor Windows. Op macOS zijn de runtime en modellen voor uitsnijden met AI en de AI-gum vereist.
 
----
+## v8.3.0
 
-## SnipArc v7.20.8
+- Feedback en beoordelingen in de app, stemmen op functies, eerste indrukken en contactregistratie.
+- Standaardbestandsnaam: SnipArc_YYYY-MM-DD_HH-mm-ss.png. Snel opslaan, automatisch opslaan en back-ups van vastgemaakte afbeeldingen gebruiken atomaire schrijfbewerkingen.
+- Opnamen en resultaatvensters sluiten de eigen vensters uit. Externe vensters die later verschijnen, worden overgeslagen en de detectie wordt herhaald.
+- MSAA verkort detectie van grote tabellen van 195 ms of meer naar ongeveer 5 ms. Een vastlopend detectiekader bij verloren muisbewegingen is hersteld.
 
-**Released:** 2026-11-16
+## v8.2.0
 
-Initial public website release. See the [English changelog](/changelog) for details.
+- Vastgemaakte afbeeldingen ondersteunen uitsnijden met AI, AI-gum en offline OCR. Selecteer en kopieer tekst op de afbeelding.
+- Aanpasbare muisacties, betere tooltips en stickersneltoetsen, en betere herhaling bij het registreren van sneltoetsen. Feedback en geschoonde diagnostische export toegevoegd.
+
+## v7.20.8
+
+Historische versie. De schermafbeeldingen op de site komen uit SnipArc v7.20.9.
+
+Het voorbeeld toont selecteren, annoteren, kopiëren en opslaan. Functies en bestanden hangen af van de versie.
+
+[Lees de hulp](/nl/faq)

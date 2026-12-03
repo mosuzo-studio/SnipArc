@@ -250,5 +250,10 @@
   "Swap languages": "Intercambiar idiomas",
   "Translate again": "Volver a traducir",
   "Compare": "Comparar",
-  "Capture, annotate, and pin screenshots with SnipArc for Windows and macOS. Extract text from screenshots with offline OCR.": "Captura, anota y fija capturas de pantalla con SnipArc para Windows y macOS. Extrae texto de las capturas con OCR sin conexión."
+  "Capture, annotate, and pin screenshots with SnipArc for Windows and macOS. Extract text from screenshots with offline OCR.": "Captura, anota y fija capturas de pantalla con SnipArc para Windows y macOS. Extrae texto de las capturas con OCR sin conexión.",
+  "Capture the point, mark it, share it.": "Captura lo importante, márcalo y compártelo.",
+  "Screenshot, scrolling capture and screen recording, with clear annotations.": "Capturas, capturas con desplazamiento y grabaciones con anotaciones.",
+  "Find the app behind a window; inspect the tree and properties.": "Identifica la aplicación de una ventana y examina su árbol y sus propiedades.",
+  "Navigate, trim and edit long images.": "Explora, recorta y edita imágenes largas.",
+  "Let viewers see your keys and clicks.": "Muestra al público las teclas y los clics."
 }

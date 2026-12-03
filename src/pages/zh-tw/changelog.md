@@ -1,24 +1,41 @@
 ---
-title: '更新紀錄'
-layout: '~/layouts/MarkdownLayout.astro'
+title: "版本資訊"
+layout: "~/layouts/MarkdownLayout.astro"
+showReleaseDates: true
 ---
 
-# SnipArc Release Notes
+[查看下載頁面](/zh-tw/download)
 
-**📫 Feedback**
+## v8.4.1
 
-Settings → About → Feedback & suggestions
+- 離線 OCR、AI 去背與 AI 擦除改為首次使用時下載，支援進度、即時速度、續傳及代理伺服器。Windows 安裝程式約 13 MB。
+- 首次截圖會引導選擇工具列配置，並在同一視窗顯示 AI 下載進度。
+- SnipArc 內建圖片檢視與編輯。在 macOS 開啟通用 DMG，將 SnipArc 拖入「應用程式」。
+- 中國大陸優先使用境內鏡像，失敗時切換至 GitHub。修正下載卡住、背景下載完成無通知和代理設定未生效的問題，補齊 44 條翻譯。
 
-**ℹ️ For the latest release notes, see the [English changelog](/changelog). This localized version will follow with updates.**
+## v8.4.0 — SnipArc 首次支援 macOS
 
-<ul class="version-index">
-  <li class="is-new"><a href="#sniparc-v7208">v7.20.8<span class="tag">Current</span></a></li>
-</ul>
+- 支援 macOS 15.0 或更新版本。Intel 與 Apple Silicon 共用一個內含 SnipArc 和 ImagePerch 的通用 DMG。
+- 支援區域與視窗截圖、標註、釘選到桌面、離線 OCR，可從選單列進入截圖與設定。
+- 新增登入時啟動、更新檢查及 DMG 驗證。更新時取代「應用程式」內的應用程式。中斷後可續傳。
+- 捲動截圖、螢幕錄製、GIF 錄製及 WindowSift 可在 Windows 使用。macOS 的 AI 去背與 AI 擦除需要執行環境及模型。
 
----
+## v8.3.0
 
-## SnipArc v7.20.8
+- 新增應用程式內回饋及評分，支援功能投票、初次體驗和後續聯絡。
+- 預設檔名為 SnipArc_YYYY-MM-DD_HH-mm-ss.png。快速儲存、自動儲存與釘選備份使用原子寫入，避免產生不完整的檔案。
+- 錄製結果視窗與截圖會避開程式自身視窗。略過截圖後出現的外部視窗並重新偵測。
+- 大型表格改用 MSAA，辨識從 195 毫秒以上降至約 5 毫秒。修正滑鼠移動事件遺失導致辨識框位置不更新。
 
-**Released:** 2026-11-16
+## v8.2.0
 
-Initial public website release. See the [English changelog](/changelog) for details.
+- 釘選圖片支援 AI 去背、AI 擦除與離線 OCR，可直接選取及複製文字。
+- 改善自訂滑鼠操作、工具列提示、貼紙快捷項目與啟動時快捷鍵重試。新增意見回饋及經去除敏感資訊的診斷資料匯出。
+
+## v7.20.8
+
+歷史版本。網站畫面使用 SnipArc v7.20.9。
+
+示範流程包括框選、標註、複製或儲存。功能和資源依版本而異。
+
+[查看使用說明](/zh-tw/faq)

@@ -1,24 +1,41 @@
 ---
-title: '업데이트'
-layout: '~/layouts/MarkdownLayout.astro'
+title: "릴리스 정보"
+layout: "~/layouts/MarkdownLayout.astro"
+showReleaseDates: true
 ---
 
-# SnipArc Release Notes
+[다운로드 페이지 보기](/ko/download)
 
-**📫 Feedback**
+## v8.4.1
 
-Settings → About → Feedback & suggestions
+- 오프라인 OCR, AI 배경 제거 및 AI 지우개는 처음 사용할 때 다운로드합니다. 진행률, 실시간 속도, 이어받기와 프록시를 지원하며 Windows 설치 프로그램은 약 13 MB입니다.
+- 첫 캡처에서 도구 모음 레이아웃을 선택하고 같은 창에서 AI 다운로드 진행을 봅니다.
+- 이미지 뷰어와 편집기를 내장했습니다. macOS에서는 유니버설 DMG를 열고 SnipArc를 응용 프로그램으로 옮기세요.
+- 중국 본토에서는 국내 미러를 우선하고 실패하면 GitHub를 사용합니다. 다운로드 정지, 백그라운드 완료 알림, 프록시 문제를 수정하고 번역 44개를 추가했습니다.
 
-**ℹ️ For the latest release notes, see the [English changelog](/changelog). This localized version will follow with updates.**
+## v8.4.0 — SnipArc의 첫 macOS 버전
 
-<ul class="version-index">
-  <li class="is-new"><a href="#sniparc-v7208">v7.20.8<span class="tag">Current</span></a></li>
-</ul>
+- macOS 15.0 이상을 지원합니다. Intel과 Apple Silicon 공용 DMG에 SnipArc와 ImagePerch가 포함됩니다.
+- 영역과 창 캡처, 주석, 바탕 화면 고정, 오프라인 OCR을 지원하고 메뉴 막대에서 캡처 및 설정을 열 수 있습니다.
+- 로그인 시 실행, 업데이트 확인, DMG 검증 및 끊긴 다운로드 이어받기를 지원합니다. 업데이트하려면 응용 프로그램 폴더의 앱을 교체하세요.
+- 스크롤 캡처, 화면 및 GIF 녹화, WindowSift는 Windows에서 사용할 수 있습니다. macOS에서는 AI 배경 제거와 AI 지우개에 런타임과 모델이 필요합니다.
 
----
+## v8.3.0
 
-## SnipArc v7.20.8
+- 앱 내 의견 및 평가를 추가했습니다. 기능 투표, 첫 사용 의견, 후속 연락을 지원합니다.
+- 기본 파일명은 SnipArc_YYYY-MM-DD_HH-mm-ss.png입니다. 빠른 저장, 자동 저장, 고정 이미지 백업은 원자적으로 기록되어 불완전한 파일을 방지합니다.
+- 녹화 결과 창과 캡처에서 앱 자체 창을 제외합니다. 캡처 후 나타난 외부 창을 건너뛰고 다시 감지합니다.
+- 대형 표의 UI 자동화에서 MSAA 적중 검사를 사용해 195ms 이상이던 인식을 약 5ms로 줄였습니다. 마우스 이벤트 누락으로 인식 테두리가 이전 위치에 남는 문제를 수정했습니다.
 
-**Released:** 2026-11-16
+## v8.2.0
 
-Initial public website release. See the [English changelog](/changelog) for details.
+- 고정 이미지에서 AI 배경 제거, AI 지우개, 오프라인 OCR로 작업하고 텍스트를 바로 선택해 복사할 수 있습니다.
+- 고정 이미지의 마우스 동작을 설정할 수 있습니다. 도구 모음 설명, 스티커 단축키, 시작 시 단축키 재시도를 개선했습니다. 앱 내 의견 제출과 민감 정보를 가린 진단 패키지 내보내기를 추가했습니다.
+
+## v7.20.8
+
+이전 버전입니다. 사이트 스크린샷은 SnipArc v7.20.9에서 찍었습니다.
+
+예시는 영역 선택, 주석, 복사 및 저장을 보여 줍니다. 기능과 구성 요소는 버전에 따라 다릅니다.
+
+[사용 도움말 보기](/ko/faq)

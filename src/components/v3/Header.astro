@@ -1,6 +1,7 @@
 ---
 import { languages, localizedPagePath, switchLocalePath } from '~/i18n/utils';
 import type { Lang } from '~/i18n/utils';
+import { Icon } from 'astro-icon/components';
 import appMark from '~/assets/favicons/favicon.svg';
 import { siteTranslator } from '~/i18n/refresh';
 import StudioPanel from './StudioPanel.astro';
@@ -57,7 +58,7 @@ const studioLabel = t('Studio & products', '工作室与产品');
         <a
           class="v3-navlink"
           href={l(item.path)}
-          data-astro-reload={item.path.includes('#')}
+          data-astro-reload={item.path.includes('#') || undefined}
           aria-current={Astro.url.pathname.replace(/\/$/, '') === l(item.path) ? 'page' : undefined}
         >
           {item.text}
@@ -65,41 +66,38 @@ const studioLabel = t('Studio & products', '工作室与产品');
       ))
     }
 
-    {
-      (
-        <button
-          class="v3-studio-trigger v3-studio-trigger--desktop"
-          type="button"
-          aria-expanded="false"
-          aria-controls="v3-studio-desktop"
-          data-v3-studio-trigger
-        >
-          {studioLabel}
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path
-              d="M6 9.5l6 6 6-6"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            />
-          </svg>
-        </button>
-      )
-    }
+    <button
+      class="v3-studio-trigger v3-studio-trigger--desktop"
+      type="button"
+      aria-expanded="false"
+      aria-controls="v3-studio-desktop"
+      data-v3-studio-trigger
+    >
+      {studioLabel}
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M6 9.5l6 6 6-6"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
 
     <div class="v3-nav-right">
-      <div class="v3-lang" data-v3-lang data-menu-behavior="click">
+      <div class="v3-lang" data-v3-lang>
         <button
           class="v3-lang-btn"
           type="button"
-          aria-haspopup="true"
+          aria-controls="v3-language-list"
           aria-expanded="false"
-          aria-label={c.nav.language}
+          aria-label={c.nav.language + " · " + languages[lang]}
           data-v3-lang-toggle
         >
-          {shortLabels[lang] ?? shortLabels.en}
+          <Icon class="v3-lang-icon" name="tabler:world" aria-hidden="true" />
+          <span class="v3-lang-code">{shortLabels[lang]}</span>
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path
               d="M6 9.5l6 6 6-6"
@@ -110,12 +108,14 @@ const studioLabel = t('Studio & products', '工作室与产品');
               stroke-linejoin="round"></path>
           </svg>
         </button>
-        <div class="v3-lang-menu" data-v3-lang-menu>
+        <div class="v3-lang-menu" id="v3-language-list" data-v3-lang-menu>
           {
             localeEntries.map(([code, label]) => (
               <a
                 href={switchLocalePath(Astro.url, code)}
                 lang={code}
+                hreflang={code}
+                dir="auto"
                 data-astro-prefetch="false"
                 aria-current={code === lang ? 'true' : undefined}
               >
@@ -143,10 +143,8 @@ const studioLabel = t('Studio & products', '工作室与产品');
         href={l('/download')}
         aria-current={Astro.url.pathname.replace(/\/$/, '') === l('/download') ? 'page' : undefined}
       >
-        <>
-          <span class="v3-cta-full">{downloadLabel}</span>
-          <span class="v3-cta-short">{t('Download', '下载')}</span>
-        </>
+        <span class="v3-cta-full">{downloadLabel}</span>
+        <span class="v3-cta-short">{t('Download', '下载')}</span>
       </a>
 
       <button
@@ -161,41 +159,43 @@ const studioLabel = t('Studio & products', '工作室与产品');
       </button>
     </div>
 
-    {(<StudioPanel lang={lang} current="sniparc" id="v3-studio-desktop" variant="desktop" />)}
+    <StudioPanel lang={lang} current="sniparc" id="v3-studio-desktop" variant="desktop" />
   </div>
 
   <div class="v3-mobile-menu" id="v3-mobile-menu" hidden data-v3-menu>
     {navItems.map((item) => <a href={l(item.path)}>{item.text}</a>)}
-    {
-      (
-        <div class="v3-mobile-studio">
-          <button
-            class="v3-studio-trigger v3-studio-trigger--mobile"
-            type="button"
-            aria-expanded="false"
-            aria-controls="v3-studio-mobile"
-            data-v3-studio-trigger
-          >
-            {studioLabel}
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                d="M6 9.5l6 6 6-6"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-            </svg>
-          </button>
-          <StudioPanel lang={lang} current="sniparc" id="v3-studio-mobile" variant="mobile" />
-        </div>
-      )
-    }
+    <div class="v3-mobile-studio">
+      <button
+        class="v3-studio-trigger v3-studio-trigger--mobile"
+        type="button"
+        aria-expanded="false"
+        aria-controls="v3-studio-mobile"
+        data-v3-studio-trigger
+      >
+        {studioLabel}
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M6 9.5l6 6 6-6"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </button>
+      <StudioPanel lang={lang} current="sniparc" id="v3-studio-mobile" variant="mobile" />
+    </div>
   </div>
 </header>
 
 <script>
+  let navigationListeners = new AbortController();
+  document.addEventListener('astro:before-swap', () => {
+    navigationListeners.abort();
+    navigationListeners = new AbortController();
+  });
+
   function initV3MobileMenu() {
     const button = document.querySelector<HTMLButtonElement>('[data-v3-burger]');
     const menu = document.querySelector<HTMLElement>('[data-v3-menu]');
@@ -225,13 +225,13 @@ const studioLabel = t('Studio & products', '工作室与产品');
         setOpen(false);
         button.focus();
       }
-    });
+    }, { signal: navigationListeners.signal });
 
     document.addEventListener('click', (event) => {
       if (menu.hidden || !(event.target instanceof Node)) return;
       if (button.contains(event.target) || menu.contains(event.target)) return;
       setOpen(false);
-    });
+    }, { signal: navigationListeners.signal });
   }
 
   initV3MobileMenu();
@@ -243,56 +243,62 @@ const studioLabel = t('Studio & products', '工作室与产品');
     if (!wrapper || !toggle || toggle.dataset.wired === '1') return;
     toggle.dataset.wired = '1';
 
-    const canHover = window.matchMedia('(hover: hover)').matches && wrapper.dataset.menuBehavior !== 'click';
+    const hover = window.matchMedia('(any-hover: hover)');
+    const isOpen = () => wrapper.classList.contains('is-open');
+    let closeTimer: number | undefined;
 
     const setOpen = (open: boolean) => {
+      window.clearTimeout(closeTimer);
       wrapper.classList.toggle('is-open', open);
       toggle.setAttribute('aria-expanded', String(open));
     };
 
-    let closeTimer: number | undefined;
-    const cancelClose = () => {
-      if (closeTimer !== undefined) {
-        window.clearTimeout(closeTimer);
-        closeTimer = undefined;
-      }
-    };
+    if (hover.matches && wrapper.matches(':hover')) setOpen(true);
 
-    if (canHover) {
-      // Same contract as the download split in Home.astro: hovering the trigger
-      // opens the list; leaving the control closes it after a grace period long
-      // enough for the pointer to cross the gap down into the list.
-      wrapper.addEventListener('pointerenter', cancelClose);
-      toggle.addEventListener('pointerenter', () => {
-        cancelClose();
-        setOpen(true);
-      });
-      wrapper.addEventListener('pointerleave', () => {
-        cancelClose();
-        closeTimer = window.setTimeout(() => setOpen(false), 160);
-      });
-    }
+    wrapper.addEventListener('pointerenter', (event) => {
+      if (event.pointerType === 'mouse' && hover.matches) setOpen(true);
+    });
+
+    wrapper.addEventListener('pointerleave', (event) => {
+      if (event.pointerType !== 'mouse' || !hover.matches) return;
+      window.clearTimeout(closeTimer);
+      closeTimer = window.setTimeout(() => {
+        if (!wrapper.querySelector('.v3-lang-menu :focus')) setOpen(false);
+      }, 180);
+    });
+
+    wrapper.addEventListener('focusout', (event) => {
+      if (event.relatedTarget instanceof Node && wrapper.contains(event.relatedTarget)) return;
+      if (!hover.matches || !wrapper.matches(':hover')) setOpen(false);
+    });
 
     toggle.addEventListener('click', (event) => {
-      // With a mouse the hover handlers already own the open state, so a click
-      // there must not close the menu the pointer just opened. Keyboard
-      // activation (detail 0) and touch taps still toggle.
-      if (canHover && event.detail > 0) return;
-      setOpen(!wrapper.classList.contains('is-open'));
+      if (event.detail > 0 && event instanceof PointerEvent && event.pointerType === 'mouse' && hover.matches) {
+        setOpen(true);
+        return;
+      }
+      setOpen(!isOpen());
+    });
+
+    toggle.addEventListener('keydown', (event) => {
+      if (event.key !== 'ArrowDown') return;
+      event.preventDefault();
+      setOpen(true);
+      wrapper.querySelector<HTMLAnchorElement>('.v3-lang-menu a')?.focus();
     });
 
     document.addEventListener('click', (event) => {
       if (!wrapper.classList.contains('is-open') || !(event.target instanceof Node)) return;
       if (wrapper.contains(event.target)) return;
       setOpen(false);
-    });
+    }, { signal: navigationListeners.signal });
 
     document.addEventListener('keydown', (event) => {
       if (event.key === 'Escape' && wrapper.classList.contains('is-open')) {
         setOpen(false);
         toggle.focus();
       }
-    });
+    }, { signal: navigationListeners.signal });
   }
 
   initV3LangMenu();
@@ -402,6 +408,30 @@ const studioLabel = t('Studio & products', '工作室与产品');
 </script>
 
 <style>
+  .v3-lang-btn .v3-lang-icon {
+    width: 17px;
+    height: 17px;
+    opacity: 1;
+  }
+
+  @media (max-width: 540px) {
+    .v3-lang {
+      position: static;
+    }
+
+    .v3-lang-menu {
+      top: 100%;
+      inset-inline: 12px;
+      min-width: 0;
+    }
+  }
+
+  @media (max-width: 375px) {
+    .v3-lang-code {
+      display: none;
+    }
+  }
+
   .v3-nav-right .v3-repo-link {
     display: inline-flex;
     flex: none;

@@ -167,7 +167,7 @@
   transition: transform 0.18s ease;
 }
 
-.v3-lang.is-open .v3-lang-btn svg {
+.v3-lang.is-open .v3-lang-btn svg:not(.v3-lang-icon) {
   transform: rotate(180deg);
 }
 
@@ -189,6 +189,19 @@
 
 .v3-lang.is-open .v3-lang-menu {
   display: grid;
+}
+
+.v3-lang-menu::before {
+  position: absolute;
+  inset: -11px 0 auto;
+  height: 11px;
+  content: '';
+}
+
+@media (any-hover: hover) {
+  .v3-lang:not([data-wired]):hover .v3-lang-menu {
+    display: grid;
+  }
 }
 
 .v3-lang-menu a {

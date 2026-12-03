@@ -113,9 +113,9 @@ const seoProps: SEOProps = {
   surpressWarnings: true,
 };
 
-const isLegalPage = /^\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?(?:privacy|terms)\/?$/i.test(Astro.url.pathname);
+const isPrivacyPage = /^\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?privacy\/?$/i.test(Astro.url.pathname);
 const alternateLocales = (Object.keys(languages) as Lang[]).filter(
-  (locale) => !isLegalPage || locale === 'en' || locale === 'zh-cn'
+  (locale) => !isPrivacyPage || locale === 'en' || locale === 'zh-cn'
 );
 const alternates = alternateLocales.map((locale) => ({
   locale,

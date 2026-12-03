@@ -26,12 +26,18 @@
     }
   }
 
+  let refreshScheduled = false;
   function scheduleRefresh() {
-    if (!document.querySelector('[data-release-asset]')) return;
+    if (refreshScheduled || !document.querySelector('[data-release-asset]')) return;
+    refreshScheduled = true;
+    const refresh = () => {
+      refreshScheduled = false;
+      void refreshReleaseLinks();
+    };
     if ('requestIdleCallback' in window) {
-      window.requestIdleCallback(refreshReleaseLinks, { timeout: 2500 });
+      window.requestIdleCallback(refresh, { timeout: 2500 });
     } else {
-      setTimeout(refreshReleaseLinks, 750);
+      setTimeout(refresh, 750);
     }
   }
 

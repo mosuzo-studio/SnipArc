@@ -6,7 +6,9 @@ const assert = require('node:assert/strict');
 const read = (route) => fs.readFileSync(path.join('dist', route, 'index.html'), 'utf8');
 let pages = 0;
 let links = 0;
-for (const prefix of ['', 'zh-cn/']) {
+const locales = ['en', 'zh-cn', 'zh-tw', 'ja', 'pt-br', 'es', 'de', 'fr', 'it', 'ko', 'ru', 'ar', 'nl', 'pl', 'sv'];
+for (const locale of locales) {
+  const prefix = locale === 'en' ? '' : locale + '/';
   for (const route of [
     '',
     'download',
@@ -15,6 +17,7 @@ for (const prefix of ['', 'zh-cn/']) {
     'about',
     'contact',
     'changelog',
+    'terms',
     'guide',
     'guide/shortcuts',
     'guide/troubleshooting',
@@ -22,6 +25,9 @@ for (const prefix of ['', 'zh-cn/']) {
     const current = prefix + route;
     const html = read(current);
     assert.equal((html.match(/<h1(?:\s|>)/g) || []).length, 1, `${current}: single h1`);
+    const htmlTag = html.match(/<html\b[^>]*>/)?.[0] || '';
+    assert(htmlTag.includes('lang="' + locale + '"'), current + ': document locale');
+    assert(htmlTag.includes('dir="' + (locale === 'ar' ? 'rtl' : 'ltr') + '"'), current + ': reading direction');
     assert(html.includes('v3-refresh'), `${current}: shared styling`);
     assert(!html.includes('TBD_SNIPARC_STORE_ID'), `${current}: store placeholder`);
     assert(!/SnipX(?!\.exe)/.test(html), `${current}: old brand`);
@@ -33,6 +39,9 @@ for (const prefix of ['', 'zh-cn/']) {
     );
     assert(html.includes('https://sniparc.mosuzo.com'), `${current}: production canonical domain`);
     const header = html.match(/<header[\s\S]*?<\/header>/)?.[0] || '';
+    const languageMenu = header.match(/<div class="v3-lang-menu"[^>]*>[\s\S]*?<\/div>/)?.[0] || '';
+    assert.equal((languageMenu.match(/<a\b/g) || []).length, 15, current + ': language links');
+    assert(!header.includes('data-menu-behavior="click"'), current + ': hover enabled');
     assert.equal((header.match(/class="v3-navlink"/g) || []).length, 3, `${current}: primary navigation`);
     for (const match of html.matchAll(/href="([^"?#]*)(?:\?[^"#]*)?(?:#([^"]+))?"/g)) {
       const pathname = match[1];
@@ -56,15 +65,18 @@ for (const prefix of ['', 'zh-cn/']) {
     }
     pages++;
   }
+  const changelog = read(prefix + 'changelog');
+  for (const version of ['8.4.1', '8.4.0', '8.3.0', '8.2.0', '7.20.8']) {
+    assert(changelog.includes('v' + version), prefix + ': release ' + version);
+  }
+  const terms = read(prefix + 'terms');
+  assert.equal((terms.match(/<h3\b/g) || []).length, 9, prefix + ': license sections');
   const home = read(prefix);
-  assert(home.includes('sx-image-dialog'), `${prefix}: image viewer`);
-  assert.equal((home.match(/<details /g) || []).length, 5, `${prefix}: pre-download help`);
-  assert.equal(
-    (home.match(/class="v3-section is-tight v3-anchor"/g) || []).length,
-    2,
-    `${prefix}: consolidated feature sections`
-  );
-  assert(!home.includes('class="v3-trust"'), `${prefix}: duplicate summary removed`);
+  const hero = home.match(/<img[^>]+fetchpriority="high"[^>]*>/)?.[0] || '';
+  assert(hero.includes('loading="eager"') && hero.includes('srcset='), prefix + ': responsive priority image');
+  const deferred = [...home.matchAll(/<img[^>]+fetchpriority="low"[^>]*>/g)].map(([image]) => image);
+  assert.equal(deferred.length, 2, prefix + ': two alternate previews');
+  assert(deferred.every((image) => image.includes('data-srcset=') && !/\ssrc(?:set)?=/.test(image)), prefix + ': alternate previews only load when selected');
   const download = read(prefix + 'download');
   assert(
     download.includes('https://github.com/mosuzo-studio/SnipArc/releases'),
@@ -75,19 +87,16 @@ for (const prefix of ['', 'zh-cn/']) {
   assert(download.includes('id="macos"'), `${prefix}: macOS download section`);
   assert(download.includes('macOS 15.0') && download.includes('Intel') && download.includes('Apple Silicon'));
   for (const kind of ['setup', 'portable', 'mac']) {
-    assert(home.includes(`data-release-asset="${kind}"`), `${prefix}: home download link for ${kind}`);
+    if (kind !== 'portable') assert(home.includes(`data-release-asset="${kind}"`), `${prefix}: home download link for ${kind}`);
     assert(download.includes(`data-release-asset="${kind}"`), `${prefix}: download page link for ${kind}`);
   }
-  assert(!download.includes('/ja/download'), `${prefix}: language fallback for new page`);
+  assert(download.includes('href="/ja/download"'), prefix + ': localized download links');
   const shortcuts = read(prefix + 'guide/shortcuts');
   assert.equal((shortcuts.match(/<tr data-shortcut-row/g) || []).length, 6, `${prefix}: shortcut rows`);
   assert(shortcuts.includes('sx-shortcut-search'), `${prefix}: searchable shortcuts`);
-  assert(!shortcuts.includes('/ja/guide'), `${prefix}: guide language fallback`);
+  assert(shortcuts.includes('href="/ja/guide/shortcuts"'), prefix + ': localized shortcut links');
   const help = read(prefix + 'faq');
   for (const route of ['guide', 'guide/shortcuts', 'guide/troubleshooting'])
     assert(help.includes(`href="/${prefix}${route}"`), `${prefix}: help entry ${route}`);
 }
-for (const lang of ['ja', 'de', 'zh-tw', 'ar', 'fr', 'es', 'it', 'ko', 'nl', 'pl', 'pt-br', 'ru', 'sv']) {
-  assert(!read(lang).includes('v3-refresh'), `${lang}: legacy design retained`);
-}
-console.log(JSON.stringify({ pagesChecked: pages, localLinksChecked: links, otherLocalesPreserved: 13 }, null, 2));
+console.log(JSON.stringify({ pagesChecked: pages, localLinksChecked: links, locales: locales.length }, null, 2));

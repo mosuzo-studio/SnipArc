@@ -1,24 +1,41 @@
 ---
-title: 'Novedades'
-layout: '~/layouts/MarkdownLayout.astro'
+title: "Notas de la versión"
+layout: "~/layouts/MarkdownLayout.astro"
+showReleaseDates: true
 ---
 
-# SnipArc Release Notes
+[Ver la página de descargas](/es/download)
 
-**📫 Feedback**
+## v8.4.1
 
-Settings → About → Feedback & suggestions
+- El OCR sin conexión, el recorte con IA y el borrador con IA se descargan al usarlos por primera vez, con progreso, velocidad, reanudación y proxy. El instalador de Windows ocupa unos 13 MB.
+- La primera captura guía la elección de la barra de herramientas y muestra el progreso de descarga de IA en la misma ventana.
+- El visor y el editor integrados están disponibles. En macOS, abre el DMG universal y arrastra SnipArc a Aplicaciones.
+- En China continental se usa primero un servidor espejo local y, si falla, GitHub. Se corrigieron bloqueos, avisos de descarga en segundo plano y ajustes de proxy. Se añadieron 44 traducciones.
 
-**ℹ️ For the latest release notes, see the [English changelog](/changelog). This localized version will follow with updates.**
+## v8.4.0 — SnipArc para macOS
 
-<ul class="version-index">
-  <li class="is-new"><a href="#sniparc-v7208">v7.20.8<span class="tag">Current</span></a></li>
-</ul>
+- Compatible con macOS 15.0 o posterior. El DMG universal para Intel y Apple Silicon incluye SnipArc e ImagePerch.
+- Captura de región y de ventana, anotación, fijación y OCR sin conexión. La barra de menús da acceso a la captura y a los ajustes.
+- Inicio de sesión, comprobación de actualizaciones, verificación del DMG y reanudación de descargas. Actualiza sustituyendo las apps en Aplicaciones.
+- La captura con desplazamiento, la grabación de pantalla y GIF, y WindowSift siguen disponibles en Windows. En macOS, el recorte con IA y el borrador con IA requieren su entorno de ejecución y modelos.
 
----
+## v8.3.0
 
-## SnipArc v7.20.8
+- Comentarios y valoraciones en la aplicación, votos de funciones, primera impresión y seguimiento de contactos.
+- Nombre predeterminado: SnipArc_YYYY-MM-DD_HH-mm-ss.png. Guardado rápido, guardado automático y copia de seguridad de imágenes fijadas usan escrituras atómicas.
+- Las ventanas de resultados y la captura excluyen las propias ventanas. Las ventanas externas que aparecen después se omiten y se vuelve a detectar.
+- El uso de MSAA redujo la detección de tablas grandes de más de 195 ms a unos 5 ms. Se corrigió el marco de detección que quedaba en una posición anterior al perder eventos del ratón.
 
-**Released:** 2026-11-16
+## v8.2.0
 
-Initial public website release. See the [English changelog](/changelog) for details.
+- Las imágenes fijadas permiten recorte con IA, borrador con IA y OCR sin conexión con selección y copia de texto.
+- Acciones de ratón configurables. Se mejoraron las indicaciones de la barra, los atajos de pegatinas y el registro de atajos al iniciar. Se añadieron comentarios y exportación de un paquete de diagnóstico sin datos sensibles.
+
+## v7.20.8
+
+Versión histórica. Las capturas de este sitio proceden de SnipArc v7.20.9.
+
+El ejemplo ilustra selección, anotación, copia y guardado. Las funciones y recursos dependen de la versión.
+
+[Consultar la ayuda](/es/faq)

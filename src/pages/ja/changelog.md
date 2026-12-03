@@ -1,24 +1,41 @@
 ---
-title: '更新履歴'
-layout: '~/layouts/MarkdownLayout.astro'
+title: "リリース情報"
+layout: "~/layouts/MarkdownLayout.astro"
+showReleaseDates: true
 ---
 
-# SnipArc Release Notes
+[ダウンロードページを見る](/ja/download)
 
-**📫 Feedback**
+## v8.4.1
 
-Settings → About → Feedback & suggestions
+- オフライン OCR、AI 切り抜き、AI 消去は初回使用時にダウンロードされます。進捗・速度表示、再開、プロキシに対応し、Windows インストーラーは約 13 MB になりました。
+- 最初の撮影でツールバーのレイアウトを選び、同じ画面で AI のダウンロード進捗を確認できます。
+- 画像ビューアーとエディターを内蔵しました。macOS ではユニバーサル DMG を開き、SnipArc を「アプリケーション」に移動します。
+- 中国本土では国内ミラーを優先し、失敗時は GitHub を使います。ダウンロードの停止、バックグラウンド完了通知、プロキシ設定の問題を修正し、44 件の翻訳を追加しました。
 
-**ℹ️ For the latest release notes, see the [English changelog](/changelog). This localized version will follow with updates.**
+## v8.4.0 — SnipArc が macOS に対応
 
-<ul class="version-index">
-  <li class="is-new"><a href="#sniparc-v7208">v7.20.8<span class="tag">Current</span></a></li>
-</ul>
+- macOS 15.0 以降に対応し、Intel と Apple Silicon 共通の DMG に SnipArc と ImagePerch が含まれます。
+- 範囲・ウィンドウの撮影、注釈、画面への固定とオフライン OCR に対応します。メニューバーから撮影と設定を開けます。
+- ログイン時起動、更新確認、DMG 検証、更新ダウンロードの再開に対応します。更新時は「アプリケーション」のアプリを置き換えます。
+- 長尺キャプチャ、画面録画、GIF 録画、WindowSift は Windows で利用できます。macOS の AI 切り抜きと AI 消去には実行環境とモデルが必要です。
 
----
+## v8.3.0
 
-## SnipArc v7.20.8
+- アプリ内フィードバックと評価、機能への投票、初回の感想、連絡先情報に対応しました。
+- 既定のファイル名は SnipArc_YYYY-MM-DD_HH-mm-ss.png です。クイック保存、自動保存、固定画像のバックアップはアトミックに書き込まれます。
+- 録画結果と撮影は SnipArc 自身のウィンドウを除外し、撮影後に現れた外部ウィンドウも正しく除外して再検出します。
+- 大きな表では MSAA に切り替え、認識時間が 195 ms 以上から約 5 ms になりました。マウス移動イベントが欠けて認識枠が動かない問題を修正しました。
 
-**Released:** 2026-11-16
+## v8.2.0
 
-Initial public website release. See the [English changelog](/changelog) for details.
+- 固定画像で AI 切り抜き、AI 消去、オフライン OCR を利用し、画像上で文字を選択・コピーできます。
+- 固定画像のマウス操作を設定でき、ツールバーのヒント、ステッカーのショートカット、起動時のキー再登録が改善されました。フィードバックと機密情報を除外した診断データの出力を追加しました。
+
+## v7.20.8
+
+過去のバージョンです。サイトの画面は SnipArc v7.20.9 で撮影しました。
+
+画面例では、範囲選択、注釈、コピー、保存を説明します。機能やリソースはバージョンによって異なります。
+
+[使い方のヘルプを見る](/ja/faq)
