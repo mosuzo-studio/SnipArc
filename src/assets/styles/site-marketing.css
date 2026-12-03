@@ -263,11 +263,42 @@
 .snip-demo--wide .snip-demo-picker label {
   display: grid;
   place-items: center;
+  padding-block: 12px;
+  border-top: 0;
   overflow-wrap: anywhere;
 }
 
 .snip-demo--wide #snip-preview-editor:checked + label + .snip-demo-frame {
   background: #e5ebed;
+}
+
+@media (max-width: 360px) {
+  .snip-site:is(:lang(en), :lang(zh-cn)) .v3-nav {
+    gap: 6px;
+    padding-inline: 12px;
+  }
+
+  .snip-site:is(:lang(en), :lang(zh-cn)) .v3-nav-right {
+    gap: 6px;
+  }
+
+  .snip-site:is(:lang(en), :lang(zh-cn)) .v3-logo {
+    gap: 6px;
+    font-size: 16px;
+  }
+
+  .snip-site:is(:lang(en), :lang(zh-cn)) .v3-logo img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .snip-demo--wide .snip-demo-picker {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .snip-demo--wide .snip-demo-picker > label:nth-of-type(n + 3) {
+    grid-row: 3;
+  }
 }
 
 .snip-demo-frame span {
