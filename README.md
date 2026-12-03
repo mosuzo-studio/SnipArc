@@ -289,9 +289,11 @@ SnipArc; SnipArc AI; Mosuzo Studio; screenshot tool; scrolling capture; long scr
 | Platform | Requirements | Packages |
 | --- | --- | --- |
 | Windows | Windows 10 / 11 (x64) | Installer (EXE) and portable (7z) |
-| macOS | macOS 15.0 or later, Intel and Apple Silicon | Universal DMG, starting with v8.4.0 |
+| macOS | macOS 15.0 or later, Intel and Apple Silicon | Universal DMG |
 
-The feature screenshots were captured on Windows. For macOS features and platform differences, see the [v8.4.0 changelog](https://sniparc.mosuzo.com/changelog#v840--sniparc-for-macos).
+Get the latest packages on the [download page](https://sniparc.mosuzo.com/download). Starting with v8.4.1, the image viewer and editor are built into SnipArc. On macOS, open the DMG and drag SnipArc to Applications.
+
+The feature screenshots were captured on Windows. See [release notes](https://sniparc.mosuzo.com/changelog) for macOS updates and platform differences.
 
 <br/>
 

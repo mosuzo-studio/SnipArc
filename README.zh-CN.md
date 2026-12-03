@@ -289,9 +289,11 @@ SnipArc；SnipArc AI；Mosuzo Studio；截图工具；长截图；滚动截图�
 | 平台 | 系统要求 | 安装包 |
 | --- | --- | --- |
 | Windows | Windows 10 / 11（x64） | 安装版（EXE）、便携版（7z） |
-| macOS | macOS 15.0 或更新版本，Intel 与 Apple Silicon | 通用安装包（DMG），自 v8.4.0 起支持 |
+| macOS | macOS 15.0 或更新版本，Intel 与 Apple Silicon | 通用安装包（DMG） |
 
-本文的功能截图来自 Windows。macOS 版功能和平台差异见 [v8.4.0 更新说明](https://sniparc.mosuzo.com/zh-cn/changelog)。
+从[下载页面](https://sniparc.mosuzo.com/zh-cn/download)获取最新版本。自 v8.4.1 起，SnipArc 内置图片查看与编辑。macOS 用户打开 DMG 后，将 SnipArc 拖入「应用程序」即可。
+
+本文的功能截图来自 Windows。macOS 版更新和平台差异见[更新说明](https://sniparc.mosuzo.com/zh-cn/changelog)。
 
 <br/>
 

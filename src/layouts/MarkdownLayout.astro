@@ -26,3 +26,25 @@ const metadata: MetaData = {
     </div>
   </section>
 </PageLayoutV3>
+
+<style is:global>
+  .prose .release-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 3px 12px;
+    margin-block: 1.8em 0.55em;
+  }
+
+  .prose .release-heading > h2 {
+    margin: 0;
+  }
+
+  .prose .release-heading > time {
+    color: var(--v3-muted);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+</style>

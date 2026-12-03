@@ -44,13 +44,10 @@ const items = zh
 </section>
 <section class="v3-wrap sx-about-grid">
   {
-    items.map((item, i) => (
+    items.map((item) => (
       <article>
-        <>
-          <p class="v3-eyebrow">0{i + 1}</p>
-          <h2>{item.title}</h2>
-          <p>{item.text}</p>
-        </>
+        <h2>{item.title}</h2>
+        <p>{item.text}</p>
       </article>
     ))
   }

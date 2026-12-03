@@ -12,8 +12,8 @@ const zh = lang === 'zh-cn';
 ---
 
 <section class="sx-page-head v3-wrap">
-  <p class="v3-eyebrow">SNIPARC / {zh ? '帮助中心' : 'HELP CENTER'}</p><h1>
-    {zh ? '从开始使用，到顺手使用。' : 'From getting started to getting things done.'}
+  <h1>
+    {zh ? '帮助中心' : 'Help center'}
   </h1><p class="v3-lead">
     {
       zh
@@ -24,16 +24,10 @@ const zh = lang === 'zh-cn';
 </section>
 <section class="v3-wrap sx-guide-cards" aria-label={zh ? '帮助主题' : 'Help topics'}>
   {
-    c.nav.map((item, i) => (
+    c.nav.map((item) => (
       <a href={localizedPath(lang, item.path)}>
-        <>
-          <span class="v3-eyebrow">0{i + 1}</span>
-          <h2>
-            {item.title}
-            <span aria-hidden="true">↗</span>
-          </h2>
-          <p>{item.note}</p>
-        </>
+        <h2>{item.title}</h2>
+        <p>{item.note}</p>
       </a>
     ))
   }

@@ -1,31 +1,17 @@
 ---
-import Layout from '~/layouts/Layout.astro';
-import Header from '~/components/v3/Header.astro';
-import Home from '~/components/v3/Home.astro';
-import Footer from '~/components/v3/Footer.astro';
+import PageLayoutV3 from '~/layouts/PageLayoutV3.astro';
+import MarketingHome from '~/components/v3/MarketingHome.astro';
 import { v3Copy } from '~/components/v3/copy';
-import { getSetupDownloadUrl } from '~/utils/download';
-
-import '~/assets/styles/v3-home.css';
-import '~/assets/styles/home-refresh.css';
-import '~/assets/styles/studio-menu.css';
 
 const lang = 'en' as const;
 const metadata = {
   title: v3Copy[lang].home,
-  description: 'Capture, annotate, pin, and extract text from screenshots with SnipArc for Windows and macOS.',
+  description:
+    'Capture, annotate, and pin screenshots with SnipArc for Windows and macOS. Extract text from screenshots with offline OCR.',
   ignoreTitleTemplate: true,
 };
-
-const downloadUrl = await getSetupDownloadUrl();
 ---
 
-<Layout metadata={metadata} language={lang}>
-  <div class="v3 v3-refresh">
-    <Header lang={lang} downloadUrl={downloadUrl} homeRefresh />
-    <main>
-      <Home lang={lang} downloadUrl={downloadUrl} />
-    </main>
-    <Footer lang={lang} homeRefresh />
-  </div>
-</Layout>
+<PageLayoutV3 metadata={metadata} lang={lang}>
+  <MarketingHome lang={lang} />
+</PageLayoutV3>

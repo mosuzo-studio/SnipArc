@@ -13,9 +13,10 @@
 - 产品名称 SnipArc；Windows 与 macOS 截图与标注工具 / screenshot and annotation tool for Windows and macOS；Qt 原生实现。
 - 支持 Windows 10 / 11（x64）以及 macOS 15.0 或更新版本（Intel 与 Apple Silicon）。首个面向用户的 macOS 版本为 v8.4.0。平台要求与打包方式依据 SnipArc 提交 `c6a4c458` 的 `macos/README.md` 和打包脚本。
 - 分发名称：Windows 安装版 / Windows installer（EXE）、Windows 便携版 / Windows portable（7z）、macOS 通用安装包 / macOS Universal DMG（Intel x86_64 与 Apple Silicon arm64 共用）。
-- 下载 SnipArc / Download SnipArc 导向平台选择页；前往 GitHub 下载页 / View downloads on GitHub 表示打开发行列表。只有正式发行附件与命名、地址匹配时才显示直链。
+- 下载 Windows 版 / Download for Windows、下载 macOS 版 / Download for macOS 对应安装包直链。所有下载 / All downloads 导向平台选择页；前往 GitHub 下载页 / View downloads on GitHub 打开发行列表。按包型优先使用最新稳定版的正式附件，查询失败时使用上次核实的 v8.4.1 附件。
 - 夸克网盘备用下载 / Quark Drive (alternative download) 导向分享页；GitHub Releases 提供正式安装包与校验文件。
-- macOS v8.4.0 提供区域与窗口截图、标注、贴图、离线 OCR、ImagePerch 及图片翻译。图片翻译需要联网及可用服务，AI 抠图与 AI 擦图取决于包内运行库和模型。长截图、录屏与 GIF 录制、系统音频采集、子控件识别及 WindowSift 属于本版平台差异。
+- 从 v8.4.1 起，SnipArc 内置图片查看与编辑 / Image viewer & editor。macOS 用户打开通用安装包后，将 SnipArc 拖入「应用程序」。v8.4.0 中同时安装 SnipArc 与 ImagePerch 的步骤仅适用于该历史版本。
+- macOS 提供区域与窗口截图、标注、贴图、离线 OCR 及图片翻译。图片翻译需要联网及可用服务，AI 抠图与 AI 擦图取决于可用运行库和模型。长截图、录屏与 GIF 录制、系统音频采集、子控件识别及 WindowSift 属于平台差异。
 - 安装版与便携版是分发方式，不据此推断授权与功能差异。不展示未经核实的 Lite/Standard 比较、免费期限、安装包大小或未来平台路线图。
 - 文字提取 / Extract text 是下文离线 OCR 的用户操作表达，不新增独立软件能力。其他功能名沿用下文约定。
 - 不将基础截图的本地处理概括为所有功能绝不联网；图片翻译等服务以实际配置为准。不承诺未经核实的反馈响应时限。

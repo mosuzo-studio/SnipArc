@@ -1,8 +1,6 @@
 ---
-import { VERIFIED_MAC_DOWNLOAD_URL } from '~/utils/release-assets';
-
 interface Props {
-  url: string | null;
+  url: string;
   zh: boolean;
   class: string;
 }
@@ -13,6 +11,6 @@ const downloadLabel = zh ? '下载 macOS 通用安装包（DMG）' : 'Download m
 
 <a
   class={className}
-  href={url ?? VERIFIED_MAC_DOWNLOAD_URL}
+  href={url}
   data-release-asset="mac"
 >{downloadLabel}</a>

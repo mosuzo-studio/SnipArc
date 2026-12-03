@@ -1,6 +1,7 @@
 ---
 title: 'Release information'
 layout: '~/layouts/MarkdownLayout.astro'
+showReleaseDates: true
 ---
 
 Check the [download page](/download) for available packages.
@@ -9,7 +10,7 @@ Check the [download page](/download) for available packages.
 
 - OCR, AI cutout, and AI eraser now download on demand the first time you use them, with progress, live speed, resumable transfers, and proxy support. The Windows installer is now about 13 MB.
 - Your first capture guides you through choosing a toolbar layout and shows AI download progress in the same window.
-- The image viewer and editor now run inside SnipArc, so opening a screenshot no longer starts a separate program.
+- SnipArc now includes the image viewer and editor. On macOS, open the Universal DMG and drag SnipArc to Applications.
 - In mainland China, AI components download from a domestic mirror first and fall back to GitHub.
 - Fixed AI downloads that stalled mid-transfer, missing notifications for finished background downloads, and proxy settings that were not applied. Added 44 missing translations.
 

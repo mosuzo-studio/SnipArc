@@ -30,7 +30,7 @@ export function getGuideContent(lang: string) {
       ? [
           {
             title: '运行 SnipArc',
-            text: 'Windows 安装版按向导完成安装，便携版需解压后运行 SnipArc.exe。在 macOS 上打开 DMG，把 SnipArc 和 ImagePerch 拖到「应用程序」，然后启动 SnipArc。',
+            text: 'Windows 安装版按向导完成安装，便携版解压后运行 SnipArc.exe。在 macOS 上打开 DMG，把 SnipArc 拖入「应用程序」，然后启动 SnipArc。图片查看与编辑已内置。',
           },
           {
             title: '按 F1，框选需要的内容',
@@ -52,7 +52,7 @@ export function getGuideContent(lang: string) {
       : [
           {
             title: 'Run SnipArc',
-            text: 'On Windows, follow the setup wizard or extract the portable package and run SnipArc.exe. On macOS, open the DMG, drag SnipArc and ImagePerch to Applications, then launch SnipArc.',
+            text: 'On Windows, follow the setup wizard or extract the portable package and run SnipArc.exe. On macOS, open the DMG, drag SnipArc to Applications, then launch it. The image viewer and editor are built in.',
           },
           {
             title: 'Press F1 and select a region',
@@ -140,7 +140,7 @@ export function getGuideContent(lang: string) {
             title: '程序无法启动',
             checks: [
               '确认已完整解压便携包，不要只运行压缩包里的 EXE。',
-              '在 macOS 上将 SnipArc 和 ImagePerch 拖到「应用程序」，然后从该目录启动。',
+              '在 macOS 上打开 DMG，将 SnipArc 拖入「应用程序」，然后从该目录启动。升级时替换其中的 SnipArc。',
               '如果有错误提示，记录完整信息与软件版本；不要反复覆盖个人配置。',
             ],
           },
@@ -187,7 +187,7 @@ export function getGuideContent(lang: string) {
             title: 'The app will not start',
             checks: [
               'Extract the complete portable package instead of running the EXE inside an archive.',
-              'On macOS, drag SnipArc and ImagePerch to Applications, then launch SnipArc from that folder.',
+              'On macOS, open the DMG, drag SnipArc to Applications, then launch it from there. To upgrade, replace the existing SnipArc app.',
               'Record the complete error and app version. Avoid repeatedly overwriting your personal configuration.',
             ],
           },

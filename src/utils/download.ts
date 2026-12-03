@@ -1,4 +1,4 @@
-import { LATEST_RELEASE_API, LATEST_RELEASE_URL, RELEASES_URL, readReleaseAssets } from './release-assets';
+import { FALLBACK_RELEASE_ASSETS, FALLBACK_RELEASE_TAG, RELEASES_URL, fetchReleaseAssets } from './release-assets';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
@@ -10,9 +10,6 @@ export const STORE_URL = 'https://apps.microsoft.com/detail/TBD_SNIPARC_STORE_ID
 
 const FETCH_TIMEOUT_MS = 8000;
 
-/** Shown in copy when the release lookup fails; bump alongside real releases. */
-const FALLBACK_DISPLAY_VERSION = '8.0.0';
-
 export type AssetKind = 'setup' | 'msi' | 'portable';
 
 export interface ReleaseDownloads {
@@ -22,8 +19,8 @@ export interface ReleaseDownloads {
   version: string | null;
   /** Public asset URLs with a release page fallback. */
   urls: Record<AssetKind, string>;
-  /** Verified Universal DMG from the current public release. */
-  mac: string | null;
+  /** Verified macOS DMG, with the last confirmed asset as a fallback. */
+  mac: string;
   /** Public download URLs for the Lite edition, same behaviour. */
   liteUrls: Record<AssetKind, string>;
   /** True when `urls` are verified direct asset links rather than the Releases page. */
@@ -31,10 +28,10 @@ export interface ReleaseDownloads {
 }
 
 const FALLBACK: ReleaseDownloads = {
-  tag: null,
-  version: null,
-  urls: { setup: LATEST_RELEASE_URL, msi: RELEASES_URL, portable: LATEST_RELEASE_URL },
-  mac: null,
+  tag: FALLBACK_RELEASE_TAG,
+  version: FALLBACK_RELEASE_TAG.slice(1),
+  urls: { setup: FALLBACK_RELEASE_ASSETS.setup, msi: RELEASES_URL, portable: FALLBACK_RELEASE_ASSETS.portable },
+  mac: FALLBACK_RELEASE_ASSETS.mac,
   liteUrls: { setup: RELEASES_URL, msi: RELEASES_URL, portable: RELEASES_URL },
   resolved: false,
 };
@@ -42,7 +39,7 @@ const FALLBACK: ReleaseDownloads = {
 /**
  * Node's `fetch` ignores the usual proxy env vars, so on a build machine that
  * reaches GitHub through a proxy the lookup would time out and every button
- * would fall back to the Releases page. When a proxy is configured, route the
+ * would keep the last verified links. When a proxy is configured, route the
  * lookup through it; without undici installed, keep going direct.
  */
 const installProxyDispatcher = async (): Promise<void> => {
@@ -59,20 +56,19 @@ const installProxyDispatcher = async (): Promise<void> => {
 };
 
 const resolveLatestRelease = async (): Promise<ReleaseDownloads> => {
-  const response = await fetch(LATEST_RELEASE_API, {
-    headers: { Accept: 'application/vnd.github+json', 'User-Agent': 'sniparc-site-build' },
-    signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
-  });
-  if (!response.ok) throw new Error(`GitHub status ${response.status}`);
-
-  const { tag, setup, portable, mac } = readReleaseAssets(await response.json());
+  const { tag, setup, portable, mac } = await fetchReleaseAssets((url) =>
+    fetch(url, {
+      headers: { Accept: 'application/vnd.github+json', 'User-Agent': 'sniparc-site-build' },
+      signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+    })
+  );
   if (!tag) return FALLBACK;
 
   return {
     tag,
     version: tag.replace(/^v/i, ''),
-    urls: { setup: setup ?? LATEST_RELEASE_URL, portable: portable ?? LATEST_RELEASE_URL, msi: RELEASES_URL },
-    mac,
+    urls: { setup: setup ?? FALLBACK.urls.setup, portable: portable ?? FALLBACK.urls.portable, msi: RELEASES_URL },
+    mac: mac ?? FALLBACK.mac,
     liteUrls: FALLBACK.liteUrls,
     resolved: Boolean(setup && portable),
   };
@@ -94,7 +90,7 @@ const fetchLatestRelease = async (): Promise<ReleaseDownloads> => {
   }
 
   console.warn(
-    `[download] Could not resolve the latest release (${lastReason}); linking to the Releases page instead.`
+    `[download] Could not resolve the latest release (${lastReason}); linking to ${FALLBACK_RELEASE_TAG} instead.`
   );
   return FALLBACK;
 };
@@ -223,5 +219,5 @@ export const getSetupDownloadUrl = async (): Promise<string> => (await getReleas
  */
 export const getLatestVersion = async (): Promise<string> => {
   const { version } = await getReleaseDownloads();
-  return version ?? FALLBACK_DISPLAY_VERSION;
+  return version ?? FALLBACK_RELEASE_TAG.slice(1);
 };

@@ -1,15 +1,12 @@
 <script>
-  import { LATEST_RELEASE_API, LATEST_RELEASE_URL, readReleaseAssets } from '~/utils/release-assets';
+  import { fetchReleaseAssets } from '~/utils/release-assets';
 
-  let latestRelease: Promise<ReturnType<typeof readReleaseAssets>> | undefined;
+  let latestRelease: ReturnType<typeof fetchReleaseAssets> | undefined;
 
   async function refreshReleaseLinks() {
     if (!document.querySelector('[data-release-asset]')) return;
 
-    latestRelease ??= fetch(LATEST_RELEASE_API, { signal: AbortSignal.timeout(5000) }).then(async (response) => {
-      if (!response.ok) throw new Error(`GitHub status ${response.status}`);
-      return readReleaseAssets(await response.json());
-    });
+    latestRelease ??= fetchReleaseAssets((url) => fetch(url, { signal: AbortSignal.timeout(5000) }));
 
     const assets = await latestRelease.catch(() => {
       latestRelease = undefined;
@@ -22,10 +19,9 @@
     }
     for (const button of document.querySelectorAll<HTMLAnchorElement>('[data-release-asset]')) {
       const kind = button.dataset.releaseAsset;
-      if (kind === 'mac') {
-        if (assets.mac) button.href = assets.mac;
-      } else if (kind === 'setup' || kind === 'portable') {
-        button.href = assets[kind] ?? LATEST_RELEASE_URL;
+      if (kind === 'mac' || kind === 'setup' || kind === 'portable') {
+        const url = assets[kind];
+        if (url) button.href = url;
       }
     }
   }

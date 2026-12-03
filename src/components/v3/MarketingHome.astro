@@ -1,0 +1,251 @@
+---
+import { Image } from 'astro:assets';
+import { Icon } from 'astro-icon/components';
+import { localizedPath } from '~/i18n/utils';
+import { getReleaseDownloads } from '~/utils/download';
+import annotate from '~/assets/images/real/annotate-full.zh-cn.png';
+import capture from '~/assets/images/real/capture-full.zh-cn.png';
+import ocr from '~/assets/images/real/ocr-full.zh-cn.png';
+import mark from '~/assets/favicons/favicon.svg';
+import CaptureToolbarShowcase from './CaptureToolbarShowcase.astro';
+import LatestReleaseLinks from './LatestReleaseLinks.astro';
+import QqGroup from '../QqGroup.astro';
+
+interface Props {
+  lang: 'en' | 'zh-cn';
+}
+const { lang } = Astro.props;
+const zh = lang === 'zh-cn';
+const l = (path: string) => localizedPath(lang, path);
+const { urls, mac } = await getReleaseDownloads();
+const ocrAlt = zh
+  ? 'SnipArc 在截图选区旁显示离线 OCR 的识别结果'
+  : 'SnipArc showing offline OCR results next to the selected area';
+const copy = zh
+  ? {
+      category: 'Windows 与 macOS 截图工具',
+      headline: ['截下所见，', '标清重点。'],
+      intro: '用 SnipArc 截取区域或窗口，直接标注、贴图，或用离线 OCR 提取截图中的文字。',
+      allDownloads: '所有下载',
+      windowsDownload: '下载 Windows 版',
+      macDownload: '下载 macOS 版',
+      see: '查看功能',
+      platform: 'Windows 10 / 11 · macOS 15.0+',
+      preview: '实机截图',
+      previewLabel: '切换 SnipArc 实机截图',
+      full: '查看原图',
+      featureTitle: '截完图，接着做你要做的事',
+      helpTitle: '下载后，从第一张截图开始',
+      helpText: '快速开始里有安装步骤、首次截图操作和常用快捷键。',
+      guide: '快速开始',
+      help: '帮助中心',
+      changelog: '更新日志',
+    }
+  : {
+      category: 'Screenshot tool for Windows and macOS',
+      headline: ['Capture it.', 'Make it clear.'],
+      intro:
+        'Capture a region or window with SnipArc. Mark it up, pin it to your desktop, or extract its text with offline OCR.',
+      allDownloads: 'All downloads',
+      windowsDownload: 'Download for Windows',
+      macDownload: 'Download for macOS',
+      see: 'Explore features',
+      platform: 'Windows 10 / 11 · macOS 15.0+',
+      preview: 'Actual Windows UI (Chinese)',
+      previewLabel: 'Choose a SnipArc screenshot',
+      full: 'View full screenshot',
+      featureTitle: 'Do more with the screenshot you just took',
+      helpTitle: 'Start with your first screenshot',
+      helpText: 'The quick start covers installation, your first capture, and everyday shortcuts.',
+      guide: 'Quick start',
+      help: 'Help center',
+      changelog: 'Changelog',
+    };
+
+const shots = [
+  {
+    id: 'annotate',
+    image: annotate,
+    label: zh ? '标注' : 'Annotate',
+    alt: zh
+      ? 'SnipArc 在截图选区下方显示一级和二级工具栏'
+      : 'SnipArc showing primary and secondary toolbars below the selected area',
+  },
+  {
+    id: 'capture',
+    image: capture,
+    label: zh ? '截图' : 'Capture',
+    alt: zh ? 'SnipArc 在 Windows 桌面上框选截图区域' : 'SnipArc selecting a region of the Windows desktop',
+  },
+  {
+    id: 'ocr',
+    image: ocr,
+    label: zh ? '离线 OCR' : 'Offline OCR',
+    alt: ocrAlt,
+  },
+] as const;
+
+const features = [
+  {
+    id: 'ai',
+    icon: 'scan',
+    title: zh ? '离线 OCR' : 'Offline OCR',
+    text: zh
+      ? '提取并复制截图里的文字，例如错误提示或扫描件中的段落。截图无需上传。'
+      : 'Copy text from screenshots of error messages or scanned pages. The screenshot stays on your device.',
+  },
+  {
+    id: 'capture',
+    icon: 'screenshot',
+    title: zh ? '截图与标注' : 'Screenshot and annotation',
+    text: zh
+      ? '截取区域或窗口，用箭头指出重点，用编号标明步骤，或模糊敏感信息。'
+      : 'Capture a region or window, then point out details with arrows, number steps, or blur sensitive information.',
+  },
+  {
+    id: 'pin',
+    icon: 'pin',
+    title: zh ? '贴图' : 'Pin to Desktop',
+    text: zh
+      ? '让截图浮在其他窗口上方，方便对照设计稿或资料。'
+      : 'Keep a screenshot above other windows while comparing designs or checking a reference.',
+  },
+  {
+    id: 'long',
+    icon: 'arrows-vertical',
+    title: zh ? '长截图' : 'Scrolling capture',
+    text: zh
+      ? '滚动截取超过一屏的网页或文档，拼成一张图。'
+      : 'Scroll through a page or document and stitch the sections into one image.',
+  },
+  {
+    id: 'local-ai',
+    icon: 'cut',
+    title: zh ? 'AI 抠图' : 'AI cutout',
+    text: zh ? '在本机去掉背景，保留主体，生成透明背景图片。' : 'Remove the background on your device and keep the subject on a transparent image.',
+  },
+  {
+    id: 'ai-eraser',
+    icon: 'eraser',
+    title: zh ? 'AI 擦图' : 'AI eraser',
+    text: zh ? '涂抹要去除的物体，在本机擦除并补全画面。' : 'Paint over an unwanted object to remove it and fill the area on your device.',
+  },
+  {
+    id: 'translation',
+    icon: 'language',
+    title: zh ? '图片翻译' : 'Image translation',
+    text: zh
+      ? '翻译图片里的文字。在线翻译时，图片会发送至所选服务。'
+      : 'Translate text in images. Online translation sends the image to the selected provider.',
+  },
+  {
+    id: 'record',
+    icon: 'video',
+    title: zh ? '录屏' : 'Screen recording',
+    text: zh
+      ? '将屏幕操作录成视频或 GIF，方便分享教程和问题复现。'
+      : 'Record video or GIFs of on-screen steps for tutorials and bug reports.',
+  },
+];
+---
+
+<section class="snip-hero" aria-labelledby="snip-title">
+  <div class="v3-wrap snip-hero-layout">
+    <div class="snip-hero-copy">
+      <p class="snip-category">{copy.category}</p>
+      <h1 id="snip-title">{copy.headline[0]}<br /><span>{copy.headline[1]}</span></h1>
+      <p class="snip-intro">{copy.intro}</p>
+      <div class="snip-actions snip-platform-actions">
+        <a class="v3-btn v3-btn-main" href={urls.setup} data-release-asset="setup">
+          <Icon name="tabler:brand-windows" aria-hidden="true" />
+          {copy.windowsDownload}
+        </a>
+        <a class="v3-btn v3-btn-sub" href={mac} data-release-asset="mac">
+          <Icon name="tabler:brand-apple" aria-hidden="true" />
+          {copy.macDownload}
+        </a>
+      </div>
+      <p class="snip-platform">{copy.platform}</p>
+      <div class="snip-hero-links">
+        <a class="sx-text-link" href={l('/download')}>{copy.allDownloads}</a>
+        <a class="sx-text-link" href="#features">{copy.see}</a>
+      </div>
+    </div>
+
+    <div class="snip-demo">
+      <div class="snip-demo-bar">
+        <span><img src={mark.src} width="19" height="19" alt="" /> SnipArc</span>
+        <small>{copy.preview}</small>
+      </div>
+      <fieldset class="snip-demo-picker">
+        <legend class="snip-visually-hidden">{copy.previewLabel}</legend>
+        {
+          shots.map(({ id, image, label, alt }, index) => (
+            <>
+              <input
+                class="snip-visually-hidden"
+                type="radio"
+                name="snip-preview"
+                id={`snip-preview-${id}`}
+                checked={index === 0}
+              />
+              <label for={`snip-preview-${id}`}>{label}</label>
+              <figure class="snip-demo-frame">
+                <a href={image.src} target="_blank" rel="noopener" aria-label={`${copy.full} · ${label}`}>
+                  <Image
+                    src={image}
+                    width={1200}
+                    format="webp"
+                    alt={alt}
+                    loading={index === 0 ? 'eager' : 'lazy'}
+                    fetchpriority={index === 0 ? 'high' : 'auto'}
+                  />
+                  <span aria-hidden="true">{copy.full}</span>
+                </a>
+              </figure>
+            </>
+          ))
+        }
+      </fieldset>
+    </div>
+  </div>
+</section>
+
+<section class="v3-wrap snip-features" id="features" aria-labelledby="snip-features-title">
+  <h2 class="v3-h2" id="snip-features-title">{copy.featureTitle}</h2>
+  <div class="snip-feature-grid" id="feature-modes">
+    {
+      features.map(({ id, icon, title, text }) => (
+        <article id={`feature-${id}`}>
+          <span class="snip-feature-icon">
+            <Icon name={`tabler:${icon}`} aria-hidden="true" />
+          </span>
+          <h3>{title}</h3>
+          <p>{text}</p>
+        </article>
+      ))
+    }
+  </div>
+</section>
+
+<CaptureToolbarShowcase zh={zh} />
+
+<section class="v3-wrap snip-end" id="download" aria-labelledby="snip-end-title">
+  <div class="snip-end-panel">
+    <div>
+      <h2 class="v3-h2" id="snip-end-title">{copy.helpTitle}</h2>
+      <p>{copy.helpText}</p>
+    </div>
+    <div class="snip-actions">
+      <a class="v3-btn v3-btn-main" href={l('/guide')}>{copy.guide}</a>
+      <a class="v3-btn v3-btn-sub" href={l('/download')}>{copy.allDownloads}</a>
+    </div>
+  </div>
+  <div class="snip-help-links">
+    <a class="sx-text-link" href={l('/faq')}>{copy.help}</a>
+    <a class="sx-text-link" href={l('/changelog')}>{copy.changelog}</a>
+    <QqGroup label={zh ? undefined : 'QQ group · 418103279'} />
+  </div>
+</section>
+
+<LatestReleaseLinks />

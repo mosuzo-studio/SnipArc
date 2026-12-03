@@ -1,6 +1,7 @@
 ---
 import LatestReleaseLinks from './LatestReleaseLinks.astro';
 import MacDownloadLink from './MacDownloadLink.astro';
+import { Icon } from 'astro-icon/components';
 import { QUARK_DOWNLOAD_URL } from '~/data/sniparc-distribution';
 import { localizedPath, type Lang } from '~/i18n/utils';
 import { getReleaseDownloads } from '~/utils/download';
@@ -14,28 +15,30 @@ const zh = lang === 'zh-cn';
 const { tag, urls, mac } = await getReleaseDownloads();
 ---
 
-<section class="sx-page-head v3-wrap">
-  <h1>{zh ? '下载 SnipArc' : 'Download SnipArc'}</h1>
-  <p class="v3-lead">{zh ? '选择适合你设备的安装包。' : 'Choose the package for your device.'}</p>
-  <a class="sx-text-link" href={LATEST_RELEASE_URL}>
-    {zh ? '在 GitHub 查看最新发行说明' : 'View the latest release on GitHub'}
-    <span data-release-version>{tag}</span> <span aria-hidden="true">↗</span>
-  </a>
-</section>
+<div class="snip-download-banner">
+  <section class="sx-page-head snip-download-head v3-wrap">
+    <h1>{zh ? '下载 SnipArc' : 'Download SnipArc'}</h1>
+    <p class="v3-lead">{zh ? '为 Windows 或 macOS 选择安装包。' : 'Choose your installer for Windows or macOS.'}</p>
+    <a class="sx-text-link" href={LATEST_RELEASE_URL}>
+      {zh ? 'GitHub 最新发布' : 'Latest GitHub release'}
+      <span data-release-version>{tag}</span>
+    </a>
+  </section>
+</div>
 
 <section class="v3-wrap sx-download-formats" aria-label={zh ? '按系统下载' : 'Downloads by platform'}>
   <div class="sx-format-grid">
     <article id="windows-download" aria-labelledby="windows-title">
-      <h2 id="windows-title">Windows</h2>
+      <h2 id="windows-title"><Icon name="tabler:brand-windows" aria-hidden="true" /> Windows</h2>
       <p>Windows 10 / 11 · x64</p>
       <div class="platform-options">
-        <div>
+        <div class="snip-package">
           <a class="v3-btn v3-btn-main" href={urls.setup} data-release-asset="setup">
             {zh ? '下载安装版（EXE）' : 'Download installer (EXE)'}
           </a>
           <p>{zh ? '使用安装向导完成设置。' : 'Use the setup wizard for a standard installation.'}</p>
         </div>
-        <div>
+        <div class="snip-package">
           <a class="v3-btn v3-btn-sub" href={urls.portable} data-release-asset="portable">
             {zh ? '下载便携版（7z）' : 'Download portable (7z)'}
           </a>
@@ -45,21 +48,21 @@ const { tag, urls, mac } = await getReleaseDownloads();
     </article>
 
     <article id="macos" aria-labelledby="macos-title">
-      <h2 id="macos-title">macOS</h2>
+      <h2 id="macos-title"><Icon name="tabler:brand-apple" aria-hidden="true" /> macOS</h2>
       <p>{zh ? 'macOS 15.0 或更新版本 · Intel 与 Apple Silicon' : 'macOS 15.0 or later · Intel and Apple Silicon'}</p>
       <div class="platform-options">
-        <div>
+        <div class="snip-package">
           <MacDownloadLink url={mac} zh={zh} class="v3-btn v3-btn-main" />
           <p>
             {
               zh
-                ? '两种芯片共用一个 DMG。打开后，将 SnipArc 和 ImagePerch 拖到「应用程序」。'
-                : 'One DMG for both chip families. Open it and drag SnipArc and ImagePerch to Applications.'
+                ? '打开 DMG，把 SnipArc 拖入「应用程序」。'
+                : 'Open the DMG and drag SnipArc to Applications.'
             }
           </p>
         </div>
-        <div>
-          <h3>{zh ? '首次截图' : 'Your first screenshot'}</h3>
+        <details>
+          <summary>{zh ? '首次截图与平台差异' : 'First capture and platform differences'}</summary>
           <p>
             {
               zh
@@ -67,52 +70,73 @@ const { tag, urls, mac } = await getReleaseDownloads();
                 : 'Open SnipArc from the menu bar. When prompted on your first capture, allow access in System Settings → Privacy & Security → Screen & System Audio Recording.'
             }
           </p>
-        </div>
-        <div>
-          <h3>{zh ? '平台功能' : 'Platform features'}</h3>
           <p>
             {
               zh
-                ? 'macOS 版支持区域和窗口截图、标注、贴图与离线 OCR。v8.4.0 的长截图、录屏和 GIF 录制可在 Windows 版使用。'
-                : 'On macOS, you can capture a region or window, annotate, pin, and use offline OCR. Scrolling capture, screen recording, and GIF recording are available on Windows in v8.4.0.'
+                ? 'macOS 版支持区域和窗口截图、标注、贴图与离线 OCR。长截图、录屏和 GIF 录制可在 Windows 版使用。'
+                : 'On macOS, you can capture a region or window, annotate, pin, and use offline OCR. Scrolling capture, screen recording, and GIF recording are available on Windows.'
             }
           </p>
-        </div>
+        </details>
       </div>
     </article>
   </div>
   <div class="sx-download-note">
     <a class="sx-text-link" href={QUARK_DOWNLOAD_URL}>
-      {zh ? '夸克网盘备用下载' : 'Quark Drive (alternative download)'} <span aria-hidden="true">↗</span>
+      {zh ? '夸克网盘备用下载' : 'Quark Drive (alternative download)'}
     </a>
-    <a class="sx-text-link" href={localizedPath(lang, '/guide')}
-      >{zh ? '查看快速开始' : 'Read the quick start'} <span aria-hidden="true">↗</span></a
-    >
-    <a class="sx-text-link" href={localizedPath(lang, '/changelog')}
-      >{zh ? '查看更新说明' : 'Read the changelog'} <span aria-hidden="true">↗</span></a
-    >
+    <a class="sx-text-link" href={localizedPath(lang, '/guide')}>{zh ? '快速开始' : 'Quick start'}</a>
+    <a class="sx-text-link" href={localizedPath(lang, '/changelog')}>{zh ? '更新日志' : 'Changelog'}</a>
   </div>
 </section>
 
 <LatestReleaseLinks />
 
 <style>
+  .snip-download-banner {
+    background: radial-gradient(ellipse at 90% 15%, #dce9ff, transparent 65%), #f6f9fe;
+    border-bottom: 1px solid var(--v3-border);
+    margin-bottom: 28px;
+  }
+  .snip-download-head {
+    padding-block: clamp(38px, 5.4vw, 72px);
+  }
+  .snip-download-head .sx-text-link {
+    gap: 8px;
+  }
   .sx-format-grid article {
     scroll-margin-top: 96px;
   }
   .sx-format-grid h2 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
     font-size: 26px;
     font-weight: 650;
     margin-bottom: 6px;
+  }
+  .sx-format-grid h2 svg {
+    width: 25px;
+    height: 25px;
+    color: var(--v3-blue);
   }
   .platform-options {
     display: grid;
     gap: 20px;
     margin-top: 20px;
   }
-  .platform-options h3 {
+  .platform-options details,
+  .snip-package + .snip-package {
+    border-top: 1px solid var(--v3-border);
+    padding-top: 16px;
+  }
+  .platform-options summary {
+    cursor: pointer;
     font-size: 16px;
-    margin: 0;
+    font-weight: 600;
+  }
+  .platform-options details p + p {
+    margin-top: 8px;
   }
   .platform-options .v3-btn + p {
     margin-top: 7px;

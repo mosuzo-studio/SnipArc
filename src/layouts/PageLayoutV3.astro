@@ -18,6 +18,7 @@ import type { MetaData } from '~/types';
 import '~/assets/styles/v3-home.css';
 import '~/assets/styles/home-refresh.css';
 import '~/assets/styles/studio-menu.css';
+import '~/assets/styles/site-marketing.css';
 
 export interface Props {
   metadata?: MetaData;
@@ -32,11 +33,14 @@ const downloadUrl = refreshed ? (lang === 'zh-cn' ? '/zh-cn/download' : '/downlo
 ---
 
 <Layout metadata={metadata} language={lang}>
-  <div class:list={['v3', { 'v3-refresh sx-inner': refreshed }]}>
+  <div class:list={['v3', { 'v3-refresh sx-inner snip-site': refreshed }]}>
+    {refreshed && (
+      <a class="snip-skip-link" href="#main-content">{lang === 'zh-cn' ? '跳到正文' : 'Skip to content'}</a>
+    )}
     <slot name="header">
       <Header lang={lang} downloadUrl={downloadUrl} />
     </slot>
-    <main>
+    <main id={refreshed ? 'main-content' : undefined} tabindex={refreshed ? -1 : undefined}>
       <slot />
     </main>
     <slot name="footer">
