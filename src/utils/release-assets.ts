@@ -5,12 +5,13 @@ export const RELEASES_URL = PUBLIC_RELEASES_URL;
 export const LATEST_RELEASE_URL = `${RELEASES_URL}/latest`;
 const DOWNLOAD_PREFIX = `${RELEASES_URL}/download/`;
 export const FALLBACK_RELEASE_TAG = 'v8.4.2';
+const fallbackAssetPrefix = `${DOWNLOAD_PREFIX}${FALLBACK_RELEASE_TAG}/SnipArc-${FALLBACK_RELEASE_TAG.slice(1)}`;
 // Verified via GitHub Releases. These work when the API cannot be reached.
 export const FALLBACK_RELEASE_ASSETS = {
-  setup: `${DOWNLOAD_PREFIX}${FALLBACK_RELEASE_TAG}/SnipArc-8.4.2-windows-x64-setup.exe`,
-  portable: `${DOWNLOAD_PREFIX}${FALLBACK_RELEASE_TAG}/SnipArc-8.4.2-windows-x64-portable.7z`,
-  mac: `${DOWNLOAD_PREFIX}${FALLBACK_RELEASE_TAG}/SnipArc-8.4.2-macos.dmg`,
-  linux: `${DOWNLOAD_PREFIX}${FALLBACK_RELEASE_TAG}/SnipArc-8.4.2-linux-x86_64.AppImage`,
+  setup: `${fallbackAssetPrefix}-windows-x64-setup.exe`,
+  portable: `${fallbackAssetPrefix}-windows-x64-portable.7z`,
+  mac: `${fallbackAssetPrefix}-macos.dmg`,
+  linux: `${fallbackAssetPrefix}-linux-x86_64.AppImage`,
 };
 const RECENT_RELEASES_API = 'https://api.github.com/repos/mosuzo-studio/SnipArc/releases?per_page=30';
 const ASSET_KINDS = ['setup', 'portable', 'mac', 'linux'] as const;

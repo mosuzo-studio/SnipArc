@@ -77,7 +77,12 @@ for (const locale of locales) {
   const hero = home.match(/<img[^>]+fetchpriority="high"[^>]*>/)?.[0] || '';
   assert(hero.includes('loading="eager"') && hero.includes('srcset='), prefix + ': responsive priority image');
   const deferred = [...home.matchAll(/<img[^>]+fetchpriority="low"[^>]*>/g)].map(([image]) => image);
-  assert.equal(deferred.length, hasBilingualReleaseNotes ? 3 : 2, prefix + ': alternate previews');
+  assert.equal(deferred.length, 3, prefix + ': alternate previews');
+  assert.deepEqual(
+    [...home.matchAll(/<label\b[^>]*\bfor="snip-preview-([^"]+)"/g)].map(([, id]) => id),
+    ['annotate', 'ocr', 'scrolling', 'editor'],
+    prefix + ': screenshot preview order'
+  );
   assert(deferred.every((image) => image.includes('data-srcset=') && !/\ssrc(?:set)?=/.test(image)), prefix + ': alternate previews only load when selected');
   const download = read(prefix + 'download');
   assert(
@@ -92,14 +97,12 @@ for (const locale of locales) {
     if (kind !== 'portable') assert(home.includes(`data-release-asset="${kind}"`), `${prefix}: home download link for ${kind}`);
     assert(download.includes(`data-release-asset="${kind}"`), `${prefix}: download page link for ${kind}`);
   }
-  const backupUrl = 'https://pan.quark.cn/s/2674f3736e50#/list/share/2b478f464d734318a2e634ee03dd7439';
+  const backupUrl = 'https://pan.quark.cn/s/2674f3736e50';
   const appImageUrl = /^https:\/\/github\.com\/mosuzo-studio\/SnipArc\/releases\/download\/v?[\d.]+\/SnipArc-[\d.]+-linux-x86_64\.AppImage$/;
   assert(download.includes('id="linux"') && download.includes('x86_64 AppImage'), prefix + ': Linux download section');
   assert(download.includes('href="#backup-download"'), prefix + ': backup download jump link');
-  assert(home.includes('href="https://pan.quark.cn/s/2674f3736e50"'), prefix + ': Quark Drive archive link on home');
-  assert(!home.includes(`href="${backupUrl}"`), prefix + ': homepage backup is version independent');
-  assert(download.includes(`href="${backupUrl}"`), prefix + ': Quark Drive backup link on download page');
   for (const html of [home, download]) {
+    assert(html.includes(`href="${backupUrl}"`), prefix + ': version-independent Quark Drive backup link');
     const appImageHref = html.match(/<a\b[^>]*href="([^"]+)"[^>]*data-release-asset="linux"/)?.[1];
     assert(appImageUrl.test(appImageHref), prefix + ': AppImage link');
   }

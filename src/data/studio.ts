@@ -67,7 +67,7 @@ export const studioProducts: StudioProduct[] = [
     name: 'KeySplera',
     icon: '/studio/keysplera.svg',
     purpose: pair('Let viewers see your keys and clicks.', '让观众看见按键和点击。'),
-    status: pair('v0.1.0 available', 'v0.1.0 可下载'),
+    status: pair('Download available', '可下载'),
   },
 ];
 

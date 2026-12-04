@@ -10,7 +10,6 @@ interface Props {
 
 const { lang } = Astro.props;
 const t = siteTranslator(lang);
-const appImage = 'SnipArc-8.4.2-linux-x86_64.AppImage';
 ---
 
 <section id="linux-appimage" class="sx-linux-guide" aria-labelledby="linux-guide-title">
@@ -26,16 +25,16 @@ const appImage = 'SnipArc-8.4.2-linux-x86_64.AppImage';
     </li>
     <li>
       {t(
-        'Open a terminal in the folder containing the AppImage. Run these commands with the filename you downloaded.',
-        '在 AppImage 所在目录打开终端，依次运行以下命令。若文件名不同，请使用实际下载的文件名。'
+        'Open a terminal in the AppImage folder. Replace downloaded-file.AppImage with the actual filename and run the commands. Use the same terminal for the optional commands below.',
+        '在 AppImage 所在目录打开终端，将 downloaded-file.AppImage 替换为实际文件名后运行命令。下方的可选命令也在同一个终端中运行。'
       )}
-      <pre tabindex="0"><code>{`chmod +x ${appImage}\n./${appImage}`}</code></pre>
+      <pre tabindex="0"><code>{'appimage="./downloaded-file.AppImage"\nchmod +x "$appimage"\n"$appimage"'}</code></pre>
     </li>
   </ol>
   <details>
     <summary>{t('If the AppImage fails to mount', '如果 AppImage 无法挂载')}</summary>
     <p>{t('With execute permission set, launch in extract-and-run mode.', '添加执行权限后，可用提取运行模式启动。')}</p>
-    <pre tabindex="0"><code>{`./${appImage} --appimage-extract-and-run`}</code></pre>
+    <pre tabindex="0"><code>"$appimage" --appimage-extract-and-run</code></pre>
   </details>
 
   <h3>{t('Take your first screenshot', '开始第一次截图')}</h3>
@@ -58,7 +57,7 @@ const appImage = 'SnipArc-8.4.2-linux-x86_64.AppImage';
         )}
       />
     </div>
-    <figcaption>{t('SnipArc v8.4.2 on Ubuntu 26.04 GNOME Wayland · Chinese UI', 'SnipArc v8.4.2 在 Ubuntu 26.04 GNOME Wayland 下的实机截图 · 简体中文界面')}</figcaption>
+    <figcaption>{t('SnipArc on Ubuntu 26.04 GNOME Wayland · Chinese UI', 'SnipArc 在 Ubuntu 26.04 GNOME Wayland 下的实机截图 · 简体中文界面')}</figcaption>
   </figure>
 
   <h3>{t('Set up the screenshot shortcut', '设置截图快捷键')}</h3>
@@ -79,7 +78,7 @@ const appImage = 'SnipArc-8.4.2-linux-x86_64.AppImage';
   <details id="linux-window-extension">
     <summary>{t('Optional window recognition on GNOME Wayland', 'GNOME Wayland 下的可选窗口识别')}</summary>
     <p>{t('To select top-level windows on GNOME Wayland, run this command from the AppImage folder.', '如需在 GNOME Wayland 下选取顶层窗口，在 AppImage 所在目录运行以下命令。')}</p>
-    <pre tabindex="0"><code>{`./${appImage} --install-window-recognition`}</code></pre>
+    <pre tabindex="0"><code>"$appimage" --install-window-recognition</code></pre>
     <p>{t('Sign out and back into GNOME, then enable the extension.', '退出 GNOME 会话并重新登录，再启用扩展。')}</p>
     <pre tabindex="0"><code>gnome-extensions enable window-bounds@sniparc.mosuzo.com</code></pre>
   </details>

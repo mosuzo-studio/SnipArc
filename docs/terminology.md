@@ -17,7 +17,7 @@
 - 分发名称：Windows 安装版 / Windows installer（EXE）、Windows 便携版 / Windows portable（7z）、macOS 通用安装包 / macOS Universal DMG（Intel x86_64 与 Apple Silicon arm64 共用）、Linux 体验版 / Linux preview（x86_64 AppImage）。
 - 下载 Windows 版 / Download for Windows、下载 macOS 版 / Download for macOS 和下载 Linux 版 / Download for Linux 对应安装包直链。所有下载 / All downloads 导向平台选择页；前往 GitHub 下载页 / View downloads on GitHub 打开发行列表。按包型优先使用最新稳定版的正式附件，查询失败时使用已核实的 v8.4.2 附件。
 - Linux 下载提供 x86_64 AppImage 体验版。依据 [v8.4.2 发布说明](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.2)，Linux 体验版支持在 X11 和 Wayland 下截图、标注、复制、保存及贴图，可在没有系统托盘时使用控制窗口。Wayland 支持手动长截图，X11 可选取顶层窗口，GNOME Wayland 可通过选装扩展选取顶层窗口。主要测试环境为 Ubuntu 26.04 GNOME Wayland。
-- 夸克网盘历史版本 / Past releases on Quark Drive 导向历次发布下载包的汇总分享页。首页的夸克网盘备用下载 / Quark Drive backup download 使用同一分享页，省略版本号。下载详情页的备用入口直达已核对的 v8.4.2 版本文件夹，包含 Windows 安装版及便携版、macOS 通用安装包、Linux x86_64 AppImage 和校验文件。下载可能需要登录夸克网盘。
+- 夸克网盘备用下载 / Quark Drive backup download 在首页和下载详情页均指向历次发布下载包的汇总分享页。用户进入 SnipArc 文件夹后可按版本查找所需的下载包。
 - QQ 交流群 / QQ group 使用群号 418103279，链接以 v8.4.2 发布说明为准。
 - Linux AppImage 运行说明可介绍执行权限、从终端启动，以及挂载失败时用 `--appimage-extract-and-run` 提取运行。首次截图可使用控制窗口 / control window，不套用 Windows 的全局快捷键。
 - 帮助中心术语：Linux 使用指南 / Linux guide，常见问题 / Frequently asked questions，通用 / General。平台分类使用 Windows、macOS、Linux。

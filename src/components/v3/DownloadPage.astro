@@ -5,7 +5,6 @@ import MacDownloadLink from './MacDownloadLink.astro';
 import QuarkDownloadLink from './QuarkDownloadLink.astro';
 import QqGroup from '../QqGroup.astro';
 import { Icon } from 'astro-icon/components';
-import { QUARK_DOWNLOAD_URL } from '~/data/sniparc-distribution';
 import { localizedPath, type Lang } from '~/i18n/utils';
 import { getReleaseDownloads } from '~/utils/download';
 import { LATEST_RELEASE_URL } from '~/utils/release-assets';
@@ -15,7 +14,7 @@ interface Props {
 }
 const { lang } = Astro.props;
 const t = siteTranslator(lang);
-const { tag, urls, mac, linux } = await getReleaseDownloads();
+const { urls, mac, linux } = await getReleaseDownloads();
 const hasLinuxGuide = lang === 'en' || lang === 'zh-cn';
 ---
 
@@ -28,7 +27,6 @@ const hasLinuxGuide = lang === 'en' || lang === 'zh-cn';
     <div class="sx-download-head-links">
       <a class="sx-text-link" href={LATEST_RELEASE_URL}>
         {t('Latest GitHub release', 'GitHub 最新发布')}
-        <span data-release-version>{tag}</span>
       </a>
       <a class="sx-text-link" href="#backup-download">{t('Backup download', '备用下载')}</a>
     </div>
@@ -122,12 +120,11 @@ const hasLinuxGuide = lang === 'en' || lang === 'zh-cn';
       <QuarkDownloadLink lang={lang} />
       <p>
         {t(
-          'If GitHub is slow or rate-limited, use the Quark Drive backup. Quark Drive may ask you to sign in.',
-          '如果 GitHub 下载缓慢或受限，可使用夸克网盘备用下载。夸克网盘可能要求登录。'
+          'If GitHub is slow or rate-limited, open the SnipArc folder on Quark Drive and select the version and package you need.',
+          '如果 GitHub 下载缓慢或受限，可打开夸克网盘中的 SnipArc 文件夹，选择所需的版本和下载包。'
         )}
       </p>
     </div>
-    <a class="sx-text-link" href={QUARK_DOWNLOAD_URL}>{t('Past releases on Quark Drive', '夸克网盘历史版本')}</a>
     {hasLinuxGuide && <QqGroup label={t('QQ group · 418103279', 'QQ 交流群：418103279')} />}
     <a class="sx-text-link" href={localizedPath(lang, '/guide')}>{t('Quick start', '快速开始')}</a>
     <a class="sx-text-link" href={localizedPath(lang, '/changelog')}>{t('Changelog', '更新日志')}</a>

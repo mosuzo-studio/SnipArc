@@ -5,9 +5,6 @@ import type { ImageMetadata } from 'astro';
 import { Icon } from 'astro-icon/components';
 import { localizedPath } from '~/i18n/utils';
 import { getReleaseDownloads } from '~/utils/download';
-import annotate from '~/assets/images/real/annotate-full.zh-cn.png';
-import capture from '~/assets/images/real/capture-full.zh-cn.png';
-import ocr from '~/assets/images/real/ocr-full.zh-cn.png';
 import annotateEn from '~/assets/images/real/windows-8.4.1/live-annotation.en.png';
 import annotateZh from '~/assets/images/real/windows-8.4.1/live-annotation.zh-cn.png';
 import scrollingEn from '~/assets/images/real/windows-8.4.1/scrolling-capture.en.png';
@@ -30,18 +27,14 @@ interface Props {
 }
 const { lang } = Astro.props;
 const t = siteTranslator(lang);
-const localizedShots = lang === 'en' || lang === 'zh-cn';
+const bilingualCopy = lang === 'en' || lang === 'zh-cn';
 const chinese = lang === 'zh-cn';
 const l = (path: string) => localizedPath(lang, path);
 const { urls, mac, linux } = await getReleaseDownloads();
-const ocrAlt = t(
-  'SnipArc showing offline OCR results next to the selected area',
-  'SnipArc 在截图选区旁显示离线 OCR 的识别结果'
-);
 const copy = {
   category: t('Screenshot and annotation tool', '截图与标注工具'),
   headline: [t('Capture it.', '截下所见，'), t('Make it clear.', '标清重点。')],
-  intro: localizedShots
+  intro: bilingualCopy
     ? t(
         'Select a region or window, then add arrows or highlight details right in the selection. Copy or save the annotated screenshot when you’re done.',
         '框选区域或窗口，直接在选区里画箭头、标出重点。标注完成后即可复制或保存截图。'
@@ -56,9 +49,7 @@ const copy = {
   linuxDownload: t('Download for Linux', '下载 Linux 版'),
   see: t('Explore features', '查看功能'),
   linuxPreview: t('Linux preview', 'Linux 体验版'),
-  preview: localizedShots
-    ? t('Windows screenshots · 8.4.1', 'Windows 实机截图 · 8.4.1')
-    : t('Actual Windows UI (Chinese)', '实机截图'),
+  preview: t('Windows screenshots', 'Windows 真机截图'),
   previewLabel: t('Choose a SnipArc screenshot', '切换 SnipArc 实机截图'),
   full: t('View full screenshot', '查看原图'),
   featureTitle: t('Do more with the screenshot you just took', '截完图，接着做你要做的事'),
@@ -72,45 +63,12 @@ const copy = {
   changelog: t('Changelog', '更新日志'),
 };
 
-const legacyShots = [
-  {
-    id: 'annotate',
-    image: annotate,
-    label: t('Annotate', '标注'),
-    alt: t(
-      'SnipArc showing primary and secondary toolbars below the selected area',
-      'SnipArc 在截图选区下方显示一级和二级工具栏'
-    ),
-  },
-  {
-    id: 'capture',
-    image: capture,
-    label: t('Capture', '截图'),
-    alt: t('SnipArc selecting a region of the Windows desktop', 'SnipArc 在 Windows 桌面上框选截图区域'),
-  },
-  {
-    id: 'ocr',
-    image: ocr,
-    label: t('Offline OCR', '离线 OCR'),
-    alt: ocrAlt,
-  },
-] as const;
-
-const shots: ReadonlyArray<{ id: string; image: ImageMetadata; label: string; alt: string }> = localizedShots ? [
+const shots: ReadonlyArray<{ id: string; image: ImageMetadata; label: string; alt: string }> = [
   {
     id: 'annotate',
     image: chinese ? annotateZh : annotateEn,
     label: t('Annotate', '直接标注'),
     alt: t('A red rectangle and arrow added inside the SnipArc screenshot selection', '在 SnipArc 截图选区内直接画出的红色矩形和箭头'),
-  },
-  {
-    id: 'scrolling',
-    image: chinese ? scrollingActiveZh : scrollingActiveEn,
-    label: t('Scrolling Capture', '长截图'),
-    alt: t(
-      'SnipArc’s scrolling capture in progress, with the toolbar above the selected area and a stitched preview on the right',
-      'SnipArc 正在采集长截图，选区上方显示工具栏，右侧显示实时拼接预览'
-    ),
   },
   {
     id: 'ocr',
@@ -122,25 +80,34 @@ const shots: ReadonlyArray<{ id: string; image: ImageMetadata; label: string; al
     ),
   },
   {
+    id: 'scrolling',
+    image: chinese ? scrollingActiveZh : scrollingActiveEn,
+    label: t('Scrolling Capture', '长截图'),
+    alt: t(
+      'SnipArc’s scrolling capture in progress, with the toolbar above the selected area and a stitched preview on the right',
+      'SnipArc 正在采集长截图，选区上方显示工具栏，右侧显示实时拼接预览'
+    ),
+  },
+  {
     id: 'editor',
     image: chinese ? editorZh : editorEn,
-    label: t('View & edit', '查看与编辑'),
+    label: t('Image viewer & editor', '图片查看与编辑'),
     alt: t(
       'SnipArc’s image editor showing an annotated route briefing',
       'SnipArc 图片编辑器正在标注一张路线简报'
     ),
   },
-] : legacyShots;
+];
 
 const pictureSizes = '(max-width: 840px) 92vw, (max-width: 1240px) 55vw, 690px';
 const pictures = await Promise.all(
   shots.map((shot) =>
     getImage({
       src: shot.image,
-      width: localizedShots ? 1440 : 1100,
-      widths: localizedShots ? [640, 960, 1440] : [480, 768, 1100],
+      width: 1440,
+      widths: [640, 960, 1440],
       format: 'webp',
-      quality: localizedShots ? 88 : 72,
+      quality: 88,
     })
   )
 );
@@ -247,7 +214,7 @@ const features = [
       </p>
       <div class="snip-download-resources">
         <QuarkDownloadLink lang={lang} compact />
-        {localizedShots && <QqGroup label={t('QQ group · 418103279', 'QQ 交流群：418103279')} compact />}
+        {bilingualCopy && <QqGroup label={t('QQ group · 418103279', 'QQ 交流群：418103279')} compact />}
       </div>
       <div class="snip-hero-links">
         <a class="sx-text-link" href={l('/download')}>{copy.allDownloads}</a>
@@ -255,7 +222,7 @@ const features = [
       </div>
     </div>
 
-    <div class:list={['snip-demo', { 'snip-demo--wide': localizedShots }]}>
+    <div class="snip-demo snip-demo--wide">
       <div class="snip-demo-bar">
         <span><img src={mark.src} width="19" height="19" alt="" /> SnipArc</span>
         <small>{copy.preview}</small>
@@ -277,7 +244,7 @@ const features = [
                 />
                 <label for={`snip-preview-${id}`}>{label}</label>
                 <figure class="snip-demo-frame">
-                  <a href={localizedShots ? image.src : picture.src} target="_blank" rel="noopener" aria-label={`${copy.full} · ${label}`}>
+                  <a href={image.src} target="_blank" rel="noopener" aria-label={`${copy.full} · ${label}`}>
                     <img
                       src={active ? picture.src : undefined}
                       srcset={active ? picture.srcSet.attribute : undefined}
@@ -344,7 +311,7 @@ const features = [
           </span>
           <h3>{title}</h3>
           <p>{text}</p>
-          {localizedShots && id === 'long' && (
+          {bilingualCopy && id === 'long' && (
             <a class="sx-text-link" href={(chinese ? scrollingZh : scrollingEn).src} target="_blank" rel="noopener">
               {t('View the completed capture', '查看长截图结果')}
             </a>
@@ -355,7 +322,7 @@ const features = [
   </div>
 </section>
 
-<CaptureToolbarShowcase lang={lang} screenshotUrl={localizedShots ? toolbarDetail.src : undefined} />
+<CaptureToolbarShowcase lang={lang} screenshotUrl={bilingualCopy ? toolbarDetail.src : undefined} />
 
 <section class="v3-wrap snip-end" id="download" aria-labelledby="snip-end-title">
   <div class="snip-end-panel">
@@ -371,7 +338,7 @@ const features = [
   <div class="snip-help-links">
     <a class="sx-text-link" href={l('/faq')}>{copy.help}</a>
     <a class="sx-text-link" href={l('/changelog')}>{copy.changelog}</a>
-    {!localizedShots && <QqGroup label={t('QQ group · 418103279', 'QQ交流群：418103279')} />}
+    {!bilingualCopy && <QqGroup label={t('QQ group · 418103279', 'QQ交流群：418103279')} />}
   </div>
 </section>
 
