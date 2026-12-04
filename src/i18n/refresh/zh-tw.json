@@ -10,7 +10,7 @@
   "Wayland supports manual scrolling capture. Select top-level windows on X11 or on GNOME Wayland with the optional extension. The main test environment is Ubuntu 26.04 with GNOME Wayland.": "Wayland 支援手動長截圖。X11 可選取頂層視窗，GNOME Wayland 則可透過選用擴充功能選取。主要測試環境為 Ubuntu 26.04 GNOME Wayland。",
   "Make the AppImage executable before launching it.": "為 AppImage 加上執行權限後再啟動。",
   "Backup download": "備用下載",
-  "Quark Drive backup download": "夸克網盤備用下載",
+  "Download from Quark Drive": "夸克網盤下載",
   "If GitHub is slow or rate-limited, open the SnipArc folder on Quark Drive and select the version and package you need.": "如果 GitHub 下載緩慢或受限，可開啟夸克網盤中的 SnipArc 資料夾，選擇所需的版本與下載套件。",
   "SnipArc showing offline OCR results next to the selected area": "SnipArc 在截圖選取範圍旁顯示離線 OCR 的辨識結果",
   "Annotate": "標註",

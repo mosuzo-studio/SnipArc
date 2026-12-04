@@ -10,7 +10,7 @@
   "Wayland supports manual scrolling capture. Select top-level windows on X11 or on GNOME Wayland with the optional extension. The main test environment is Ubuntu 26.04 with GNOME Wayland.": "Wayland unterstützt manuelle Scrollaufnahmen. Einzelne Fenster lassen sich unter X11 oder mit der optionalen Erweiterung unter GNOME Wayland auswählen. Die wichtigste Testumgebung ist Ubuntu 26.04 mit GNOME Wayland.",
   "Make the AppImage executable before launching it.": "Mache die AppImage-Datei vor dem Start ausführbar.",
   "Backup download": "Alternativer Download",
-  "Quark Drive backup download": "Alternativer Download über Quark Drive",
+  "Download from Quark Drive": "Download über Quark Drive",
   "If GitHub is slow or rate-limited, open the SnipArc folder on Quark Drive and select the version and package you need.": "Wenn GitHub langsam ist oder Downloads begrenzt, öffne den Ordner SnipArc in Quark Drive und wähle die gewünschte Version und das passende Paket.",
   "SnipArc showing offline OCR results next to the selected area": "SnipArc zeigt Offline-OCR-Ergebnisse neben der Auswahl",
   "Annotate": "Annotieren",

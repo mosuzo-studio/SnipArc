@@ -34,6 +34,7 @@ const textDirection = getLocaleDirection(language);
 <html lang={language} dir={textDirection} class="2xl:text-[20px]">
   <head>
     <CommonMeta />
+    <slot name="head" />
     <Favicons />
     <CustomStyles />
     <ApplyColorMode />

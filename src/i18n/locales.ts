@@ -34,6 +34,7 @@ export const localeRegistry = {
 export type Locale = keyof typeof localeRegistry;
 
 export const defaultLocale = 'en' as const satisfies Locale;
+export const localePreferenceKey = 'sniparc-language';
 export const publishedLocales = [
   'en',
   'zh-cn',

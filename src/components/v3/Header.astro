@@ -190,6 +190,8 @@ const studioLabel = t('Studio & products', '工作室与产品');
 </header>
 
 <script>
+  import { localePreferenceKey } from '~/i18n/locales';
+
   let navigationListeners = new AbortController();
   document.addEventListener('astro:before-swap', () => {
     navigationListeners.abort();
@@ -304,10 +306,10 @@ const studioLabel = t('Studio & products', '工作室与产品');
   initV3LangMenu();
   document.addEventListener('astro:page-load', initV3LangMenu);
 
-  function initV3LangHash() {
+  function initV3LangLinks() {
     const menu = document.querySelector<HTMLElement>('[data-v3-lang-menu]');
-    if (!menu || menu.dataset.hashWired === '1') return;
-    menu.dataset.hashWired = '1';
+    if (!menu || menu.dataset.linksWired === '1') return;
+    menu.dataset.linksWired = '1';
 
     /* A fragment never reaches the build, so the rendered language links carry
        none and a switch from `/#features` would land at the top of the
@@ -316,16 +318,23 @@ const studioLabel = t('Studio & products', '工作室与产品');
     menu.addEventListener(
       'click',
       (event) => {
-        const link = (event.target as Element | null)?.closest<HTMLAnchorElement>('a');
-        if (!link || !window.location.hash) return;
-        link.setAttribute('href', link.href.split('#')[0] + window.location.hash);
+        const link = (event.target as Element | null)?.closest<HTMLAnchorElement>('a[hreflang]');
+        if (!link) return;
+        try {
+          localStorage.setItem(localePreferenceKey, link.hreflang);
+        } catch {
+          // The language link still works when storage is disabled.
+        }
+        if (window.location.hash) {
+          link.setAttribute('href', link.href.split('#')[0] + window.location.hash);
+        }
       },
       true
     );
   }
 
-  initV3LangHash();
-  document.addEventListener('astro:page-load', initV3LangHash);
+  initV3LangLinks();
+  document.addEventListener('astro:page-load', initV3LangLinks);
 
   function initV3StudioMenu() {
     const closeLangMenu = () => {

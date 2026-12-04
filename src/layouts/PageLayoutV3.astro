@@ -25,6 +25,7 @@ const t = siteTranslator(lang);
 ---
 
 <Layout metadata={metadata} language={lang} boot="lite">
+  <Fragment slot="head"><slot name="head" /></Fragment>
   <div class="v3 v3-refresh sx-inner snip-site">
     <a class="snip-skip-link" href="#main-content">{t('Skip to content', '跳到正文')}</a>
     <slot name="header">
