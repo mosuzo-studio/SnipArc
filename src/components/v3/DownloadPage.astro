@@ -40,13 +40,25 @@ const hasLinuxGuide = lang === 'en' || lang === 'zh-cn';
       <p>Windows 10 / 11 · x64</p>
       <div class="platform-options">
         <div class="snip-package">
-          <a class="v3-btn v3-btn-main" href={urls.setup} data-release-asset="setup">
+          <a
+            class="v3-btn v3-btn-main"
+            href={urls.setup}
+            data-release-asset="setup"
+            data-umami-event="Download click"
+            data-umami-event-package="windows-installer"
+          >
             {t('Download installer (EXE)', '下载安装版（EXE）')}
           </a>
           <p>{t('Use the setup wizard for a standard installation.', '使用安装向导完成设置。')}</p>
         </div>
         <div class="snip-package">
-          <a class="v3-btn v3-btn-sub" href={urls.portable} data-release-asset="portable">
+          <a
+            class="v3-btn v3-btn-sub"
+            href={urls.portable}
+            data-release-asset="portable"
+            data-umami-event="Download click"
+            data-umami-event-package="windows-portable"
+          >
             {t('Download portable (7z)', '下载便携版（7z）')}
           </a>
           <p>{t('Extract the package and run SnipArc.exe.', '解压后运行 SnipArc.exe。')}</p>
@@ -86,7 +98,13 @@ const hasLinuxGuide = lang === 'en' || lang === 'zh-cn';
       <p>x86_64 AppImage · X11 / Wayland</p>
       <div class="platform-options">
         <div class="snip-package">
-          <a class="v3-btn v3-btn-main" href={linux} data-release-asset="linux">
+          <a
+            class="v3-btn v3-btn-main"
+            href={linux}
+            data-release-asset="linux"
+            data-umami-event="Download click"
+            data-umami-event-package="linux-appimage"
+          >
             {t('Download AppImage', '下载 AppImage')}
           </a>
           <p>

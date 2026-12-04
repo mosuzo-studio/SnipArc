@@ -195,15 +195,33 @@ const features = [
       <h1 id="snip-title">{copy.headline[0]}<br /><span>{copy.headline[1]}</span></h1>
       <p class="snip-intro">{copy.intro}</p>
       <div class="snip-actions snip-platform-actions">
-        <a class="v3-btn v3-btn-main" href={urls.setup} data-release-asset="setup">
+        <a
+          class="v3-btn v3-btn-main"
+          href={urls.setup}
+          data-release-asset="setup"
+          data-umami-event="Download click"
+          data-umami-event-package="windows-installer"
+        >
           <Icon name="tabler:brand-windows" aria-hidden="true" />
           {copy.windowsDownload}
         </a>
-        <a class="v3-btn v3-btn-sub" href={mac} data-release-asset="mac">
+        <a
+          class="v3-btn v3-btn-sub"
+          href={mac}
+          data-release-asset="mac"
+          data-umami-event="Download click"
+          data-umami-event-package="macos-dmg"
+        >
           <Icon name="tabler:brand-apple" aria-hidden="true" />
           {copy.macDownload}
         </a>
-        <a class="v3-btn v3-btn-sub" href={linux} data-release-asset="linux">
+        <a
+          class="v3-btn v3-btn-sub"
+          href={linux}
+          data-release-asset="linux"
+          data-umami-event="Download click"
+          data-umami-event-package="linux-appimage"
+        >
           <Icon name="tabler:terminal-2" aria-hidden="true" />
           {copy.linuxDownload}
         </a>

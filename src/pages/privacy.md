@@ -3,7 +3,7 @@ title: 'Privacy Policy'
 layout: '~/layouts/MarkdownLayout.astro'
 ---
 
-_Last updated_: August 2, 2026
+_Last updated_: December 5, 2026
 
 ## Our Commitment to Privacy
 
@@ -48,10 +48,14 @@ To make SnipArc better, we collect **a minimal amount of anonymous usage data**,
 - ❌ **Upload** your screenshots, recordings, or any content files
 - ❌ **Scan** your local files
 - ❌ **Sell** any data (we simply don't have user data to sell)
-- ❌ **Track** your browsing behavior or history
+- ❌ **Track** your browsing on other websites
 - ❌ **Require** an account to use core features
 
 ---
+
+## Website analytics
+
+We use self-hosted Umami to count page views and download link clicks on the SnipArc website. Umami processes page paths, referring pages, browser and device information, and IP addresses to estimate unique visits and general location. We exclude query strings and page fragments from tracked URLs. This website analytics setup uses no cookies and honors the browser’s Do Not Track setting.
 
 ## Third-Party Services
 

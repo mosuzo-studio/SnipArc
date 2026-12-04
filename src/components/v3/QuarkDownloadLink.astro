@@ -16,6 +16,8 @@ const t = siteTranslator(lang);
 <a
   class:list={['quark-download', compact ? 'sx-text-link quark-download--compact' : 'v3-btn v3-btn-sub']}
   href={QUARK_DOWNLOAD_URL}
+  data-umami-event="Download click"
+  data-umami-event-source="quark-drive"
 >
   <img src={logo.src} width={compact ? 18 : 22} height={compact ? 18 : 22} alt="" />
   <span>{t('Download from Quark Drive', '夸克网盘下载')}</span>

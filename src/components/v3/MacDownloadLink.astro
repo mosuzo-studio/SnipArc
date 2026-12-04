@@ -14,4 +14,6 @@ const downloadLabel = label ?? (zh ? '下载 macOS 通用安装包（DMG）' : '
   class={className}
   href={url}
   data-release-asset="mac"
+  data-umami-event="Download click"
+  data-umami-event-package="macos-dmg"
 >{downloadLabel}</a>

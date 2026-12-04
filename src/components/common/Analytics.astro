@@ -4,7 +4,24 @@ import { ANALYTICS } from 'astrowind:config';
 const id = ANALYTICS?.vendors?.googleAnalytics?.id ? String(ANALYTICS.vendors.googleAnalytics.id) : '';
 const partytown = !!ANALYTICS?.vendors?.googleAnalytics?.partytown;
 const scriptType = partytown ? 'text/partytown' : undefined;
+const umamiOrigin = import.meta.env.PUBLIC_UMAMI_ORIGIN;
+const umamiWebsiteId = import.meta.env.PUBLIC_UMAMI_WEBSITE_ID;
 ---
+
+{
+  umamiOrigin && umamiWebsiteId && (
+    <script
+      is:inline
+      defer
+      src={new URL('/script.js', umamiOrigin).href}
+      data-website-id={umamiWebsiteId}
+      data-domains="sniparc.mosuzo.com"
+      data-exclude-search="true"
+      data-exclude-hash="true"
+      data-do-not-track="true"
+    />
+  )
+}
 
 {id && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${id}`} type={scriptType} />}
 
