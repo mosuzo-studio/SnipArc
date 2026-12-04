@@ -9,6 +9,7 @@ let links = 0;
 const locales = ['en', 'zh-cn', 'zh-tw', 'ja', 'pt-br', 'es', 'de', 'fr', 'it', 'ko', 'ru', 'ar', 'nl', 'pl', 'sv'];
 for (const locale of locales) {
   const prefix = locale === 'en' ? '' : locale + '/';
+  const hasBilingualReleaseNotes = locale === 'en' || locale === 'zh-cn';
   for (const route of [
     '',
     'download',
@@ -66,6 +67,7 @@ for (const locale of locales) {
     pages++;
   }
   const changelog = read(prefix + 'changelog');
+  assert.equal(changelog.includes('id="v842"'), hasBilingualReleaseNotes, prefix + ': v8.4.2 changelog scope');
   for (const version of ['8.4.1', '8.4.0', '8.3.0', '8.2.0', '7.20.8']) {
     assert(changelog.includes('v' + version), prefix + ': release ' + version);
   }
@@ -75,7 +77,7 @@ for (const locale of locales) {
   const hero = home.match(/<img[^>]+fetchpriority="high"[^>]*>/)?.[0] || '';
   assert(hero.includes('loading="eager"') && hero.includes('srcset='), prefix + ': responsive priority image');
   const deferred = [...home.matchAll(/<img[^>]+fetchpriority="low"[^>]*>/g)].map(([image]) => image);
-  assert.equal(deferred.length, 2, prefix + ': two alternate previews');
+  assert.equal(deferred.length, hasBilingualReleaseNotes ? 3 : 2, prefix + ': alternate previews');
   assert(deferred.every((image) => image.includes('data-srcset=') && !/\ssrc(?:set)?=/.test(image)), prefix + ': alternate previews only load when selected');
   const download = read(prefix + 'download');
   assert(
@@ -90,9 +92,18 @@ for (const locale of locales) {
     if (kind !== 'portable') assert(home.includes(`data-release-asset="${kind}"`), `${prefix}: home download link for ${kind}`);
     assert(download.includes(`data-release-asset="${kind}"`), `${prefix}: download page link for ${kind}`);
   }
+  const backupUrl = 'https://pan.quark.cn/s/2674f3736e50#/list/share/2b478f464d734318a2e634ee03dd7439';
+  const appImageUrl = /^https:\/\/github\.com\/mosuzo-studio\/SnipArc\/releases\/download\/v?[\d.]+\/SnipArc-[\d.]+-linux-x86_64\.AppImage$/;
+  assert(download.includes('id="linux"') && download.includes('x86_64 AppImage'), prefix + ': Linux download section');
+  assert(download.includes('href="#backup-download"'), prefix + ': backup download jump link');
+  for (const html of [home, download]) {
+    const appImageHref = html.match(/<a\b[^>]*href="([^"]+)"[^>]*data-release-asset="linux"/)?.[1];
+    assert(appImageUrl.test(appImageHref), prefix + ': AppImage link');
+    assert(html.includes(`href="${backupUrl}"`), prefix + ': Quark Drive backup link');
+  }
   assert(download.includes('href="/ja/download"'), prefix + ': localized download links');
   const shortcuts = read(prefix + 'guide/shortcuts');
-  assert.equal((shortcuts.match(/<tr data-shortcut-row/g) || []).length, 6, `${prefix}: shortcut rows`);
+  assert.equal((shortcuts.match(/<tr\b[^>]*\sdata-shortcut-row\b/g) || []).length, 6, `${prefix}: shortcut rows`);
   assert(shortcuts.includes('sx-shortcut-search'), `${prefix}: searchable shortcuts`);
   assert(shortcuts.includes('href="/ja/guide/shortcuts"'), prefix + ': localized shortcut links');
   const help = read(prefix + 'faq');

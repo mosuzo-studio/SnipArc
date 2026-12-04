@@ -31,17 +31,21 @@ const copy = getV3Copy(locale);
 const guide = getGuideContent(locale);
 const currentGuide = guide.nav.find((item) => item.path === '/' + path);
 const titles: Record<string, string> = {
-  '': 'SnipArc · ' + t('Screenshot tool for Windows and macOS'),
+  '': 'SnipArc · ' + t('Screenshot and annotation tool'),
   '404': '404',
   about: copy.nav.about,
   contact: copy.contact.title,
-  download: t('Download for Windows and macOS'),
+  download: t('Download SnipArc'),
   faq: t('Help center'),
   versions: t('Download'),
 };
 const metadata = {
   title: currentGuide?.title ?? titles[path],
-  description: currentGuide?.note ?? t('Capture, annotate, and pin screenshots with SnipArc for Windows and macOS. Extract text from screenshots with offline OCR.'),
+  description: path === 'download' || path === 'versions'
+    ? t('Choose a download for Windows, macOS, or the Linux preview.')
+    : path === ''
+      ? t('Screenshot and annotation tool')
+      : currentGuide?.note ?? t('Capture, annotate, and pin screenshots with SnipArc for Windows and macOS. Extract text from screenshots with offline OCR.'),
   ignoreTitleTemplate: path === '',
   robots: path === '404' ? { index: false, follow: true } : undefined,
 };

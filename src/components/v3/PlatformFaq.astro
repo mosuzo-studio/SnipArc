@@ -1,0 +1,181 @@
+---
+import { Icon } from 'astro-icon/components';
+import { siteTranslator } from '~/i18n/refresh';
+import { localizedPath, type Lang } from '~/i18n/utils';
+import { getSupportCopy } from './support-copy';
+
+interface Props {
+  lang: Lang;
+}
+
+interface Question {
+  id: string;
+  q: string;
+  a: string;
+  link?: { label: string; href: string };
+}
+
+const { lang } = Astro.props;
+const t = siteTranslator(lang);
+const groups: { id: string; name: string; icon: string; questions: Question[] }[] = [
+  {
+    id: 'faq-general',
+    name: t('General', '通用'),
+    icon: 'tabler:help-circle',
+    questions: getSupportCopy(lang).items.filter((item) => item.id !== 'windows'),
+  },
+  {
+    id: 'faq-windows',
+    name: 'Windows',
+    icon: 'tabler:brand-windows',
+    questions: [
+      {
+        id: 'windows',
+        q: t('Should I use the installer or the portable package?', '该选 Windows 安装版还是便携版？'),
+        a: t(
+          'Use the EXE for a guided installation. To use the portable version, extract the entire 7z archive before running SnipArc.exe.',
+          '安装版用 EXE 按向导完成安装。便携版需完整解压 7z 文件，再运行 SnipArc.exe。'
+        ),
+      },
+      {
+        id: 'windows-recording',
+        q: t('Why won’t a recording start or save?', '为什么录屏无法开始或保存？'),
+        a: t(
+          'Check that you have selected a recording area and that the destination is writable and has enough free space.',
+          '先确认已选定录制区域，再检查保存位置是否可写、磁盘空间是否充足。'
+        ),
+        link: { label: t('Troubleshoot recording', '排查录屏问题'), href: localizedPath(lang, '/guide/troubleshooting') + '#recording' },
+      },
+    ],
+  },
+  {
+    id: 'faq-macos',
+    name: 'macOS',
+    icon: 'tabler:brand-apple',
+    questions: [
+      {
+        id: 'macos-permission',
+        q: t('Why is the screenshot blank on my Mac?', '为什么 Mac 上的截图是空白的？'),
+        a: t(
+          'Check that SnipArc has access in System Settings → Privacy & Security → Screen & System Audio Recording. Then retry from the menu bar.',
+          '先在「系统设置 → 隐私与安全性 → 录屏与系统录音」中确认已给 SnipArc 授权，再从菜单栏重试。'
+        ),
+      },
+      {
+        id: 'macos-dmg',
+        q: t('Which DMG should I use on Intel or Apple Silicon?', 'Intel 与 Apple Silicon Mac 应该下载哪个 DMG？'),
+        a: t(
+          'The Universal DMG works on both Mac architectures with macOS 15.0 or later. Open it and drag SnipArc to Applications.',
+          'Intel 与 Apple Silicon 共用同一个通用安装包，系统需为 macOS 15.0 或更新版本。打开 DMG 后，把 SnipArc 拖入「应用程序」。'
+        ),
+      },
+    ],
+  },
+  {
+    id: 'faq-linux',
+    name: 'Linux',
+    icon: 'tabler:terminal-2',
+    questions: [
+      {
+        id: 'linux-launch',
+        q: t('Why won’t the AppImage open?', '为什么 AppImage 打不开？'),
+        a: t(
+          'Make sure you have the x86_64 AppImage and that the file is executable. If it cannot mount, try the extract-and-run option in the guide.',
+          '确认下载的是 x86_64 AppImage，并已为文件添加执行权限。如果无法挂载，请按指南尝试提取运行。'
+        ),
+        link: { label: t('Open the Linux guide', '查看 Linux 使用指南'), href: localizedPath(lang, '/guide') + '#linux-appimage' },
+      },
+      {
+        id: 'linux-tray',
+        q: t('Where do I start a screenshot without a tray icon?', '没有托盘图标，怎么开始截图？'),
+        a: t(
+          'Use Screenshot in the control window. On GNOME Wayland, you can also enable a system-managed shortcut from that window.',
+          '在控制窗口点击「截图」。在 GNOME Wayland 下，也可以从该窗口启用由系统管理的截图快捷键。'
+        ),
+      },
+      {
+        id: 'linux-window-selection',
+        q: t('Why can’t I select a window by hovering?', '为什么鼠标悬停时不能选取窗口？'),
+        a: t(
+          'X11 can select top-level windows directly. GNOME Wayland requires the optional window recognition extension for this. You can still drag to select a region.',
+          'X11 可直接选取顶层窗口。GNOME Wayland 需要选装窗口识别扩展才能使用此功能。也可以直接拖动框选区域。'
+        ),
+        link: { label: t('Set up window recognition', '设置窗口识别'), href: localizedPath(lang, '/guide') + '#linux-window-extension' },
+      },
+    ],
+  },
+];
+---
+
+<section class="sx-help" aria-labelledby="platform-faq-title">
+  <div class="v3-wrap">
+    <h2 class="v3-h2" id="platform-faq-title">{t('Frequently asked questions', '常见问题')}</h2>
+    <nav class="sx-faq-nav" aria-label={t('FAQ categories', '常见问题分类')}>
+      {groups.map(({ id, name }) => (
+        <a class="sx-text-link" href={`#${id}`}>{name}</a>
+      ))}
+    </nav>
+    <div class="sx-faq-groups">
+      {groups.map(({ id, name, icon, questions }) => (
+        <section id={id} class="sx-faq-group" aria-labelledby={`${id}-title`}>
+          <h3 id={`${id}-title`}><Icon name={icon} aria-hidden="true" /> {name}</h3>
+          <div class="sx-faq-list">
+            {questions.map(({ id: questionId, q, a, link }) => (
+              <details id={questionId}>
+                <summary>{q}<span aria-hidden="true">+</span></summary>
+                <p>
+                  {a}
+                  {link && <><br /><a class="sx-text-link" href={link.href}>{link.label}</a></>}
+                </p>
+              </details>
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
+    <a class="sx-text-link sx-faq-contact" href={localizedPath(lang, '/contact')}>{t('Contact and feedback', '联系与反馈')}</a>
+  </div>
+</section>
+
+<style>
+  .sx-faq-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 20px;
+    margin-block: 12px 24px;
+  }
+  .sx-faq-groups {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    align-items: start;
+  }
+  .sx-faq-group {
+    scroll-margin-top: 100px;
+    padding: clamp(15px, 3vw, 24px);
+    border: 1px solid var(--v3-border);
+    border-radius: 14px;
+    background: white;
+  }
+  .sx-faq-group h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    font-size: 19px;
+    font-weight: 650;
+  }
+  .sx-faq-group h3 svg {
+    width: 19px;
+    height: 19px;
+    color: var(--v3-blue);
+  }
+  .sx-faq-contact {
+    margin-top: 16px;
+  }
+  @media (max-width: 720px) {
+    .sx-faq-groups {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

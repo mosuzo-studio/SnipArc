@@ -2,6 +2,8 @@
 import { siteTranslator } from '~/i18n/refresh';
 import LatestReleaseLinks from './LatestReleaseLinks.astro';
 import MacDownloadLink from './MacDownloadLink.astro';
+import QuarkDownloadLink from './QuarkDownloadLink.astro';
+import QqGroup from '../QqGroup.astro';
 import { Icon } from 'astro-icon/components';
 import { QUARK_DOWNLOAD_URL } from '~/data/sniparc-distribution';
 import { localizedPath, type Lang } from '~/i18n/utils';
@@ -13,22 +15,28 @@ interface Props {
 }
 const { lang } = Astro.props;
 const t = siteTranslator(lang);
-const { tag, urls, mac } = await getReleaseDownloads();
+const { tag, urls, mac, linux } = await getReleaseDownloads();
+const hasLinuxGuide = lang === 'en' || lang === 'zh-cn';
 ---
 
 <div class="snip-download-banner">
   <section class="sx-page-head snip-download-head v3-wrap">
     <h1>{t('Download SnipArc', '下载 SnipArc')}</h1>
-    <p class="v3-lead">{t('Choose your installer for Windows or macOS.', '为 Windows 或 macOS 选择安装包。')}</p>
-    <a class="sx-text-link" href={LATEST_RELEASE_URL}>
-      {t('Latest GitHub release', 'GitHub 最新发布')}
-      <span data-release-version>{tag}</span>
-    </a>
+    <p class="v3-lead">
+      {t('Choose a download for Windows, macOS, or the Linux preview.', '选择 Windows、macOS 或 Linux 体验版的下载包。')}
+    </p>
+    <div class="sx-download-head-links">
+      <a class="sx-text-link" href={LATEST_RELEASE_URL}>
+        {t('Latest GitHub release', 'GitHub 最新发布')}
+        <span data-release-version>{tag}</span>
+      </a>
+      <a class="sx-text-link" href="#backup-download">{t('Backup download', '备用下载')}</a>
+    </div>
   </section>
 </div>
 
 <section class="v3-wrap sx-download-formats" aria-label={t('Downloads by platform', '按系统下载')}>
-  <div class="sx-format-grid">
+  <div class="sx-format-grid sx-format-grid--three">
     <article id="windows-download" aria-labelledby="windows-title">
       <h2 id="windows-title"><Icon name="tabler:brand-windows" aria-hidden="true" /> Windows</h2>
       <p>Windows 10 / 11 · x64</p>
@@ -75,11 +83,52 @@ const { tag, urls, mac } = await getReleaseDownloads();
         </details>
       </div>
     </article>
+    <article id="linux" aria-labelledby="linux-title">
+      <h2 id="linux-title"><Icon name="tabler:terminal-2" aria-hidden="true" /> {t('Linux preview', 'Linux 体验版')}</h2>
+      <p>x86_64 AppImage · X11 / Wayland</p>
+      <div class="platform-options">
+        <div class="snip-package">
+          <a class="v3-btn v3-btn-main" href={linux} data-release-asset="linux">
+            {t('Download AppImage', '下载 AppImage')}
+          </a>
+          <p>
+            {hasLinuxGuide ? (
+              <a class="sx-text-link" href={localizedPath(lang, '/guide') + '#linux-appimage'}>
+                {t('How to run the AppImage', '查看 AppImage 运行步骤')}
+              </a>
+            ) : t('Make the AppImage executable before launching it.')}
+          </p>
+        </div>
+        <details>
+          <summary>{t('Desktop compatibility', '桌面环境兼容性')}</summary>
+          <p>
+            {t(
+              'Capture, annotate, copy, save, and pin images on X11 and Wayland. Use the control window on desktops without a system tray.',
+              '在 X11 和 Wayland 下可截图、标注、复制、保存和贴图。桌面环境没有系统托盘时，可使用控制窗口。'
+            )}
+          </p>
+          <p>
+            {t(
+              'Wayland supports manual scrolling capture. Select top-level windows on X11 or on GNOME Wayland with the optional extension. The main test environment is Ubuntu 26.04 with GNOME Wayland.',
+              'Wayland 支持手动长截图。X11 可选取顶层窗口，GNOME Wayland 可通过选装扩展选取顶层窗口。主要测试环境为 Ubuntu 26.04 GNOME Wayland。'
+            )}
+          </p>
+        </details>
+      </div>
+    </article>
   </div>
-  <div class="sx-download-note">
-    <a class="sx-text-link" href={QUARK_DOWNLOAD_URL}>
-      {t('Quark Drive (alternative download)', '夸克网盘备用下载')}
-    </a>
+  <div class="sx-download-note" id="backup-download">
+    <div class="sx-download-archive">
+      <QuarkDownloadLink lang={lang} />
+      <p>
+        {t(
+          'If GitHub is slow or rate-limited, use the Quark Drive backup. Quark Drive may ask you to sign in.',
+          '如果 GitHub 下载缓慢或受限，可使用夸克网盘备用下载。夸克网盘可能要求登录。'
+        )}
+      </p>
+    </div>
+    <a class="sx-text-link" href={QUARK_DOWNLOAD_URL}>{t('Past releases on Quark Drive', '夸克网盘历史版本')}</a>
+    {hasLinuxGuide && <QqGroup label={t('QQ group · 418103279', 'QQ 交流群：418103279')} />}
     <a class="sx-text-link" href={localizedPath(lang, '/guide')}>{t('Quick start', '快速开始')}</a>
     <a class="sx-text-link" href={localizedPath(lang, '/changelog')}>{t('Changelog', '更新日志')}</a>
   </div>
@@ -99,8 +148,25 @@ const { tag, urls, mac } = await getReleaseDownloads();
   .snip-download-head .sx-text-link {
     gap: 8px;
   }
+  .sx-download-head-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 18px;
+  }
   .sx-format-grid article {
+    min-width: 0;
     scroll-margin-top: 96px;
+  }
+  .sx-format-grid .v3-btn {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: center;
+  }
+  @media (min-width: 960px) {
+    .sx-format-grid--three {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
   }
   .sx-format-grid h2 {
     display: flex;
@@ -139,6 +205,15 @@ const { tag, urls, mac } = await getReleaseDownloads();
   .sx-download-note {
     display: flex;
     flex-wrap: wrap;
+    align-items: center;
     gap: 12px 24px;
+    scroll-margin-top: 96px;
+  }
+  .sx-download-archive {
+    flex-basis: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 12px;
   }
 </style>

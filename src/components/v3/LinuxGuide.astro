@@ -1,0 +1,151 @@
+---
+import { Image } from 'astro:assets';
+import controls from '~/assets/images/real/ubuntu-26.04-controls.png';
+import { siteTranslator } from '~/i18n/refresh';
+import { localizedPath, type Lang } from '~/i18n/utils';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = siteTranslator(lang);
+const appImage = 'SnipArc-8.4.2-linux-x86_64.AppImage';
+---
+
+<section id="linux-appimage" class="sx-linux-guide" aria-labelledby="linux-guide-title">
+  <h2 id="linux-guide-title">{t('Linux guide', 'Linux 使用指南')}</h2>
+
+  <h3>{t('Run the AppImage', '运行 AppImage')}</h3>
+  <ol>
+    <li>
+      <a class="sx-text-link" href={localizedPath(lang, '/download') + '#linux'}>
+        {t('Go to the Linux download section', '前往 Linux 下载区')}
+      </a>
+      {t(' to get the x86_64 AppImage.', '，获取 x86_64 AppImage。')}
+    </li>
+    <li>
+      {t(
+        'Open a terminal in the folder containing the AppImage. Run these commands with the filename you downloaded.',
+        '在 AppImage 所在目录打开终端，依次运行以下命令。若文件名不同，请使用实际下载的文件名。'
+      )}
+      <pre tabindex="0"><code>{`chmod +x ${appImage}\n./${appImage}`}</code></pre>
+    </li>
+  </ol>
+  <details>
+    <summary>{t('If the AppImage fails to mount', '如果 AppImage 无法挂载')}</summary>
+    <p>{t('With execute permission set, launch in extract-and-run mode.', '添加执行权限后，可用提取运行模式启动。')}</p>
+    <pre tabindex="0"><code>{`./${appImage} --appimage-extract-and-run`}</code></pre>
+  </details>
+
+  <h3>{t('Take your first screenshot', '开始第一次截图')}</h3>
+  <p>
+    {t(
+      'Click Screenshot in the control window, drag over the area you want, then annotate, copy, save, or pin the selection from the toolbar. The control window also works on desktops without a system tray.',
+      '在控制窗口点击「截图」，拖动框选区域后，可用工具栏标注、复制、保存或贴图。桌面没有系统托盘时，也可使用控制窗口。'
+    )}
+  </p>
+  <figure class="sx-guide-figure sx-linux-figure">
+    <div class="sx-linux-image">
+      <Image
+        src={controls}
+        widths={[640, 960, 1352]}
+        sizes="(max-width: 600px) 190vw, 1150px"
+        format="webp"
+        alt={t(
+          'SnipArc control window on Ubuntu showing Screenshot, Scrolling Capture, and Enable global shortcut in Chinese',
+          'Ubuntu 上的 SnipArc 控制窗口，显示「截图」「长截图」和「启用全局快捷键」'
+        )}
+      />
+    </div>
+    <figcaption>{t('SnipArc v8.4.2 on Ubuntu 26.04 GNOME Wayland · Chinese UI', 'SnipArc v8.4.2 在 Ubuntu 26.04 GNOME Wayland 下的实机截图 · 简体中文界面')}</figcaption>
+  </figure>
+
+  <h3>{t('Set up the screenshot shortcut', '设置截图快捷键')}</h3>
+  <p>
+    {t(
+      'On X11, the default screenshot shortcut is F1. On GNOME Wayland, select Enable global shortcut in the control window, then confirm the shortcut in the system prompt. Check the active binding in the control window.',
+      'X11 默认按 F1 截图。在 GNOME Wayland 下，点击控制窗口中的「启用全局快捷键」，在系统提示中确认，然后在控制窗口查看生效的按键。'
+    )}
+  </p>
+
+  <h3>{t('Use manual scrolling capture on Wayland', '在 Wayland 下使用手动长截图')}</h3>
+  <ol>
+    <li>{t('Choose Scrolling Capture in the control window, then share the target window when prompted.', '在控制窗口选择「长截图」，按提示共享目标窗口。')}</li>
+    <li>{t('Select the scrolling area. Scroll a little, then add a frame. Repeat until you have captured everything you need.', '框选滚动区域，每滚动一段就添加一帧，直到所需内容全部采集完毕。')}</li>
+    <li>{t('Review the stitched image, then copy it or save it as a PNG.', '检查拼接结果，然后复制或保存为 PNG。')}</li>
+  </ol>
+
+  <details id="linux-window-extension">
+    <summary>{t('Optional window recognition on GNOME Wayland', 'GNOME Wayland 下的可选窗口识别')}</summary>
+    <p>{t('To select top-level windows on GNOME Wayland, run this command from the AppImage folder.', '如需在 GNOME Wayland 下选取顶层窗口，在 AppImage 所在目录运行以下命令。')}</p>
+    <pre tabindex="0"><code>{`./${appImage} --install-window-recognition`}</code></pre>
+    <p>{t('Sign out and back into GNOME, then enable the extension.', '退出 GNOME 会话并重新登录，再启用扩展。')}</p>
+    <pre tabindex="0"><code>gnome-extensions enable window-bounds@sniparc.mosuzo.com</code></pre>
+  </details>
+  <a class="sx-text-link" href={localizedPath(lang, '/faq') + '#faq-linux'}>{t('Linux FAQs', 'Linux 常见问题')}</a>
+</section>
+
+<style>
+  .sx-linux-guide {
+    margin-block: 40px 32px;
+    padding: clamp(16px, 4vw, 28px);
+    border: 1px solid var(--v3-border);
+    border-radius: 14px;
+    background: #f5f8fd;
+    scroll-margin-top: 96px;
+  }
+  .sx-linux-guide h3 {
+    font-size: 17px;
+    font-weight: 650;
+    margin-block: 22px 8px;
+  }
+  .sx-linux-guide p,
+  .sx-linux-guide li {
+    color: #526477;
+    font-size: 15px;
+    line-height: 1.65;
+  }
+  .sx-linux-guide ol {
+    list-style: decimal;
+    padding-inline-start: 1.45em;
+  }
+  .sx-linux-guide li + li {
+    margin-top: 8px;
+  }
+  .sx-linux-guide summary {
+    margin-top: 14px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .sx-linux-guide details {
+    scroll-margin-top: 96px;
+  }
+  .sx-linux-guide pre {
+    margin-top: 8px;
+    padding: 10px 12px;
+    overflow-x: auto;
+    border-radius: 6px;
+    background: #e6edf8;
+    color: var(--v3-ink);
+    font-size: 13px;
+  }
+  .sx-linux-figure {
+    max-width: 540px;
+    margin-block: 16px 20px;
+  }
+  .sx-linux-image {
+    position: relative;
+    aspect-ratio: 1.6;
+    overflow: hidden;
+    border-radius: 7px;
+  }
+  .sx-linux-image img {
+    position: absolute;
+    width: 240%;
+    max-width: none;
+    height: auto;
+    inset: 50% auto auto 50%;
+    transform: translate(-50%, -52%);
+  }
+</style>

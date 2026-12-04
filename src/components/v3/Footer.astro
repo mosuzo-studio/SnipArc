@@ -14,7 +14,7 @@ const { lang } = Astro.props;
 const t = siteTranslator(lang);
 const studioLang = lang === 'zh-cn' ? 'zh-cn' : 'en';
 const c = getV3Copy(lang);
-const blurb = t('Screenshot and annotation tool for Windows and macOS.', '适用于 Windows 与 macOS 的截图与标注工具。');
+const blurb = t('Screenshot and annotation tool', '截图与标注工具');
 const l = (path: string, hash?: string) => `${localizedPagePath(lang, path)}${hash ? `#${hash}` : ''}`;
 type FooterLink = { text: string; path?: string; hash?: string; href?: string };
 type FooterCol = { title: string; links: FooterLink[] };
@@ -71,7 +71,9 @@ const cols: FooterCol[] = [
     <div class="v3-footer-base">
       <span dir="ltr">© 2026 Mosuzo Studio</span>
       {c.footer.legal.map((link) => <a href={l(link.path)}>{link.text}</a>)}
-      <span class="v3-sp">Windows · macOS</span>
+      <span class="v3-sp">
+        <bdi>Windows · macOS</bdi> · {t('Linux preview', 'Linux 体验版')}
+      </span>
     </div>
   </div>
 </footer>

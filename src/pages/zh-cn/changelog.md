@@ -6,6 +6,17 @@ showReleaseDates: true
 
 可用安装包请参见[下载页面](/zh-cn/download)。
 
+## v8.4.2
+
+- **各平台**新增箭头样式的实时预览，可选直线、弧线或渐细线身，两端样式可分别设置。
+- **Windows** 修复二级工具栏布局和文字样式保存，输入法候选窗会跟随文字光标。修复副屏放大镜定位和旧版备份中的贴图恢复，备份失败时保留上一份完整备份。
+- **macOS** 授予辅助功能权限后，可识别按钮等界面控件。修复整屏、混合缩放跨屏、菜单栏与 Dock 的截图选取，以及文字标注输入和字体选择。
+- **macOS** 菜单栏菜单打开更快，可进入内置图片查看与编辑。新配置默认使用原生外观，可在设置中切换 Fluent 2。AI 抠图和 AI 擦图组件按需下载。
+- 首个 **Linux 体验版**采用 x86_64 AppImage，可在 X11 和 Wayland 下截图、标注、复制、保存和贴图。桌面没有系统托盘时，可使用控制窗口。
+- **Linux** 在 Wayland 下新增手动长截图。X11 可选取顶层窗口，GNOME Wayland 可用选装扩展启用这一功能。主要测试环境为 Ubuntu 26.04 GNOME Wayland。
+
+[Linux x86_64 下载](/zh-cn/download#linux) · [AppImage 运行指南](/zh-cn/guide#linux-appimage) · [GitHub 发布说明](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.2)
+
 ## v8.4.1
 
 - OCR、AI 抠图和 AI 擦图改为首次使用时按需下载，显示进度和实时网速，支持断点续传和代理。Windows 安装版缩小到约 13 MB。

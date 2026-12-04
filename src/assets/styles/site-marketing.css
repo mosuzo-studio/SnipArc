@@ -135,11 +135,27 @@
   margin: 13px 0 0;
 }
 
+.snip-platform-separator {
+  margin-inline: 0.55em;
+}
+
+.snip-platform-session {
+  margin-inline-start: 0.2em;
+}
+
 .snip-hero-links {
   display: flex;
   flex-wrap: wrap;
   gap: 2px 20px;
   margin-top: 2px;
+}
+
+.snip-download-resources {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 18px;
+  margin-top: 4px;
 }
 
 .snip-site .sx-guide-cards > a:hover {
@@ -273,23 +289,27 @@
 }
 
 @media (max-width: 360px) {
-  .snip-site:is(:lang(en), :lang(zh-cn)) .v3-nav {
+  .snip-site .v3-nav.v3-wrap {
     gap: 6px;
     padding-inline: 12px;
   }
 
-  .snip-site:is(:lang(en), :lang(zh-cn)) .v3-nav-right {
+  .snip-site .v3-nav .v3-nav-right {
     gap: 6px;
   }
 
-  .snip-site:is(:lang(en), :lang(zh-cn)) .v3-logo {
+  .snip-site .v3-nav .v3-logo {
     gap: 6px;
     font-size: 16px;
   }
 
-  .snip-site:is(:lang(en), :lang(zh-cn)) .v3-logo img {
+  .snip-site .v3-nav .v3-logo img {
     width: 24px;
     height: 24px;
+  }
+
+  .snip-site .v3-nav .v3-nav-right .v3-repo-link {
+    display: none;
   }
 
   .snip-demo--wide .snip-demo-picker {

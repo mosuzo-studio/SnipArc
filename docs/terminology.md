@@ -4,17 +4,26 @@
 
 帮助导航采用：帮助中心 / Help center、快速开始 / Quick start、快捷键速查 / Keyboard shortcuts、问题排查 / Troubleshooting。它们是网站内容分类，不新增软件能力。默认 F1、F3 依据 `src/core/AppSettings.cpp`；保存、复制和退出操作的上下文依据 `src/capture/OverlayController.cpp`，不能套用其他截图软件的键位。
 
+- Windows 快捷键排查：SnipArc 以普通权限运行且焦点在管理员窗口时，使用 F1–F12 的全局截图快捷键无法触发。可改用不含 F1–F12 的快捷键，或在「常规 / General」中开启「开机启动 / Run on system startup」下的「以管理员身份 / As administrator」。设置名称与从属关系依据 `src/app/PreferencesDialog.cpp` 和 `resources/i18n/sniparc_zh_CN.ts`。
+
 本节对当前 SnipArc 中英文网站优先适用。下文继承资料中涉及旧 ShotxAI 路径、Lite/Standard 差异、价格、安装包大小与系统最低版本的内容，不可直接当作已确认事实发布。
 
 官网品牌名为 SnipArc，正式域名为 https://sniparc.mosuzo.com。历史版本和实机截图按实际素材记录。
 
 - 当前源码参考：`D:\project\research_mosuzo\SnipArc`；网站现有实机素材来自 v7.20.9 实机截图。
 - v7.20.9 表示截图对应的软件版本，不自动等于最新正式发行版本；v7.20.8 更新条目保留为历史记录，不标为 Current。
-- 产品名称 SnipArc；Windows 与 macOS 截图与标注工具 / screenshot and annotation tool for Windows and macOS；Qt 原生实现。
+- 产品名称 SnipArc；适用于 Windows 和 macOS，并提供 Linux 体验版的截图与标注工具 / screenshot and annotation tool for Windows and macOS, with a Linux preview；Qt 原生实现。
 - 支持 Windows 10 / 11（x64）以及 macOS 15.0 或更新版本（Intel 与 Apple Silicon）。首个面向用户的 macOS 版本为 v8.4.0。平台要求与打包方式依据 SnipArc 提交 `c6a4c458` 的 `macos/README.md` 和打包脚本。
-- 分发名称：Windows 安装版 / Windows installer（EXE）、Windows 便携版 / Windows portable（7z）、macOS 通用安装包 / macOS Universal DMG（Intel x86_64 与 Apple Silicon arm64 共用）。
-- 下载 Windows 版 / Download for Windows、下载 macOS 版 / Download for macOS 对应安装包直链。所有下载 / All downloads 导向平台选择页；前往 GitHub 下载页 / View downloads on GitHub 打开发行列表。按包型优先使用最新稳定版的正式附件，查询失败时使用上次核实的 v8.4.1 附件。
-- 夸克网盘备用下载 / Quark Drive (alternative download) 导向分享页；GitHub Releases 提供正式安装包与校验文件。
+- 分发名称：Windows 安装版 / Windows installer（EXE）、Windows 便携版 / Windows portable（7z）、macOS 通用安装包 / macOS Universal DMG（Intel x86_64 与 Apple Silicon arm64 共用）、Linux 体验版 / Linux preview（x86_64 AppImage）。
+- 下载 Windows 版 / Download for Windows、下载 macOS 版 / Download for macOS 和下载 Linux 版 / Download for Linux 对应安装包直链。所有下载 / All downloads 导向平台选择页；前往 GitHub 下载页 / View downloads on GitHub 打开发行列表。按包型优先使用最新稳定版的正式附件，查询失败时使用已核实的 v8.4.2 附件。
+- Linux 下载提供 x86_64 AppImage 体验版。依据 [v8.4.2 发布说明](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.2)，Linux 体验版支持在 X11 和 Wayland 下截图、标注、复制、保存及贴图，可在没有系统托盘时使用控制窗口。Wayland 支持手动长截图，X11 可选取顶层窗口，GNOME Wayland 可通过选装扩展选取顶层窗口。主要测试环境为 Ubuntu 26.04 GNOME Wayland。
+- 夸克网盘历史版本 / Past releases on Quark Drive 导向历次发布下载包的汇总分享页。夸克网盘备用下载 / Quark Drive backup download 直达已核对的 v8.4.2 版本文件夹，包含 Windows 安装版及便携版、macOS 通用安装包、Linux x86_64 AppImage 和校验文件。下载可能需要登录夸克网盘。
+- QQ 交流群 / QQ group 使用群号 418103279，链接以 v8.4.2 发布说明为准。
+- Linux AppImage 运行说明可介绍执行权限、从终端启动，以及挂载失败时用 `--appimage-extract-and-run` 提取运行。首次截图可使用控制窗口 / control window，不套用 Windows 的全局快捷键。
+- 帮助中心术语：Linux 使用指南 / Linux guide，常见问题 / Frequently asked questions，通用 / General。平台分类使用 Windows、macOS、Linux。
+- Linux 使用指南依据 v8.4.2 Linux 发布文档与 App 控件文案。Wayland 可通过「启用全局快捷键」/ Enable global shortcut 让桌面管理快捷键，X11 默认按 F1。Wayland 手动长截图需共享目标窗口、框选内容并逐帧添加，完成后可复制或保存 PNG。GNOME Wayland 的窗口识别扩展 / window recognition extension 可用 `--install-window-recognition` 安装，重新登录后启用。控制窗口截图取自 v8.4.2 在 Ubuntu 26.04 GNOME Wayland 的实测，界面为简体中文。
+- 离线 AI 组件 / Offline AI components 按 App 文案命名，手动下载的 ZIP 称「离线 AI 组件包 / offline AI component ZIP」。手动安装以应用显示的「组件目录 / Component folder」为准，入口为「解压说明 / Installation instructions」→「打开组件目录 / Open component folder」。ZIP 保留原有目录结构并解压到目标目录。v1 发布资产含 Windows x64、macOS arm64、macOS x86_64；Windows 包含离线 OCR、AI 抠图和 AI 擦图，macOS ZIP 包含 AI 抠图与 AI 擦图所需文件。组件目录和安装流程依据 `src/ai/AiResourcePack.cpp`。
+- v8.4.2 新增箭头样式 / Arrow styles 的实时预览，线身可选直线、弧线或渐细，两端可分别设置。平台修复与新增能力以该版本的 GitHub 发布说明为准。
 - 从 v8.4.1 起，SnipArc 内置图片查看与编辑 / Image viewer & editor。macOS 用户打开通用安装包后，将 SnipArc 拖入「应用程序」。v8.4.0 中同时安装 SnipArc 与 ImagePerch 的步骤仅适用于该历史版本。
 - macOS 提供区域与窗口截图、标注、贴图、离线 OCR 及图片翻译。图片翻译需要联网及可用服务，AI 抠图与 AI 擦图取决于可用运行库和模型。长截图、录屏与 GIF 录制、系统音频采集、子控件识别及 WindowSift 属于平台差异。
 - 安装版与便携版是分发方式，不据此推断授权与功能差异。不展示未经核实的 Lite/Standard 比较、免费期限、安装包大小或未来平台路线图。
@@ -91,7 +100,7 @@
 - **不写**：源代码许可证、下载量 / 用户量 / 转化率 / 收入、GitHub stars 之类的旧社会证明。
 - **不做不可证明的定位**：「唯一」「最强」「行业领先」「Windows 版某某」等。
 - **不做竞品横评**：与 Snipaste / ShareX / Snagit 等的功能或价格对比，除非发布前逐项实测并留证据。
-- **不承诺平台**：macOS、Linux、ARM64 支持。
+- **不承诺额外平台或架构**：以本文件开头登记的系统、架构与体验版范围为准。
 - **不用无测试条件的数字**：「一秒完成」「效率提升三倍」这类；引用项目内基准必须写明限定语（例：68.2% 提速须写作「项目内 Windows 双屏基准」）。
 - **隐私表述不得绝对化**：禁用「实际图像或视频数据不会离开电脑」「全部本机完成」「不用联网」这类写法；涉及图片翻译等功能时必须说明数据去向。
 - **不统称开源/可商用**：软件许可、模型许可（如默认抠图模型的非商用条款）需分别说明。

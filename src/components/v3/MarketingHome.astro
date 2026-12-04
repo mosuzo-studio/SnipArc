@@ -22,6 +22,7 @@ import toolbarDetail from '~/assets/images/real/capture-workflow/toolbar-detail.
 import mark from '~/assets/favicons/favicon.svg';
 import CaptureToolbarShowcase from './CaptureToolbarShowcase.astro';
 import LatestReleaseLinks from './LatestReleaseLinks.astro';
+import QuarkDownloadLink from './QuarkDownloadLink.astro';
 import QqGroup from '../QqGroup.astro';
 
 interface Props {
@@ -32,13 +33,13 @@ const t = siteTranslator(lang);
 const localizedShots = lang === 'en' || lang === 'zh-cn';
 const chinese = lang === 'zh-cn';
 const l = (path: string) => localizedPath(lang, path);
-const { urls, mac } = await getReleaseDownloads();
+const { urls, mac, linux } = await getReleaseDownloads();
 const ocrAlt = t(
   'SnipArc showing offline OCR results next to the selected area',
   'SnipArc 在截图选区旁显示离线 OCR 的识别结果'
 );
 const copy = {
-  category: t('Screenshot tool for Windows and macOS', 'Windows 与 macOS 截图工具'),
+  category: t('Screenshot and annotation tool', '截图与标注工具'),
   headline: [t('Capture it.', '截下所见，'), t('Make it clear.', '标清重点。')],
   intro: localizedShots
     ? t(
@@ -52,8 +53,9 @@ const copy = {
   allDownloads: t('All downloads', '所有下载'),
   windowsDownload: t('Download for Windows', '下载 Windows 版'),
   macDownload: t('Download for macOS', '下载 macOS 版'),
+  linuxDownload: t('Download for Linux', '下载 Linux 版'),
   see: t('Explore features', '查看功能'),
-  platform: 'Windows 10 / 11 · macOS 15.0+',
+  linuxPreview: t('Linux preview', 'Linux 体验版'),
   preview: localizedShots
     ? t('Windows screenshots · 8.4.1', 'Windows 实机截图 · 8.4.1')
     : t('Actual Windows UI (Chinese)', '实机截图'),
@@ -234,8 +236,19 @@ const features = [
           <Icon name="tabler:brand-apple" aria-hidden="true" />
           {copy.macDownload}
         </a>
+        <a class="v3-btn v3-btn-sub" href={linux} data-release-asset="linux">
+          <Icon name="tabler:terminal-2" aria-hidden="true" />
+          {copy.linuxDownload}
+        </a>
       </div>
-      <p class="snip-platform">{copy.platform}</p>
+      <p class="snip-platform">
+        <bdi>Windows 10 / 11</bdi><span class="snip-platform-separator">·</span><bdi>macOS 15.0+</bdi><span class="snip-platform-separator">·</span>
+        {copy.linuxPreview} <bdi class="snip-platform-session">(X11 / Wayland)</bdi>
+      </p>
+      <div class="snip-download-resources">
+        <QuarkDownloadLink lang={lang} compact />
+        {localizedShots && <QqGroup label={t('QQ group · 418103279', 'QQ 交流群：418103279')} compact />}
+      </div>
       <div class="snip-hero-links">
         <a class="sx-text-link" href={l('/download')}>{copy.allDownloads}</a>
         <a class="sx-text-link" href="#features">{copy.see}</a>
@@ -358,7 +371,7 @@ const features = [
   <div class="snip-help-links">
     <a class="sx-text-link" href={l('/faq')}>{copy.help}</a>
     <a class="sx-text-link" href={l('/changelog')}>{copy.changelog}</a>
-    <QqGroup label={t('QQ group · 418103279', 'QQ交流群：418103279')} />
+    {!localizedShots && <QqGroup label={t('QQ group · 418103279', 'QQ交流群：418103279')} />}
   </div>
 </section>
 

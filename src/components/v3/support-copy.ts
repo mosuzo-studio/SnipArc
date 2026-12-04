@@ -12,12 +12,12 @@ export function getSupportCopy(lang: Lang) {
           {
             id: 'windows',
             q: '应该下载哪个安装包？',
-            a: 'Windows 10 / 11（x64）可选择安装版 EXE 或便携版 7z。macOS 15.0 或更新版本使用通用安装包（DMG），Intel 和 Apple Silicon 共用。打开 DMG 后，把 SnipArc 拖入「应用程序」。',
+            a: 'Windows 10 / 11（x64）可选择安装版 EXE 或便携版 7z。macOS 15.0 或更新版本使用通用安装包（DMG），Intel 和 Apple Silicon 共用。打开 DMG 后，把 SnipArc 拖入「应用程序」。Linux 体验版使用 x86_64 AppImage，添加执行权限后即可运行。',
           },
           {
             id: 'start',
             q: '如何开始截图？',
-            a: '默认按 F1 截图。在 Mac 上也可以从菜单栏选择「截图」，并在首次截图时按提示授权。框选后可用工具栏标注、复制或保存。',
+            a: 'Windows 和 macOS 默认按 F1 开始截图。在 macOS 上也可从菜单栏截图，首次使用时按提示授权。Linux 可从控制窗口开始截图。框选后可用工具栏标注、复制或保存。',
           },
           {
             id: 'offline',
@@ -26,25 +26,28 @@ export function getSupportCopy(lang: Lang) {
           },
           {
             id: 'platform-features',
-            q: 'Windows 版和 macOS 版有哪些功能差异？',
-            a: '两版都支持区域与窗口截图、标注、贴图和离线 OCR，并内置图片查看与编辑。长截图、录屏与 GIF 录制可在 Windows 版使用。',
+            q: '各系统版本有哪些功能差异？',
+            a: 'Windows 和 macOS 版均支持区域与窗口截图、标注、贴图和离线 OCR，并内置图片查看与编辑。Windows 版可用长截图、录屏与 GIF 录制。Linux 体验版在 X11 和 Wayland 下支持截图、标注、复制、保存和贴图，Wayland 下也可使用手动长截图。',
           },
           {
             id: 'feedback',
             q: '遇到问题，应该提供什么信息？',
-            a: '请记录 SnipArc 版本、Windows 或 macOS 版本和复现步骤，并在方便时附上截图。发送前请检查图片中是否包含个人信息。',
+            a: '请记录 SnipArc 版本、操作系统版本和复现步骤，并在方便时附上截图。发送前请检查图片中是否包含个人信息。',
           },
         ]
       : [
           {
             id: 'windows',
             q: 'Which download should I choose?',
-            a: 'On Windows 10 or 11 (x64), choose the installer EXE or the portable 7z. On macOS 15.0 or later, use the Universal DMG for both Intel and Apple Silicon Macs. Open the DMG and drag SnipArc to Applications.',
+            a: 'On Windows 10 or 11 (x64), choose the installer EXE or the portable 7z. On macOS 15.0 or later, use the Universal DMG for both Intel and Apple Silicon Macs. Open the DMG and drag SnipArc to Applications.' +
+              (lang === 'en' ? ' For the Linux preview, make the x86_64 AppImage executable, then open it.' : ''),
           },
           {
             id: 'start',
             q: 'How do I take my first screenshot?',
-            a: 'Press F1 to start a capture. On a Mac, you can also choose Screenshot from the menu bar and grant permission when prompted. Select a region, then annotate, copy, or save from the toolbar.',
+            a: lang === 'en'
+              ? 'On Windows or macOS, press F1 to start a screenshot. On a Mac, you can also launch a screenshot from the menu bar and grant permission when prompted. On Linux, use the control window. Select a region, then annotate, copy, or save from the toolbar.'
+              : 'Press F1 to start a capture. On a Mac, you can also choose Screenshot from the menu bar and grant permission when prompted. Select a region, then annotate, copy, or save from the toolbar.',
           },
           {
             id: 'offline',
@@ -53,13 +56,17 @@ export function getSupportCopy(lang: Lang) {
           },
           {
             id: 'platform-features',
-            q: 'How do the Windows and macOS versions differ?',
-            a: 'Both support region and window capture, annotation, Pin to Desktop, and offline OCR, and include an image viewer and editor. Scrolling capture, screen recording, and GIF recording are available on Windows.',
+            q: lang === 'en' ? 'How do the platform versions differ?' : 'How do the Windows and macOS versions differ?',
+            a: lang === 'en'
+              ? 'Windows and macOS support region and window capture, annotation, Pin to Desktop, and offline OCR, and include an image viewer and editor. Windows offers scrolling capture, screen recording, and GIF recording. The Linux preview supports capture, annotation, copying, saving, and Pin to Desktop on X11 and Wayland, plus manual scrolling capture on Wayland.'
+              : 'Both support region and window capture, annotation, Pin to Desktop, and offline OCR, and include an image viewer and editor. Scrolling capture, screen recording, and GIF recording are available on Windows.',
           },
           {
             id: 'feedback',
             q: 'What should I include in a bug report?',
-            a: 'Include your SnipArc version, your Windows or macOS version, and steps to reproduce the problem. A screenshot can help, but check it for personal information before sharing.',
+            a: lang === 'en'
+              ? 'Include your SnipArc version, your operating system version, and steps to reproduce the problem. A screenshot can help, but check it for personal information before sharing.'
+              : 'Include your SnipArc version, your Windows or macOS version, and steps to reproduce the problem. A screenshot can help, but check it for personal information before sharing.',
           },
         ],
   };

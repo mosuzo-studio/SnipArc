@@ -21,6 +21,8 @@ export interface ReleaseDownloads {
   urls: Record<AssetKind, string>;
   /** Verified macOS DMG, with the last confirmed asset as a fallback. */
   mac: string;
+  /** Verified Linux AppImage, with the last confirmed asset as a fallback. */
+  linux: string;
   /** Public download URLs for the Lite edition, same behaviour. */
   liteUrls: Record<AssetKind, string>;
   /** True when `urls` are verified direct asset links rather than the Releases page. */
@@ -32,6 +34,7 @@ const FALLBACK: ReleaseDownloads = {
   version: FALLBACK_RELEASE_TAG.slice(1),
   urls: { setup: FALLBACK_RELEASE_ASSETS.setup, msi: RELEASES_URL, portable: FALLBACK_RELEASE_ASSETS.portable },
   mac: FALLBACK_RELEASE_ASSETS.mac,
+  linux: FALLBACK_RELEASE_ASSETS.linux,
   liteUrls: { setup: RELEASES_URL, msi: RELEASES_URL, portable: RELEASES_URL },
   resolved: false,
 };
@@ -56,7 +59,7 @@ const installProxyDispatcher = async (): Promise<void> => {
 };
 
 const resolveLatestRelease = async (): Promise<ReleaseDownloads> => {
-  const { tag, setup, portable, mac } = await fetchReleaseAssets((url) =>
+  const { tag, setup, portable, mac, linux } = await fetchReleaseAssets((url) =>
     fetch(url, {
       headers: { Accept: 'application/vnd.github+json', 'User-Agent': 'sniparc-site-build' },
       signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
@@ -69,6 +72,7 @@ const resolveLatestRelease = async (): Promise<ReleaseDownloads> => {
     version: tag.replace(/^v/i, ''),
     urls: { setup: setup ?? FALLBACK.urls.setup, portable: portable ?? FALLBACK.urls.portable, msi: RELEASES_URL },
     mac: mac ?? FALLBACK.mac,
+    linux: linux ?? FALLBACK.linux,
     liteUrls: FALLBACK.liteUrls,
     resolved: Boolean(setup && portable),
   };

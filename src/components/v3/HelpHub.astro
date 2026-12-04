@@ -3,6 +3,8 @@ import { siteTranslator } from '~/i18n/refresh';
 import type { Lang } from '~/i18n/utils';
 import { localizedPath } from '~/i18n/utils';
 import { getGuideContent } from './guide-content';
+import { Icon } from 'astro-icon/components';
+import PlatformFaq from './PlatformFaq.astro';
 import QuickHelp from './QuickHelp.astro';
 interface Props {
   lang: Lang;
@@ -10,6 +12,7 @@ interface Props {
 const { lang } = Astro.props;
 const c = getGuideContent(lang);
 const t = siteTranslator(lang);
+const showPlatforms = lang === 'en' || lang === 'zh-cn';
 ---
 
 <section class="sx-page-head v3-wrap">
@@ -21,7 +24,7 @@ const t = siteTranslator(lang);
     }
   </p>
 </section>
-<section class="v3-wrap sx-guide-cards" aria-label={t('Help topics', '帮助主题')}>
+<section class:list={['v3-wrap sx-guide-cards', { 'sx-guide-cards--platforms': showPlatforms }]} aria-label={t('Help topics', '帮助主题')}>
   {
     c.nav.map((item) => (
       <a href={localizedPath(lang, item.path)}>
@@ -30,5 +33,30 @@ const t = siteTranslator(lang);
       </a>
     ))
   }
+  {showPlatforms && (
+    <a href={localizedPath(lang, '/guide') + '#linux-appimage'}>
+      <h2>{t('Linux guide', 'Linux 使用指南')} <Icon name="tabler:terminal-2" aria-hidden="true" /></h2>
+      <p>{t('AppImage, shortcuts, and scrolling capture on Wayland.', '运行 AppImage、设置截图快捷键与 Wayland 手动长截图。')}</p>
+    </a>
+  )}
 </section>
-<QuickHelp lang={lang} />
+{showPlatforms ? <PlatformFaq lang={lang} /> : <QuickHelp lang={lang} />}
+
+<style>
+  .sx-guide-cards--platforms h2 svg {
+    width: 20px;
+    height: 20px;
+    flex: none;
+    color: var(--v3-blue);
+  }
+  @media (min-width: 721px) {
+    .sx-guide-cards--platforms {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (min-width: 1050px) {
+    .sx-guide-cards--platforms {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+</style>

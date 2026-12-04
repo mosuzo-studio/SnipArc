@@ -6,6 +6,17 @@ showReleaseDates: true
 
 Check the [download page](/download) for available packages.
 
+## v8.4.2
+
+- **All platforms** gain live previews for arrow styles. Choose a straight, curved, or tapered shaft and set the two ends independently.
+- **Windows** fixes saving secondary toolbar layouts and text styles. The input method candidate panel follows the text caret. The magnifier is positioned correctly on secondary displays, and pinned images can be restored from older backups. Failed backups leave the last complete backup intact.
+- **macOS** adds detection of buttons and other controls when Accessibility access is granted. Capture fixes cover full-screen, mixed-scale displays, the menu bar, and the Dock. Text annotation and font selection also receive fixes.
+- The **macOS** menu opens faster and links to the built-in image viewer and editor. New configurations default to the native appearance, with Fluent 2 available in settings. AI cutout and AI eraser download their components on demand.
+- The first **Linux preview** is an x86_64 AppImage. It supports screenshots, annotation, copying, saving, and Pin to Desktop on X11 and Wayland. Desktops without a system tray can use the control window.
+- **Linux** adds manual scrolling capture on Wayland. Top-level window selection works on X11 and can be enabled on GNOME Wayland with an optional extension. Ubuntu 26.04 with GNOME Wayland was the main test environment.
+
+[Linux x86_64 download](/download#linux) · [Run the AppImage](/guide#linux-appimage) · [GitHub release](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.2)
+
 ## v8.4.1
 
 - OCR, AI cutout, and AI eraser now download on demand the first time you use them, with progress, live speed, resumable transfers, and proxy support. The Windows installer is now about 13 MB.

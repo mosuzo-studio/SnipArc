@@ -4,15 +4,17 @@ export const LATEST_RELEASE_API = 'https://api.github.com/repos/mosuzo-studio/Sn
 export const RELEASES_URL = PUBLIC_RELEASES_URL;
 export const LATEST_RELEASE_URL = `${RELEASES_URL}/latest`;
 const DOWNLOAD_PREFIX = `${RELEASES_URL}/download/`;
-export const FALLBACK_RELEASE_TAG = 'v8.4.1';
+export const FALLBACK_RELEASE_TAG = 'v8.4.2';
 // Verified via GitHub Releases. These work when the API cannot be reached.
 export const FALLBACK_RELEASE_ASSETS = {
-  setup: `${DOWNLOAD_PREFIX}${FALLBACK_RELEASE_TAG}/SnipArc-8.4.1-windows-x64-setup.exe`,
-  portable: `${DOWNLOAD_PREFIX}${FALLBACK_RELEASE_TAG}/SnipArc-8.4.1-windows-x64-portable.7z`,
-  mac: `${DOWNLOAD_PREFIX}${FALLBACK_RELEASE_TAG}/SnipArc-8.4.1-macos.dmg`,
+  setup: `${DOWNLOAD_PREFIX}${FALLBACK_RELEASE_TAG}/SnipArc-8.4.2-windows-x64-setup.exe`,
+  portable: `${DOWNLOAD_PREFIX}${FALLBACK_RELEASE_TAG}/SnipArc-8.4.2-windows-x64-portable.7z`,
+  mac: `${DOWNLOAD_PREFIX}${FALLBACK_RELEASE_TAG}/SnipArc-8.4.2-macos.dmg`,
+  linux: `${DOWNLOAD_PREFIX}${FALLBACK_RELEASE_TAG}/SnipArc-8.4.2-linux-x86_64.AppImage`,
 };
 const RECENT_RELEASES_API = 'https://api.github.com/repos/mosuzo-studio/SnipArc/releases?per_page=30';
-const ASSET_KINDS = ['setup', 'portable', 'mac'] as const;
+const ASSET_KINDS = ['setup', 'portable', 'mac', 'linux'] as const;
+const NO_ASSETS = { tag: null, setup: null, portable: null, mac: null, linux: null };
 
 interface GitHubRelease {
   tag_name?: string;
@@ -24,7 +26,7 @@ interface GitHubRelease {
 export function readReleaseAssets(release: GitHubRelease) {
   const tag = release.tag_name;
   if (!tag || !/^v?\d+\.\d+\.\d+$/i.test(tag) || release.draft || release.prerelease) {
-    return { tag: null, setup: null, portable: null, mac: null };
+    return NO_ASSETS;
   }
   const version = tag.replace(/^v/i, '');
   const assetUrl = (suffix: string) => {
@@ -38,6 +40,7 @@ export function readReleaseAssets(release: GitHubRelease) {
     setup: assetUrl('windows-x64-setup.exe'),
     portable: assetUrl('windows-x64-portable.7z'),
     mac: assetUrl('macos-universal.dmg') ?? assetUrl('macos.dmg'),
+    linux: assetUrl('linux-x86_64.AppImage'),
   };
 }
 
@@ -54,9 +57,8 @@ export async function fetchReleaseAssets(request: (url: string) => Promise<Respo
   const isCurrent = latest.tag && compareTags(latest.tag, FALLBACK_RELEASE_TAG) >= 0;
   if (isCurrent && ASSET_KINDS.every((kind) => latest[kind])) return latest;
 
-  // Releases may ship one platform at a time. Check recent stable versions for
-  // each package and keep v8.4.0's two-app DMG out of the current download flow.
-  const current = isCurrent ? latest : { tag: null, setup: null, portable: null, mac: null };
+  // Releases may ship one platform at a time. Check recent releases for each package.
+  const current = isCurrent ? latest : NO_ASSETS;
   try {
     const recent = await request(RECENT_RELEASES_API);
     if (!recent.ok) return current;
@@ -73,6 +75,7 @@ export async function fetchReleaseAssets(request: (url: string) => Promise<Respo
       setup: candidates.find((release) => release.setup)?.setup ?? null,
       portable: candidates.find((release) => release.portable)?.portable ?? null,
       mac: candidates.find((release) => release.mac)?.mac ?? null,
+      linux: candidates.find((release) => release.linux)?.linux ?? null,
     };
   } catch {
     return current;

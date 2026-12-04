@@ -3,8 +3,11 @@ import { siteTranslator } from '~/i18n/refresh';
 import type { Lang } from '~/i18n/utils';
 import { localizedPath } from '~/i18n/utils';
 import { getImage } from 'astro:assets';
+import { Icon } from 'astro-icon/components';
 import capture from '~/assets/images/real/annotate-full.zh-cn.png';
 import { getGuideContent, type GuideKind } from './guide-content';
+import LinuxGuide from './LinuxGuide.astro';
+import OfflineAiGuide from './OfflineAiGuide.astro';
 interface Props {
   lang: Lang;
   kind: GuideKind;
@@ -13,6 +16,12 @@ const { lang, kind } = Astro.props;
 const t = siteTranslator(lang);
 const c = getGuideContent(lang);
 const current = c.nav.find((item) => item.key === kind)!;
+const showPlatformGuides = lang === 'en' || lang === 'zh-cn';
+const platformIcons = {
+  Windows: 'tabler:brand-windows',
+  macOS: 'tabler:brand-apple',
+  Linux: 'tabler:terminal-2',
+};
 const shot =
   kind === 'start'
     ? await getImage({ src: capture, width: 1100, widths: [480, 800, 1100], format: 'webp', quality: 72 })
@@ -43,6 +52,9 @@ const shot =
                 <div>
                   <h2>{step.title}</h2>
                   <p>{step.text}</p>
+                  {showPlatformGuides && i === 0 && (
+                    <a class="sx-text-link" href="#linux-appimage">{t('Linux guide', 'Linux 使用指南')}</a>
+                  )}
                 </div>
               </li>
             ))}
@@ -72,6 +84,7 @@ const shot =
               </figcaption>
             </figure>
           )}
+          {showPlatformGuides && <LinuxGuide lang={lang} />}
         </>
       )
     }
@@ -159,16 +172,52 @@ const shot =
               )}
             </p>
             <div class="sx-problem-list">
-              {c.problems.map((problem) => (
+              {c.problems.map((problem, index) => (
                 <section id={problem.id}>
-                  <h2>{problem.title}</h2>
+                  <h2 class:list={{ 'sx-problem-heading': showPlatformGuides }}>
+                    {showPlatformGuides && (
+                      <span class="sx-problem-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+                    )}
+                    <span>
+                      {problem.title}
+                      {showPlatformGuides && problem.platform && (
+                        <span class="sx-problem-platform" role="img" aria-label={problem.platform} title={problem.platform}>
+                          <Icon name={platformIcons[problem.platform]} aria-hidden="true" />
+                        </span>
+                      )}
+                    </span>
+                  </h2>
                   <ol>
                     {problem.checks.map((check) => (
-                      <li>{check}</li>
+                      <li>
+                        {showPlatformGuides && check.platform && (
+                          <span class="sx-problem-platform" role="img" aria-label={check.platform} title={check.platform}>
+                            <Icon name={platformIcons[check.platform]} aria-hidden="true" />
+                          </span>
+                        )}
+                        {check.text}
+                      </li>
                     ))}
                   </ol>
                 </section>
               ))}
+              {showPlatformGuides && (
+                <section id="offline-ai">
+                  <h2 class="sx-problem-heading">
+                    <span class="sx-problem-number" aria-hidden="true">{String(c.problems.length + 1).padStart(2, '0')}</span>
+                    <span>
+                      {t('Where do I download and install offline AI components?', '离线 AI 组件包在哪里下载？解压到哪里？')}
+                      <span class="sx-problem-platform" role="img" aria-label="Windows" title="Windows">
+                        <Icon name={platformIcons.Windows} aria-hidden="true" />
+                      </span>
+                      <span class="sx-problem-platform" role="img" aria-label="macOS" title="macOS">
+                        <Icon name={platformIcons.macOS} aria-hidden="true" />
+                      </span>
+                    </span>
+                  </h2>
+                  <OfflineAiGuide lang={lang} />
+                </section>
+              )}
             </div>
           </>
         </>
@@ -187,6 +236,42 @@ const shot =
     </div>
   </article>
 </div>
+<style>
+  .sx-problem-heading {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr);
+    align-items: baseline;
+    column-gap: 10px;
+  }
+  .sx-problem-number {
+    color: var(--v3-blue);
+    font-size: 14px;
+    font-weight: 650;
+    font-variant-numeric: tabular-nums;
+  }
+  .sx-problem-platform {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 21px;
+    height: 21px;
+    border-radius: 6px;
+    background: #edf4fe;
+    color: #254c86;
+    vertical-align: middle;
+  }
+  .sx-problem-list li .sx-problem-platform {
+    margin-inline-end: 7px;
+  }
+  .sx-problem-heading .sx-problem-platform {
+    margin-inline-start: 7px;
+  }
+  .sx-problem-platform svg {
+    width: 13px;
+    height: 13px;
+    flex: none;
+  }
+</style>
 <script>
   function initGuideTools() {
     const search = document.getElementById('sx-shortcut-search') as HTMLInputElement | null;

@@ -1,0 +1,174 @@
+---
+import { PUBLIC_RELEASES_URL } from '~/data/sniparc-distribution';
+import { siteTranslator } from '~/i18n/refresh';
+import type { Lang } from '~/i18n/utils';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = siteTranslator(lang);
+const downloadBase = `${PUBLIC_RELEASES_URL}/download/ai-windows-x64-v1/SnipArc-ai-resources`;
+const openFolder = t(
+  'If the in-app download fails, expand Installation instructions and select Open component folder.',
+  '如果应用内下载失败，展开「解压说明」，点击「打开组件目录」。'
+);
+const extract = t(
+  'Extract the contents directly into the component folder, preserving the folder structure and skipping any extra folder named after the ZIP. Then retry the AI tool.',
+  '将 ZIP 内容直接解压到组件目录，保留原有结构，避免多套一层与 ZIP 同名的文件夹。解压后再试一次对应的 AI 功能。'
+);
+const macosLayout = `ai/\n└── macos-<arch>/\n    └── ${t('<component hash>', '<组件哈希>')}/\n        ├── cutout/\n        ├── erase/\n        └── runtime/`;
+const macosV1Hashes = [
+  { directory: 'macos-arm64', hash: '0ab7c746fc2a91ace0f18f92215ef0e3dee6bbed45e2cb7456b0e74de803f817' },
+  { directory: 'macos-x86_64', hash: '78eee19942e9d410bec7bf1ca211edfa87d93f6c3316a9405eb39f7768c07176' },
+];
+---
+
+<div class="sx-ai-platform">
+  <h3 id="offline-ai-windows">Windows</h3>
+  <ol>
+    <li>
+      <a class="sx-text-link" href={`${downloadBase}-windows-x64-v1.zip`}>
+        {t('Download the Windows x64 ZIP', '下载 Windows x64 组件 ZIP')}
+      </a>
+    </li>
+    <li>
+      {openFolder}
+      {t(' For the installer and portable builds, this is usually the ', '安装版和便携版通常使用 SnipArc.exe 旁的 ')}
+      <code>resources</code>
+      {t(' folder next to SnipArc.exe.', ' 目录。')}
+    </li>
+    <li>
+      <span>{extract}</span>
+      <figure class="sx-ai-folder-tree">
+        <figcaption>{t('Example of the Windows folder layout after extraction', 'Windows 解压后的目录示意')}</figcaption>
+        <pre><code>{'SnipArc/\n├── SnipArc.exe\n└── '}<span class="sx-ai-target-folder">resources/</span>{'\n    ├── OCR/\n    ├── cutout/\n    └── erase/'}</code></pre>
+      </figure>
+    </li>
+  </ol>
+</div>
+
+<div class="sx-ai-platform">
+  <h3 id="offline-ai-macos">macOS</h3>
+  <ol>
+    <li>
+      {t('Download the ZIP that matches your Mac.', '下载与你的 Mac 芯片匹配的组件 ZIP。')}
+      <ul class="sx-ai-downloads">
+        <li>
+          <a class="sx-text-link" href={`${downloadBase}-macos-arm64-v1.zip`}>{t('Apple silicon (ZIP)', 'Apple 芯片（ZIP）')}</a>
+        </li>
+        <li>
+          <a class="sx-text-link" href={`${downloadBase}-macos-x86_64-v1.zip`}>{t('Intel (ZIP)', 'Intel 芯片（ZIP）')}</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      {openFolder}
+      {t(' Use the exact subfolder shown by SnipArc under ', '以 SnipArc 打开的组件子目录为准，通常位于 ')}
+      <code>~/Library/Application Support/Mosuzo/SnipArc/ai/</code>{t('.', '。')}
+    </li>
+    <li>
+      <span>{extract}</span>
+      {t(' Use ', 'Apple 芯片对应 ')}<code>macos-arm64</code>{t(' for Apple silicon or ', '，Intel 芯片对应 ')}<code>macos-x86_64</code>{t(' for Intel.', '。')}
+      <figure class="sx-ai-folder-tree">
+        <figcaption>{t('Example of the macOS folder layout after extraction', 'macOS 解压后的目录示意')}</figcaption>
+        <pre><code>{macosLayout}</code></pre>
+      </figure>
+      <details class="sx-ai-hashes">
+        <summary>{t('Component folder hashes for the v1 ZIPs', 'v1 组件包的目录哈希')}</summary>
+        <dl>
+          {macosV1Hashes.map(({ directory, hash }) => (
+            <>
+              <dt><code>{directory}</code></dt>
+              <dd><code>{hash}</code></dd>
+            </>
+          ))}
+        </dl>
+      </details>
+    </li>
+  </ol>
+</div>
+
+<p class="sx-ai-version">
+  {t(
+    'If your build needs a different component version, use Download ZIP from GitHub in the app’s download failure dialog.',
+    '如果当前版本需要其他版本的组件，可使用应用下载失败提示里的「打开 GitHub ZIP 下载链接」。'
+  )}
+</p>
+
+<style>
+  .sx-ai-platform {
+    margin-block: 18px;
+    padding-inline-start: 27px;
+  }
+  .sx-ai-platform h3 {
+    margin-bottom: 8px;
+    font-size: 17px;
+    font-weight: 650;
+    scroll-margin-top: 96px;
+  }
+  .sx-ai-platform > ol {
+    padding-inline-start: 1.35em;
+    list-style: decimal;
+  }
+  .sx-ai-downloads {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 16px;
+  }
+  .sx-ai-downloads li {
+    padding: 0;
+    margin: 0;
+  }
+  .sx-ai-folder-tree {
+    width: fit-content;
+    max-width: 100%;
+    margin-top: 12px;
+    padding: 11px 15px 13px;
+    border: 1px solid var(--v3-border);
+    border-radius: 8px;
+    background: #f5f8fd;
+  }
+  .sx-ai-folder-tree figcaption {
+    margin-bottom: 8px;
+    color: #254c86;
+    font-size: 13px;
+    font-weight: 650;
+  }
+  .sx-ai-folder-tree pre {
+    overflow-x: auto;
+    color: var(--v3-ink);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .sx-ai-target-folder {
+    color: #1558c0;
+    font-weight: 650;
+  }
+  .sx-ai-platform li > code {
+    overflow-wrap: anywhere;
+    font-size: 0.92em;
+  }
+  .sx-ai-hashes {
+    margin-top: 8px;
+  }
+  .sx-ai-hashes summary {
+    cursor: pointer;
+    color: #254c86;
+    font-size: 14px;
+  }
+  .sx-ai-hashes dt {
+    margin-top: 6px;
+    font-weight: 600;
+  }
+  .sx-ai-hashes dd code {
+    overflow-wrap: anywhere;
+  }
+  .sx-ai-version {
+    margin-inline-start: 27px;
+    color: #526477;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+</style>

@@ -19,7 +19,7 @@
     }
     for (const button of document.querySelectorAll<HTMLAnchorElement>('[data-release-asset]')) {
       const kind = button.dataset.releaseAsset;
-      if (kind === 'mac' || kind === 'setup' || kind === 'portable') {
+      if (kind === 'mac' || kind === 'setup' || kind === 'portable' || kind === 'linux') {
         const url = assets[kind];
         if (url) button.href = url;
       }
