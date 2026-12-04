@@ -4,6 +4,7 @@ type Control =
   | { kind: 'icon'; icon: string; label: Label; selected?: boolean }
   | { kind: 'slider'; value: string; label: Label; position: number }
   | { kind: 'field'; value: Label; label: Label; dropdown?: boolean }
+  | { kind: 'arrow-style'; label: Label }
   | { kind: 'palette'; color: string; label: Label }
   | { kind: 'glyph'; value: string; label: Label; selected?: boolean }
   | { kind: 'emoji'; value: string; label: Label }
@@ -30,6 +31,18 @@ const slider = (value: string, position: number, en: string, zh: string): Contro
 const width = (value = '3', position = 28) => slider(value, position, 'Line width', '线宽');
 const field = (value: Label, label: Label, dropdown = true): Control => ({ kind: 'field', value, label, dropdown });
 const palette = (color = '#ed1c24'): Control[] => [{ kind: 'palette', color, label: ['Colors', '颜色'] }];
+
+export const arrowStyleGroups = [
+  [width()],
+  [
+    icon('line', 'Line', '直线'),
+    icon('arrow', 'Single arrow', '单箭头'),
+    icon('arrow_double', 'Double arrow', '双向箭头'),
+    icon('arrow_arc', 'Curved arrow', '弧形箭头', true),
+    { kind: 'arrow-style', label: ['Arrow style', '箭头样式'] } satisfies Control,
+  ],
+  palette(),
+];
 
 export const capturePalette = [
   '#000000',
@@ -200,6 +213,25 @@ export const captureTools = {
     ],
   },
 } satisfies Record<string, Tool>;
+
+export const expandedEmojiGroups = [
+  [
+    ...captureTools.emoji.groups[0],
+    { kind: 'emoji', value: '😮', label: ['Face with open mouth', '惊讶'] },
+    { kind: 'emoji', value: '😢', label: ['Crying face', '哭泣'] },
+    { kind: 'emoji', value: '👍', label: ['Thumbs up', '点赞'] },
+    { kind: 'emoji', value: '👎', label: ['Thumbs down', '倒赞'] },
+    { kind: 'emoji', value: '👏', label: ['Clapping hands', '鼓掌'] },
+    { kind: 'emoji', value: '🙏', label: ['Folded hands', '合掌'] },
+    { kind: 'emoji', value: '❤️', label: ['Red heart', '红心'] },
+    { kind: 'emoji', value: '🔥', label: ['Fire', '火焰'] },
+    { kind: 'emoji', value: '🎉', label: ['Party popper', '庆祝'] },
+    { kind: 'emoji', value: '✅', label: ['Check mark', '勾选'] },
+    { kind: 'emoji', value: '⚠️', label: ['Warning', '警告'] },
+    { kind: 'emoji', value: '⭐', label: ['Star', '星星'] },
+  ],
+  captureTools.emoji.groups[1],
+] satisfies Control[][];
 
 type ToolId = keyof typeof captureTools;
 type Action = { icon: string; label: Label; target?: ToolId; tone?: 'local-ai' | 'recording' | 'extra' };

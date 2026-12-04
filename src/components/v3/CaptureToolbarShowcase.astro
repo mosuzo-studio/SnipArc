@@ -1,6 +1,6 @@
 ---
 import { siteTranslator } from '~/i18n/refresh';
-import { capturePalette, captureTools, primaryToolbars } from './capture-toolbar';
+import { arrowStyleGroups, capturePalette, captureTools, expandedEmojiGroups, primaryToolbars } from './capture-toolbar';
 import icons from '~/assets/capture-toolbar-icons.svg?url';
 
 interface Props {
@@ -13,6 +13,9 @@ const { lang = Astro.props.zh ? 'zh-cn' : 'en', screenshotUrl } = Astro.props;
 const t = siteTranslator(lang);
 const tr = ([en, zh]: readonly [string, string]) => t(en, zh);
 const glyph = (name: string) => `${icons}#capture-icon-${name}`;
+const updatedPreviews = lang === 'en' || lang === 'zh-cn';
+const secondaryGroups = updatedPreviews ? { arrow: arrowStyleGroups, emoji: expandedEmojiGroups } : {};
+const emojiQuickSlots = expandedEmojiGroups[0].filter((control) => control.kind === 'emoji');
 ---
 
 <section class="v3-section toolbar-showcase" id="capture-toolbar" aria-labelledby="capture-toolbar-title">
@@ -85,10 +88,42 @@ const glyph = (name: string) => `${icons}#capture-icon-${name}`;
                 </svg>
                 {tr(tool.label)}
               </h4>
-              <div class="toolbar-strip secondary-strip" role="group" aria-label={tr(tool.label)}>
-                {tool.groups.map((group) => (
-                  <div class="control-group">
-                    {group.map((control) => (
+              <div class:list={['toolbar-strip secondary-strip', { 'emoji-strip': id === 'emoji' && updatedPreviews }]} role="group" aria-label={tr(tool.label)}>
+                {(id === 'arrow' || id === 'emoji' ? secondaryGroups[id] ?? tool.groups : tool.groups).map((group, index) => (
+                  <div
+                    class:list={['control-group', { 'emoji-quick-slots': updatedPreviews && id === 'emoji' && index === 0 }]}
+                    tabindex={updatedPreviews && id === 'emoji' && index === 0 ? 0 : undefined}
+                  >
+                    {group.map((control) => control.kind === 'arrow-style' ? (
+                      <details class="arrow-style" data-toolbar-preview="arrow-style">
+                        <summary class="control field preview-trigger" aria-label={tr(control.label)} title={t('Open arrow style preview', '打开箭头样式预览')}>
+                          {t('Style', '样式')} <span class="chevron" aria-hidden="true" />
+                        </summary>
+                        <figure class="arrow-style-preview">
+                          <svg viewBox="0 0 140 38" role="img" aria-label={t('Curved arrow live preview', '弧形箭头实时预览')}>
+                            <path d="M12 31Q70 -13 128 30M121 20L128 30L116 27" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                          </svg>
+                          <figcaption>
+                            <span>{t('Start', '起点')}</span>
+                            <span>{t('Shaft', '杆身')}</span>
+                            <span>{t('End', '终点')}</span>
+                          </figcaption>
+                        </figure>
+                      </details>
+                    ) : updatedPreviews && id === 'emoji' && control.kind === 'icon' ? (
+                      <details class="emoji-more" data-toolbar-preview="emoji-more">
+                        <summary class="control preview-trigger" aria-label={tr(control.label)} title={t('Show more emoji', '查看更多表情')}>
+                          <svg aria-hidden="true">
+                            <use href={glyph(control.icon)} />
+                          </svg>
+                        </summary>
+                        <ul class="emoji-more-panel" aria-label={tr(control.label)}>
+                          {emojiQuickSlots.map(({ label, value }) => (
+                            <li class="control emoji" role="img" aria-label={tr(label)} title={tr(label)}>{value}</li>
+                          ))}
+                        </ul>
+                      </details>
+                    ) : (
                       <span
                         class:list={['control', control.kind, { selected: 'selected' in control && control.selected }]}
                         role="img"
@@ -145,6 +180,39 @@ const glyph = (name: string) => `${icons}#capture-icon-${name}`;
     </div>
   </div>
 </section>
+
+<script>
+  const previewSelector = 'details[data-toolbar-preview]';
+  const seenPreviews = new Set<string>();
+
+  function restorePreviewHints() {
+    for (const preview of document.querySelectorAll<HTMLDetailsElement>(previewSelector)) {
+      const key = preview.dataset.toolbarPreview!;
+      try {
+        if (localStorage.getItem(`sniparc-toolbar-seen-${key}`) === '1') seenPreviews.add(key);
+      } catch {
+        // Keep the in-memory preference when storage is unavailable.
+      }
+      if (seenPreviews.has(key)) preview.dataset.previewSeen = '';
+    }
+  }
+
+  document.addEventListener('toggle', (event) => {
+    const preview = event.target;
+    if (!(preview instanceof HTMLDetailsElement) || !preview.open || !preview.matches(previewSelector)) return;
+    const key = preview.dataset.toolbarPreview!;
+    seenPreviews.add(key);
+    preview.dataset.previewSeen = '';
+    try {
+      localStorage.setItem(`sniparc-toolbar-seen-${key}`, '1');
+    } catch {
+      // The current page still keeps the hint dismissed.
+    }
+  }, true);
+
+  restorePreviewHints();
+  document.addEventListener('astro:page-load', restorePreviewHints);
+</script>
 
 <style>
   .toolbar-showcase {
@@ -337,6 +405,69 @@ const glyph = (name: string) => `${icons}#capture-icon-${name}`;
     border: 1px solid var(--toolbar-border);
     white-space: nowrap;
   }
+  .preview-trigger {
+    position: relative;
+    cursor: pointer;
+    list-style: none;
+  }
+  .preview-trigger::-webkit-details-marker {
+    display: none;
+  }
+  .preview-trigger::after {
+    position: absolute;
+    inset-block-start: 2px;
+    inset-inline-end: 2px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #d94450;
+    box-shadow: 0 0 0 1px #fff;
+    pointer-events: none;
+    content: '';
+  }
+  details:is([open], [data-preview-seen]) > .preview-trigger::after {
+    opacity: 0;
+  }
+  .arrow-style:not([open]) .preview-trigger:is(:hover, :focus-visible),
+  .emoji-more .preview-trigger:is(:hover, :focus-visible),
+  .emoji-more[open] .preview-trigger {
+    border-radius: 4px;
+    background: #eaf3ff;
+    color: var(--toolbar-accent);
+  }
+  .arrow-style[open] summary {
+    color: #fff;
+    background: var(--toolbar-accent);
+  }
+  .arrow-style-preview {
+    position: absolute;
+    z-index: 2;
+    inset-block-start: 100%;
+    inset-inline-start: 0;
+    width: min(12rem, 100%);
+    margin: 0;
+    padding: 0.35rem;
+    border: 1px solid var(--toolbar-border);
+    border-radius: 6px;
+    background: #fff;
+    box-shadow: 0 3px 8px #18334a22;
+  }
+  .arrow-style-preview svg {
+    width: 100%;
+    height: 2.25rem;
+    border-radius: 4px;
+    background: #f2f4f7;
+    color: #ed1c24;
+  }
+  .arrow-style-preview figcaption {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.25rem;
+    margin-top: 0.3rem;
+    text-align: center;
+    font-size: 0.75rem;
+    color: #526477;
+  }
   .chevron {
     width: 6px;
     height: 6px;
@@ -366,6 +497,53 @@ const glyph = (name: string) => `${icons}#capture-icon-${name}`;
       17px 'Segoe UI Emoji',
       'Apple Color Emoji',
       sans-serif;
+  }
+  .emoji-strip,
+  .emoji-strip .emoji-quick-slots {
+    flex-wrap: nowrap;
+  }
+  .emoji-strip .emoji-quick-slots {
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .emoji-quick-slots:focus-visible {
+    outline: 2px solid var(--toolbar-accent);
+    outline-offset: -2px;
+  }
+  .emoji-quick-slots .emoji,
+  .emoji-strip .control-group + .control-group {
+    flex: none;
+  }
+  .emoji-more-panel {
+    position: absolute;
+    z-index: 3;
+    inset-block-start: calc(100% + 6px);
+    inset-inline-end: 0;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    width: 9.5rem;
+    margin: 0;
+    padding: 5px;
+    border: 1px solid var(--toolbar-border);
+    border-radius: 6px;
+    background: #fff;
+    box-shadow: 0 3px 8px #18334a22;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .emoji-more[open] .emoji-more-panel {
+      animation: emoji-more-enter 150ms ease-out;
+    }
+    @keyframes emoji-more-enter {
+      from {
+        opacity: 0;
+        transform: translateY(-4px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
   }
   .control.number {
     width: 22px;

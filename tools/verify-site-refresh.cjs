@@ -96,10 +96,12 @@ for (const locale of locales) {
   const appImageUrl = /^https:\/\/github\.com\/mosuzo-studio\/SnipArc\/releases\/download\/v?[\d.]+\/SnipArc-[\d.]+-linux-x86_64\.AppImage$/;
   assert(download.includes('id="linux"') && download.includes('x86_64 AppImage'), prefix + ': Linux download section');
   assert(download.includes('href="#backup-download"'), prefix + ': backup download jump link');
+  assert(home.includes('href="https://pan.quark.cn/s/2674f3736e50"'), prefix + ': Quark Drive archive link on home');
+  assert(!home.includes(`href="${backupUrl}"`), prefix + ': homepage backup is version independent');
+  assert(download.includes(`href="${backupUrl}"`), prefix + ': Quark Drive backup link on download page');
   for (const html of [home, download]) {
     const appImageHref = html.match(/<a\b[^>]*href="([^"]+)"[^>]*data-release-asset="linux"/)?.[1];
     assert(appImageUrl.test(appImageHref), prefix + ': AppImage link');
-    assert(html.includes(`href="${backupUrl}"`), prefix + ': Quark Drive backup link');
   }
   assert(download.includes('href="/ja/download"'), prefix + ': localized download links');
   const shortcuts = read(prefix + 'guide/shortcuts');

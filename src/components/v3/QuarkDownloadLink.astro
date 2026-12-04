@@ -1,6 +1,6 @@
 ---
 import logo from '~/assets/images/quark-drive.png';
-import { QUARK_BACKUP_RELEASE } from '~/data/sniparc-distribution';
+import { QUARK_BACKUP_RELEASE, QUARK_DOWNLOAD_URL } from '~/data/sniparc-distribution';
 import { siteTranslator } from '~/i18n/refresh';
 import type { Lang } from '~/i18n/utils';
 
@@ -15,10 +15,13 @@ const t = siteTranslator(lang);
 
 <a
   class:list={['quark-download', compact ? 'sx-text-link quark-download--compact' : 'v3-btn v3-btn-sub']}
-  href={QUARK_BACKUP_RELEASE.url}
+  href={compact ? QUARK_DOWNLOAD_URL : QUARK_BACKUP_RELEASE.url}
 >
   <img src={logo.src} width={compact ? 18 : 22} height={compact ? 18 : 22} alt="" />
-  <span>{t('Quark Drive backup download', '夸克网盘备用下载')} <bdi>{QUARK_BACKUP_RELEASE.tag}</bdi></span>
+  <span>
+    {t('Quark Drive backup download', '夸克网盘备用下载')}
+    {!compact && <bdi>{QUARK_BACKUP_RELEASE.tag}</bdi>}
+  </span>
 </a>
 
 <style>
