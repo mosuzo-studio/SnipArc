@@ -71,6 +71,11 @@ const cols: FooterCol[] = [
     <div class="v3-footer-base">
       <span dir="ltr">© 2026 Mosuzo Studio</span>
       {c.footer.legal.map((link) => <a href={l(link.path)}>{link.text}</a>)}
+      {
+        import.meta.env.PUBLIC_CLARITY_PROJECT_ID && (lang === 'en' || lang === 'zh-cn') && (
+          <a href={l('/privacy', 'analytics-preferences')}>{t('Analytics preferences', '统计偏好')}</a>
+        )
+      }
       <span class="v3-sp">
         <bdi>Windows · macOS</bdi> · {t('Linux preview', 'Linux 体验版')}
       </span>
