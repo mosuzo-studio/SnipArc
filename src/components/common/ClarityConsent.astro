@@ -12,16 +12,16 @@ const copy =
   language === 'zh-cn'
     ? {
         title: '统计偏好',
-        description: '你可以允许 Microsoft Clarity 记录你在官网上的交互，用于热力图和会话录制。',
+        description: '官网默认使用无 Cookie 的 Microsoft Clarity 统计。你可以关闭 Clarity，或允许使用统计 Cookie 以支持完整的会话录制。',
         allow: '允许会话统计',
-        decline: '不允许',
+        decline: '关闭 Clarity',
       }
     : {
         title: 'Analytics preferences',
         description:
-          'You can allow Microsoft Clarity to measure your interactions on this site for heatmaps and session recordings.',
+          'This site uses Microsoft Clarity without cookies by default. You can turn Clarity off or allow analytics cookies to support full session recordings.',
         allow: 'Allow session analytics',
-        decline: 'Decline',
+        decline: 'Turn off Clarity',
       };
 ---
 
@@ -75,12 +75,15 @@ const copy =
     }
   }
 
-  function loadClarity(projectId: string) {
-    if (consentWindow.clarity) return;
+  function loadClarity(projectId: string, analyticsStorage: 'granted' | 'denied') {
+    if (consentWindow.clarity) {
+      consentWindow.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: analyticsStorage });
+      return;
+    }
 
     const clarity: Clarity = (...args) => (clarity.q ??= []).push(args);
     consentWindow.clarity = clarity;
-    clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+    clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: analyticsStorage });
 
     const tracker = document.createElement('script');
     tracker.async = true;
@@ -111,7 +114,9 @@ const copy =
       }
     }
 
-    if (preference === 'granted' && location.hostname === 'sniparc.mosuzo.com') loadClarity(projectId);
+    if (preference !== 'denied' && location.hostname === 'sniparc.mosuzo.com') {
+      loadClarity(projectId, preference === 'granted' ? 'granted' : 'denied');
+    }
   }
 
   document.addEventListener('click', (event) => {

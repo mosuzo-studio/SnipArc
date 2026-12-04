@@ -57,7 +57,7 @@ To make SnipArc better, we collect **a minimal amount of anonymous usage data**,
 
 We use self-hosted Umami to count page views and download link clicks on the SnipArc website. Umami processes page paths, referring pages, browser and device information, and IP addresses to estimate unique visits and general location. For Umami, we exclude query strings and page fragments, honor the browser’s Do Not Track setting, and use no cookies.
 
-Cloudflare Web Analytics measures page views and loading performance without using cookies. If you opt in to Microsoft Clarity, it can use analytics cookies and collect page interactions such as clicks and scrolling to produce heatmaps and session recordings. You can change your Clarity choice under [Analytics preferences](#analytics-preferences).
+Cloudflare Web Analytics measures page views and loading performance without using cookies. When you visit the SnipArc website, Microsoft Clarity runs without cookies by default and collects limited interaction data, such as clicks and scrolling, for heatmaps. If you allow session analytics, Clarity can use analytics cookies to support full session recordings. You can turn off Clarity or change your choice under [Analytics preferences](#analytics-preferences).
 
 ## Third-Party Services
 
