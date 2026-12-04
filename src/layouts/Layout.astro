@@ -8,6 +8,7 @@ import ApplyColorMode from '~/components/common/ApplyColorMode.astro';
 import Metadata from '~/components/common/Metadata.astro';
 import SiteVerification from '~/components/common/SiteVerification.astro';
 import Analytics from '~/components/common/Analytics.astro';
+import ClarityConsent from '~/components/common/ClarityConsent.astro';
 import BasicScripts from '~/components/common/BasicScripts.astro';
 import HashScroll from '~/components/common/HashScroll.astro';
 
@@ -28,6 +29,8 @@ export interface Props {
 const { metadata = {}, language: explicitLanguage, boot = 'full' } = Astro.props;
 const language = explicitLanguage ?? ((Astro.currentLocale ?? defaultLang) as Lang);
 const textDirection = getLocaleDirection(language);
+const cloudflareBeaconToken = import.meta.env.PUBLIC_CLOUDFLARE_BEACON_TOKEN;
+const clarityProjectId = import.meta.env.PUBLIC_CLARITY_PROJECT_ID;
 ---
 
 <!doctype html>
@@ -50,5 +53,16 @@ const textDirection = getLocaleDirection(language);
     <slot />
 
     {boot === 'full' ? <BasicScripts /> : <HashScroll />}
+    {clarityProjectId && <ClarityConsent projectId={clarityProjectId} language={language} />}
+    {
+      cloudflareBeaconToken && (
+        <script
+          is:inline
+          type="module"
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon={JSON.stringify({ token: cloudflareBeaconToken })}
+        />
+      )
+    }
   </body>
 </html>

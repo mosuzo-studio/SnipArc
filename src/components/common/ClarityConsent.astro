@@ -1,0 +1,148 @@
+---
+import type { Lang } from '~/i18n/utils';
+
+interface Props {
+  projectId: string;
+  language: Lang;
+}
+
+const { projectId, language } = Astro.props;
+const isPrivacyPage = /\/privacy\/?$/.test(Astro.url.pathname);
+const privacyUrl = language === 'zh-cn' ? '/zh-cn/privacy' : '/privacy';
+const copy =
+  language === 'zh-cn'
+    ? {
+        title: '统计偏好',
+        description: '你可以允许 Microsoft Clarity 记录你在官网上的交互，用于热力图和会话录制。',
+        allow: '允许会话统计',
+        decline: '不允许',
+        privacy: '隐私政策',
+      }
+    : {
+        title: 'Analytics preferences',
+        description:
+          'You can allow Microsoft Clarity to measure your interactions on this site for heatmaps and session recordings.',
+        allow: 'Allow session analytics',
+        decline: 'Decline',
+        privacy: 'Privacy policy',
+      };
+---
+
+<aside
+  id="analytics-preferences"
+  aria-labelledby="analytics-preferences-title"
+  class:list={[
+    'bg-page text-default border border-slate-300 rounded-xl p-4 text-sm dark:border-slate-700',
+    isPrivacyPage
+      ? 'mx-auto mb-8 w-[calc(100%-2rem)] max-w-4xl'
+      : 'fixed z-40 bottom-4 inset-s-4 inset-e-4 max-w-md shadow-lg',
+  ]}
+  data-clarity-project={projectId}
+  data-clarity-preferences={isPrivacyPage ? 'true' : undefined}
+  hidden
+>
+  <h2 id="analytics-preferences-title" class="font-semibold">{copy.title}</h2>
+  <p class="mt-1 mb-3">
+    {copy.description}
+    {
+      !isPrivacyPage && (
+        <a class="underline" href={privacyUrl}>
+          {copy.privacy}
+        </a>
+      )
+    }
+  </p>
+  <div class="flex flex-wrap gap-2">
+    <button type="button" class="rounded-md border border-current px-3 py-1.5" data-clarity-choice="denied">
+      {copy.decline}
+    </button>
+    <button type="button" class="rounded-md border border-current px-3 py-1.5" data-clarity-choice="granted">
+      {copy.allow}
+    </button>
+  </div>
+</aside>
+
+<style>
+  button[aria-pressed='true'] {
+    background: #1553a0;
+    border-color: #1553a0;
+    color: white;
+  }
+</style>
+
+<script>
+  type Preference = 'granted' | 'denied';
+  type Clarity = ((...args: unknown[]) => void) & { q?: unknown[][] };
+
+  const storageKey = 'sniparc-clarity-consent';
+  const consentWindow = window as Window & { clarity?: Clarity; doNotTrack?: string };
+  const privacySignals = navigator as Navigator & { globalPrivacyControl?: boolean };
+  let preference: Preference | null = null;
+
+  function readPreference() {
+    try {
+      const stored = localStorage.getItem(storageKey);
+      return stored === 'granted' || stored === 'denied' ? stored : null;
+    } catch {
+      return preference;
+    }
+  }
+
+  function loadClarity(projectId: string) {
+    if (consentWindow.clarity) return;
+
+    const clarity: Clarity = (...args) => (clarity.q ??= []).push(args);
+    consentWindow.clarity = clarity;
+    clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+
+    const tracker = document.createElement('script');
+    tracker.async = true;
+    tracker.src = `https://www.clarity.ms/tag/${encodeURIComponent(projectId)}`;
+    document.head.append(tracker);
+  }
+
+  function syncConsent() {
+    const panel = document.querySelector<HTMLElement>('[data-clarity-project]');
+    if (
+      !panel ||
+      location.hostname !== 'sniparc.mosuzo.com' ||
+      privacySignals.globalPrivacyControl ||
+      [consentWindow.doNotTrack, navigator.doNotTrack].some((value) => value === '1' || value === 'yes')
+    )
+      return;
+
+    preference = readPreference();
+    if (preference === 'denied' && consentWindow.clarity) {
+      consentWindow.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' });
+      location.reload();
+      return;
+    }
+    panel.hidden = preference !== null && panel.dataset.clarityPreferences !== 'true';
+    for (const button of panel.querySelectorAll<HTMLButtonElement>('[data-clarity-choice]')) {
+      button.setAttribute('aria-pressed', String(button.dataset.clarityChoice === preference));
+    }
+
+    const projectId = panel.dataset.clarityProject;
+    if (preference === 'granted' && projectId) loadClarity(projectId);
+  }
+
+  document.addEventListener('click', (event) => {
+    const button = event.target instanceof Element && event.target.closest<HTMLButtonElement>('[data-clarity-choice]');
+    const choice = button && button.dataset.clarityChoice;
+    if (choice !== 'granted' && choice !== 'denied') return;
+
+    preference = choice;
+    try {
+      localStorage.setItem(storageKey, choice);
+    } catch {
+      // The choice remains active for the current page when browser storage is unavailable.
+    }
+    syncConsent();
+  });
+
+  window.addEventListener('storage', (event) => {
+    if (event.key === storageKey) syncConsent();
+  });
+  document.addEventListener('astro:page-load', syncConsent);
+  syncConsent();
+</script>

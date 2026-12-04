@@ -19,6 +19,7 @@
 - Linux 下载提供 x86_64 AppImage 体验版。依据 [v8.4.2 发布说明](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.2)，Linux 体验版支持在 X11 和 Wayland 下截图、标注、复制、保存及贴图，可在没有系统托盘时使用控制窗口。Wayland 支持手动长截图，X11 可选取顶层窗口，GNOME Wayland 可通过选装扩展选取顶层窗口。主要测试环境为 Ubuntu 26.04 GNOME Wayland。
 - 夸克网盘下载 / Download from Quark Drive 在首页和下载详情页均指向历次发布下载包的汇总分享页。用户进入 SnipArc 文件夹后可按版本查找所需的下载包。
 - 官网访问统计 / Website analytics 指通过自托管 Umami 统计官网页面浏览和下载链接点击。下载链接点击次数不代表安装包下载完成次数。
+- 官网访问统计也使用 Cloudflare Web Analytics 查看访问趋势和页面性能。Microsoft Clarity 在访客同意后用于热力图 / heatmaps 和会话录制 / session recordings。「统计偏好 / Analytics preferences」位于隐私政策页，可随时修改。
 - QQ 交流群 / QQ group 使用群号 418103279，链接以 v8.4.2 发布说明为准。
 - Linux AppImage 运行说明可介绍执行权限、从终端启动，以及挂载失败时用 `--appimage-extract-and-run` 提取运行。首次截图可使用控制窗口 / control window，不套用 Windows 的全局快捷键。
 - 帮助中心术语：Linux 使用指南 / Linux guide，常见问题 / Frequently asked questions，通用 / General。平台分类使用 Windows、macOS、Linux。

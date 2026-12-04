@@ -34,6 +34,8 @@ jobs:
         env:
           PUBLIC_UMAMI_ORIGIN: ${{ vars.PUBLIC_UMAMI_ORIGIN }}
           PUBLIC_UMAMI_WEBSITE_ID: ${{ vars.PUBLIC_UMAMI_WEBSITE_ID }}
+          PUBLIC_CLOUDFLARE_BEACON_TOKEN: ${{ vars.PUBLIC_CLOUDFLARE_BEACON_TOKEN }}
+          PUBLIC_CLARITY_PROJECT_ID: ${{ vars.PUBLIC_CLARITY_PROJECT_ID }}
         run: npm run build
 
       - name: Upload artifact
