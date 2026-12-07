@@ -67,6 +67,12 @@ for (const locale of locales) {
     pages++;
   }
   const changelog = read(prefix + 'changelog');
+  const latest = changelog.split('<h2 id="v843">')[1]?.split('<h2')[0];
+  assert.equal(Boolean(latest), hasBilingualReleaseNotes, prefix + ': v8.4.3 changelog scope');
+  if (latest) {
+    assert(latest.includes('https://github.com/mosuzo-studio/SnipArc/issues/2'), prefix + ': v8.4.3 Issue #2 link');
+    assert(latest.includes('https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.3'), prefix + ': v8.4.3 release link');
+  }
   assert.equal(changelog.includes('id="v842"'), hasBilingualReleaseNotes, prefix + ': v8.4.2 changelog scope');
   for (const version of ['8.4.1', '8.4.0', '8.3.0', '8.2.0', '7.20.8']) {
     assert(changelog.includes('v' + version), prefix + ': release ' + version);

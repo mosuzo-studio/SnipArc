@@ -6,6 +6,16 @@ showReleaseDates: true
 
 Check the [download page](/download) for available packages.
 
+## v8.4.3
+
+- **All platforms** space out in-app feedback prompts. Choose a rating or vote to submit it, and add details if you wish. In mainland China, in-app update downloads try the Tencent Cloud mirror first and fall back to GitHub if it fails.
+- **Windows and macOS** improve Offline OCR for pinned images. Select text to copy it or mark it up with a highlighter, underline, wavy underline, or strikethrough. The OCR panel follows the capture selection as you drag it. Settings make it easier to check Offline AI component status and find manual installation options.
+- **Windows** can add copied images to Clipboard History (Win+V) when enabled. Fixed a compatibility issue when restarting after an update from an older version.
+- **macOS** starts capture in whole-window selection mode. Press Tab to select individual controls when UI element detection is enabled. Fixed a crash when right-clicking to exit capture. The zoom percentage briefly appears when you resize a pinned image.
+- **Linux** fixes pinned images appearing smaller than the selected region on Wayland with fractional scaling. Pinned images match the selection size and retain their original pixels. The fix was confirmed on KDE Plasma and GNOME Wayland at 125% scaling. [Issue #2](https://github.com/mosuzo-studio/SnipArc/issues/2)
+
+[Download SnipArc](/download) · [GitHub release](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.3)
+
 ## v8.4.2
 
 - **All platforms** gain live previews for arrow styles. Choose a straight, curved, or tapered shaft and set the two ends independently.

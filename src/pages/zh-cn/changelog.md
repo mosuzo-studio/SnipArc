@@ -6,6 +6,16 @@ showReleaseDates: true
 
 可用安装包请参见[下载页面](/zh-cn/download)。
 
+## v8.4.3
+
+- **各平台**的应用内反馈邀请会间隔出现。点选评分或投票即可提交，也可以按需补充说明。中国大陆应用内下载更新包优先尝试腾讯云镜像，下载失败时自动回退到 GitHub。
+- **Windows 和 macOS** 改进了贴图的离线 OCR。选中文字后可复制、用荧光笔标记、添加下划线、波浪线或删除线。拖动截图选区时，OCR 面板会随选区移动。设置中更容易查看离线 AI 组件状态和找到手动安装入口。
+- **Windows** 启用剪贴板历史记录后，复制的图片可在 Win+V 中查看。修复了从旧版更新后重启的兼容性问题。
+- **macOS** 截图默认选取整个窗口。启用界面元素识别后，可按 Tab 切换到具体控件。修复了右键退出截图时的崩溃。缩放贴图时会短暂显示缩放比例。
+- **Linux** 修复了 Wayland 分数缩放下贴图小于截图选区的问题。贴图现在与选区显示大小一致，并保留原图像素。修复已在 KDE Plasma 和 GNOME Wayland 的 125% 缩放下验证。[Issue #2](https://github.com/mosuzo-studio/SnipArc/issues/2)
+
+[下载 SnipArc](/zh-cn/download) · [GitHub 发布说明](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.3)
+
 ## v8.4.2
 
 - **各平台**新增箭头样式的实时预览，可选直线、弧线或渐细线身，两端样式可分别设置。
