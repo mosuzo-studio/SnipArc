@@ -1,5 +1,6 @@
 // GitHub Releases `published_at` timestamps in UTC.
 export const releaseDates: Readonly<Record<string, string>> = {
+  'v8.4.3': '2026-12-07T11:45:47Z',
   'v8.4.2': '2026-12-04T17:08:21Z',
   'v8.4.1': '2026-12-02T18:39:02Z',
   'v8.4.0': '2026-11-29T16:28:31Z',
