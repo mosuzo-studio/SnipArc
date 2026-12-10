@@ -36,10 +36,15 @@ This means even if you're working with confidential contracts, personal IDs, med
 To make SnipArc better, we collect **a minimal amount of anonymous usage data**, including:
 
 - **Feature usage statistics** (e.g., how often a feature is used) — helps us understand what to improve first
-- **Error and crash logs** — helps us find and fix bugs
 - **Software version and OS information** — ensures update compatibility
 
 **All data above is anonymous and aggregated. It contains no personally identifiable information.** We cannot trace this data back to individual users. You can opt out of data collection in settings.
+
+### Diagnostic reports
+
+Starting in v8.4.4, you can send a diagnostic report to the SnipArc team from the app or save a diagnostic package locally. A report includes device information and the logs you select. It can also include crash details and a note you enter. Reports help the team investigate errors and crashes.
+
+If **Send automatically** is selected when you click **Send**, you also authorize sending future crash reports with the relevant session logs when SnipArc is idle. Clear the checkbox before sending to send only the current report. You can turn off automatic sending in Settings.
 
 ---
 
@@ -64,6 +69,7 @@ Cloudflare Web Analytics measures page views and loading performance without usi
 SnipArc's local AI features run entirely on-device. The following external services are used:
 
 - **Auto-updates**: Version checks are served through GitHub
+- **Update downloads in v8.4.4**: If you used SnipArc in the past 24 hours, the app can check your connection's country via api.country.is. It uses the Tencent Cloud mirror for confirmed mainland China connections, with GitHub as fallback.
 
 We only work with reputable service providers and ensure their privacy protection standards meet applicable regulatory requirements.
 
