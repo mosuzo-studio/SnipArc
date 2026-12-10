@@ -12,8 +12,8 @@ showReleaseDates: true
 - **Barra degli strumenti più personalizzabile.** Puoi spostare o rimuovere i gruppi predefiniti, riordinare o nascondere i pulsanti di conferma e annullamento, e ripristinare gli elementi dalla libreria dei pulsanti.
 - **Diagnostica e aggiornamenti.** Dalle impostazioni puoi inviare un rapporto di diagnostica, salvare un pacchetto di diagnostica in locale o attivare l’invio automatico dei futuri rapporti sugli arresti anomali. I promemoria di aggiornamento compaiono al momento opportuno.
 - **Windows.** Risolto il conflitto tra lo spostamento del cursore con WASD e le scorciatoie degli strumenti di annotazione. Usa Alt+numero per cambiare strumento. La lente di ingrandimento mantiene le dimensioni corrette dopo un cambio di schermo o di ridimensionamento. La guida rapida è nel menu dell’area di notifica.
-- **macOS.** Corretti la posizione della barra degli strumenti alla prima cattura, il testo inglese nelle annotazioni e nei PNG esportati, nonché la composizione pinyin e la posizione della finestra dei suggerimenti. Rimossa la guida automatica al primo avvio.
-- **Anteprima Linux.** La guida rapida spiega che le immagini fissate con Wayland si aprono in una finestra separata.
+- **macOS.** Corretti il posizionamento della barra degli strumenti alla prima cattura e lo spostamento della barra di modifica delle immagini fissate. Durante il salvataggio, la barra della cattura scompare prima della finestra di dialogo e lo schermo non lampeggia più in nero. Migliorati i contorni delle formule LaTeX e corretti il testo inglese nelle annotazioni e nei PNG esportati, l’immissione pinyin e la posizione della finestra dei suggerimenti. Rimossa la guida automatica al primo avvio.
+- **Anteprima Linux.** Rimosso lo sfondo in eccesso sotto la barra di modifica delle immagini fissate su Wayland. La guida rapida spiega che queste immagini si aprono in una finestra separata.
 
 [Windows](/it/download#windows-download) · [macOS](/it/download#macos) · [Linux x86_64](/it/download#linux) · [Note di rilascio su GitHub](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4)
 

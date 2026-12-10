@@ -12,8 +12,8 @@ showReleaseDates: true
 - **Barra de ferramentas mais personalizável.** Mova ou remova grupos padrão, reorganize ou oculte os botões de confirmação e cancelamento e restaure itens na biblioteca de botões.
 - **Diagnóstico e atualizações.** Nas configurações, você pode enviar um relatório de diagnóstico, salvar um pacote de diagnóstico localmente ou ativar o envio automático de relatórios de falhas futuros. Os lembretes de atualização aparecem no momento oportuno.
 - **Windows.** Foi corrigido o conflito entre mover o cursor com WASD e os atalhos de anotação. Use Alt+número para alternar ferramentas. A lupa mantém o tamanho correto após trocar de monitor ou mudar a escala. O guia de início rápido fica no menu da bandeja.
-- **macOS.** Foram corrigidas a posição da barra de ferramentas na primeira captura, a exibição de texto em inglês nas anotações e nos PNGs exportados, a composição em pinyin e a posição da janela de sugestões. O guia não abre mais automaticamente na primeira execução.
-- **Prévia para Linux.** O guia de início rápido esclarece que imagens fixadas no Wayland abrem em uma janela separada.
+- **macOS.** Corrigimos a posição da barra de ferramentas na primeira captura e o deslocamento da barra de edição de imagens fixadas. Ao salvar, a barra da captura é ocultada antes de abrir a caixa de diálogo, sem o clarão preto. Melhoramos os contornos das fórmulas LaTeX e corrigimos a exibição de texto em inglês nas anotações e nos PNGs exportados, a composição em pinyin e a posição da janela de sugestões. O guia não abre mais automaticamente na primeira execução.
+- **Prévia para Linux.** Removemos o fundo excedente sob a barra de edição de imagens fixadas no Wayland. O guia de início rápido esclarece que essas imagens abrem em uma janela separada.
 
 [Windows](/pt-br/download#windows-download) · [macOS](/pt-br/download#macos) · [Linux x86_64](/pt-br/download#linux) · [Notas da versão no GitHub](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4)
 

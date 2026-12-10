@@ -15,7 +15,7 @@
 - 产品名称 SnipArc；适用于 Windows 和 macOS，并提供 Linux 体验版的截图与标注工具 / screenshot and annotation tool for Windows and macOS, with a Linux preview；Qt 原生实现。
 - 支持 Windows 10 / 11（x64）以及 macOS 15.0 或更新版本（Intel 与 Apple Silicon）。首个面向用户的 macOS 版本为 v8.4.0。平台要求与打包方式依据 SnipArc 提交 `c6a4c458` 的 `macos/README.md` 和打包脚本。
 - 分发名称：Windows 安装版 / Windows installer（EXE）、Windows 便携版 / Windows portable（7z）、macOS 通用安装包 / macOS Universal DMG（Intel x86_64 与 Apple Silicon arm64 共用）、Linux 体验版 / Linux preview（x86_64 AppImage）。
-- 下载 Windows 版 / Download for Windows、下载 macOS 版 / Download for macOS 和下载 Linux 版 / Download for Linux 对应安装包直链。所有下载 / All downloads 导向平台选择页；前往 GitHub 下载页 / View downloads on GitHub 打开发行列表。按包型优先使用最新稳定版的正式附件，查询失败时使用 v8.4.3 附件。
+- 下载 Windows 版 / Download for Windows、下载 macOS 版 / Download for macOS 和下载 Linux 版 / Download for Linux 对应安装包直链。所有下载 / All downloads 导向平台选择页；前往 GitHub 下载页 / View downloads on GitHub 打开发行列表。按包型优先使用最新稳定版的正式附件，查询失败时使用 v8.4.4 附件。
 - Linux 下载提供 x86_64 AppImage 体验版。依据 [v8.4.2 发布说明](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.2)，Linux 体验版支持在 X11 和 Wayland 下截图、标注、复制、保存及贴图，可在没有系统托盘时使用控制窗口。Wayland 支持手动长截图，X11 可选取顶层窗口，GNOME Wayland 可通过选装扩展选取顶层窗口。主要测试环境为 Ubuntu 26.04 GNOME Wayland。
 - 夸克网盘下载 / Download from Quark Drive 在首页和下载详情页均指向历次发布下载包的汇总分享页。用户进入 SnipArc 文件夹后可按版本查找所需的下载包。
 - 官网访问统计 / Website analytics 指通过自托管 Umami 统计官网页面浏览和下载链接点击。下载链接点击次数不代表安装包下载完成次数。
@@ -29,6 +29,7 @@
 - v8.4.3 中，Windows 与 macOS 的贴图支持通过离线 OCR 选字，并可复制文字、用荧光笔标记、加下划线、波浪线或删除线。截图时的 OCR 面板会随选区移动。Linux 修复了 Wayland 分数缩放下贴图显示过小的问题（[Issue #2](https://github.com/mosuzo-studio/SnipArc/issues/2)）。中国大陆应用内下载更新包优先尝试腾讯云镜像，失败时回退 GitHub。
 - v8.4.4 发布用语为 LaTeX 公式 / LaTeX formulas、公式编辑器 / Formula editor、工具栏定制 / Toolbar customization、诊断报告 / Diagnostic report。诊断报告指发送给 SnipArc 团队的报告，保存在本地的 ZIP 称诊断包 / diagnostic package。用户点击「发送 / Send」时如保留「自动发送 / Send automatically」勾选，即授权发送此后产生的崩溃报告，可在设置中关闭。依据 `src/editor/FormulaEditor.cpp`、`src/ui/ToolbarCustomizerDialog.cpp`、`src/app/DiagnosticsReportDialog.cpp` 和简体中文语言包。
 - v8.4.4 在最近 24 小时内使用过 SnipArc 且网络出口确认为中国大陆时，应用内更新下载优先使用腾讯云镜像。其余情况或镜像失败时使用 GitHub。此规则适用于应用内更新，官网安装包仍按 GitHub 正式发布附件解析。
+- v8.4.4 macOS 安装包包含 LaTeX 公式描边、贴图编辑工具栏定位和截图保存闪黑的修复。Linux AppImage 修复 Wayland 下贴图编辑工具栏多余的底板。发布附件与对应平台的验收记录按 SHA-256 核对。
 - 从 v8.4.1 起，SnipArc 内置图片查看与编辑 / Image viewer & editor。macOS 用户打开通用安装包后，将 SnipArc 拖入「应用程序」。v8.4.0 中同时安装 SnipArc 与 ImagePerch 的步骤仅适用于该历史版本。
 - macOS 提供区域与窗口截图、标注、贴图、离线 OCR 及图片翻译。图片翻译需要联网及可用服务，AI 抠图与 AI 擦图取决于可用运行库和模型。长截图、录屏与 GIF 录制、系统音频采集、子控件识别及 WindowSift 属于平台差异。
 - 安装版与便携版是分发方式，不据此推断授权与功能差异。不展示未经核实的 Lite/Standard 比较、免费期限、安装包大小或未来平台路线图。

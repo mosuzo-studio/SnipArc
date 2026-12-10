@@ -12,8 +12,8 @@ showReleaseDates: true
 - **Mer anpassningsbart verktygsfält.** Flytta eller ta bort standardgrupper och flytta eller dölj knapparna för att bekräfta och avbryta. Återställ objekt från knappbiblioteket.
 - **Diagnostik och uppdateringar.** I inställningarna kan du skicka en diagnostikrapport, spara ett diagnostikpaket lokalt eller aktivera automatisk sändning av framtida kraschrapporter. Uppdateringspåminnelser visas när det passar bättre.
 - **Windows.** Åtgärdade konflikten mellan markörförflyttning med WASD och kortkommandon för anteckningsverktyg. Växla verktyg med Alt+siffra. Förstoringsglaset behåller rätt storlek när bildskärm eller skalning ändras. Snabbstart finns i menyn i meddelandefältet.
-- **macOS.** Åtgärdade verktygsfältets placering vid den första skärmbilden, visningen av engelsk text i anteckningar och exporterade PNG-filer samt pinyin-inmatningen och förslagsfönstrets placering. Introduktionsrutan visas inte längre vid första start.
-- **Förhandsversion för Linux.** Snabbstart förklarar att fästa bilder öppnas i ett separat fönster på Wayland.
+- **macOS.** Korrigerade verktygsfältets position vid den första skärmbilden och vid redigering av fästa bilder. Vid sparning döljs verktygsfältet innan dialogrutan öppnas och skärmen blinkar inte längre till i svart. Förbättrade konturerna på LaTeX-formler och korrigerade engelsk text i anteckningar och exporterade PNG-filer, pinyin-inmatningen och förslagsfönstrets placering. Introduktionsrutan visas inte längre vid första start.
+- **Förhandsversion för Linux.** Tog bort den överflödiga bakgrunden under verktygsfältet för redigering av fästa bilder på Wayland. Snabbstart förklarar att fästa bilder öppnas i ett separat fönster.
 
 [Windows](/sv/download#windows-download) · [macOS](/sv/download#macos) · [Linux x86_64](/sv/download#linux) · [Versionsinformation på GitHub](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4)
 

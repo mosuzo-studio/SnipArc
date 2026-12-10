@@ -12,8 +12,8 @@ showReleaseDates: true
 - **Barra de herramientas más personalizable.** Mueve o elimina grupos predeterminados, reorganiza u oculta los botones de confirmar y cancelar, y recupera elementos desde la biblioteca de botones.
 - **Diagnósticos y actualizaciones.** Desde los ajustes puedes enviar un informe de diagnóstico o guardar un paquete de diagnóstico localmente. También puedes activar el envío automático de futuros informes de fallos. Los avisos de actualización se muestran en un momento oportuno.
 - **Windows.** Se corrigió el conflicto entre mover el cursor con WASD y los atajos de las herramientas de anotación. Usa Alt+número para cambiar de herramienta. La lupa mantiene el tamaño correcto al cambiar de pantalla o de escala. La guía de inicio rápido está disponible en el menú de la bandeja.
-- **macOS.** Se corrigieron la posición de la barra de herramientas en la primera captura, la visualización de texto en inglés en anotaciones y archivos PNG exportados, y la composición en pinyin y la posición de la ventana de sugerencias. Se eliminó el aviso de inicio rápido al abrir la aplicación por primera vez.
-- **Versión preliminar para Linux.** La guía de inicio rápido aclara que las imágenes fijadas en Wayland se abren en una ventana independiente.
+- **macOS.** Se corrigieron la posición de la barra en la primera captura y el desplazamiento de la barra de edición de imágenes fijadas. Al guardar, la barra de captura se oculta antes de abrir el diálogo y se evita el destello negro. Se mejoraron los contornos de las fórmulas LaTeX y se corrigieron el texto en inglés en las anotaciones y los PNG exportados, la composición en pinyin y la posición de la ventana de sugerencias. Se eliminó la guía automática del primer inicio.
+- **Versión preliminar para Linux.** Se eliminó el fondo sobrante de la barra de edición de las imágenes fijadas en Wayland. La guía de inicio rápido aclara que estas imágenes se abren en una ventana independiente.
 
 [Windows](/es/download#windows-download) · [macOS](/es/download#macos) · [Linux x86_64](/es/download#linux) · [Notas de la versión en GitHub](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4)
 

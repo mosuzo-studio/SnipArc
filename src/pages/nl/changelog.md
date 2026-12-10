@@ -12,8 +12,8 @@ showReleaseDates: true
 - **Meer vrijheid bij het aanpassen van de werkbalk.** Verplaats of verwijder standaardgroepen en herschik of verberg de knoppen voor bevestigen en annuleren. Je kunt onderdelen herstellen vanuit de knoppenbibliotheek.
 - **Diagnostiek en updates.** Via Instellingen kun je een diagnostisch rapport versturen, een diagnosepakket lokaal opslaan of toekomstige crashrapporten automatisch laten versturen. Updateherinneringen verschijnen op een geschikt moment.
 - **Windows.** Het conflict tussen cursorverplaatsing met WASD en sneltoetsen voor annotatiegereedschap is verholpen. Wissel van gereedschap met Alt+cijfer. Het vergrootglas behoudt de juiste grootte na een wijziging van beeldscherm of schaal. Snel aan de slag is via het systeemvakmenu te openen.
-- **macOS.** De positie van de werkbalk bij de eerste schermafbeelding, Engelse tekst in annotaties en geëxporteerde PNG’s, en pinyin-invoer en de positie van het suggestievenster zijn gecorrigeerd. De introductie verschijnt niet meer automatisch bij de eerste start.
-- **Linux-preview.** De snelstartgids legt uit dat vastgemaakte afbeeldingen onder Wayland in een apart venster openen.
+- **macOS.** De werkbalk staat goed bij de eerste schermafbeelding en bij het bewerken van vastgemaakte afbeeldingen. Bij het opslaan verdwijnt de werkbalk vóór het dialoogvenster en flitst het scherm niet meer zwart. De contouren van LaTeX-formules zijn verbeterd. Ook zijn de Engelse tekst in annotaties en geëxporteerde PNG’s, pinyin-invoer en de positie van het suggestievenster gecorrigeerd. De introductie verschijnt niet meer automatisch bij de eerste start.
+- **Linux-preview.** De overbodige achtergrond onder de bewerkingswerkbalk van vastgemaakte afbeeldingen op Wayland is verwijderd. De snelstartgids legt uit dat deze afbeeldingen in een apart venster openen.
 
 [Windows](/nl/download#windows-download) · [macOS](/nl/download#macos) · [Linux x86_64](/nl/download#linux) · [Releaseopmerkingen op GitHub](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4)
 

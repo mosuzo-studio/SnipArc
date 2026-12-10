@@ -4,7 +4,7 @@ export const LATEST_RELEASE_API = 'https://api.github.com/repos/mosuzo-studio/Sn
 export const RELEASES_URL = PUBLIC_RELEASES_URL;
 export const LATEST_RELEASE_URL = `${RELEASES_URL}/latest`;
 const DOWNLOAD_PREFIX = `${RELEASES_URL}/download/`;
-export const FALLBACK_RELEASE_TAG = 'v8.4.3';
+export const FALLBACK_RELEASE_TAG = 'v8.4.4';
 const fallbackAssetPrefix = `${DOWNLOAD_PREFIX}${FALLBACK_RELEASE_TAG}/SnipArc-${FALLBACK_RELEASE_TAG.slice(1)}`;
 // Verified via GitHub Releases. These work when the API cannot be reached.
 export const FALLBACK_RELEASE_ASSETS = {

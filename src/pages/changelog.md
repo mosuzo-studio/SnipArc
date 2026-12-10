@@ -12,8 +12,8 @@ Check the [download page](/download) for available packages.
 - **Toolbar customization.** Move or remove default groups and rearrange or hide the Confirm and Cancel buttons. Use the button library to restore items.
 - **Diagnostics and updates.** Send a diagnostic report from Settings or save a diagnostic package locally. You can enable automatic sending for future crash reports. Update reminders appear at a less disruptive moment.
 - **Windows** fixes conflicts between WASD cursor movement and annotation tool shortcuts. Use Alt+number to switch tools. The capture magnifier keeps the correct size after display or scaling changes. Open Quick Start from the tray menu when you need it.
-- **macOS** fixes toolbar placement on the first capture, English text rendering in annotations and exported PNGs, and Pinyin composition and candidate window placement. The first-launch walkthrough pop-up has been removed.
-- **Linux preview** clarifies in Quick Start that pinning on Wayland opens the image in a separate window.
+- **macOS** fixes toolbar placement on the first capture and when editing pinned images. The capture toolbar hides before the Save dialog opens, and saving no longer flashes black. LaTeX formula outlines render more cleanly. English text in annotations and exported PNGs, Pinyin composition, and candidate window placement are also fixed. The first-launch walkthrough pop-up has been removed.
+- **Linux preview** removes the extra background behind the pinned-image editing toolbar on Wayland. Quick Start explains that pinning opens the image in a separate window.
 
 [Windows](/download#windows-download) · [macOS](/download#macos) · [Linux x86_64](/download#linux) · [GitHub release](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4)
 

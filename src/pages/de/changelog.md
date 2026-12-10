@@ -12,8 +12,8 @@ showReleaseDates: true
 - **Flexiblere Symbolleiste.** Standardgruppen lassen sich verschieben oder entfernen. Die Schaltflächen zum Bestätigen und Abbrechen können verschoben, ausgeblendet und aus der Schaltflächenbibliothek wiederhergestellt werden.
 - **Diagnose und Updates.** In den Einstellungen können Sie einen Diagnosebericht senden, ein Diagnosepaket lokal speichern oder künftige Absturzberichte automatisch senden lassen. Update-Hinweise erscheinen zu einem passenden Zeitpunkt.
 - **Windows.** Konflikte zwischen der Cursorsteuerung per WASD und den Tastenkürzeln der Anmerkungswerkzeuge wurden behoben. Werkzeuge wechseln Sie mit Alt+Ziffer. Die Lupe behält nach einem Bildschirm- oder Skalierungswechsel die richtige Größe. Der Schnellstart ist über das Infobereichsmenü erreichbar.
-- **macOS.** Korrigiert wurden die Position der Symbolleiste beim ersten Screenshot, die Darstellung englischer Texte in Anmerkungen und PNG-Exporten sowie die Pinyin-Eingabe und die Position des Vorschlagsfensters. Das Einführungsfenster beim ersten Start entfällt.
-- **Linux-Vorschau.** Der Schnellstart erklärt, dass angeheftete Bilder unter Wayland in einem eigenen Fenster geöffnet werden.
+- **macOS.** Die Aufnahmeleiste sitzt beim ersten Screenshot korrekt, und die Bearbeitungsleiste angehefteter Bilder ist nicht mehr versetzt. Beim Speichern blendet SnipArc die Aufnahmeleiste vor dem Speicherdialog aus und verhindert schwarzes Aufblitzen. LaTeX-Formeln mit Kontur werden sauberer dargestellt. Englischer Text in Anmerkungen und PNG-Exporten, die Pinyin-Eingabe und die Position des Vorschlagsfensters wurden korrigiert. Das Einführungsfenster beim ersten Start entfällt.
+- **Linux-Vorschau.** Der überstehende Hintergrund unter der Bearbeitungsleiste angehefteter Bilder wurde unter Wayland entfernt. Der Schnellstart erklärt, dass angeheftete Bilder in einem eigenen Fenster geöffnet werden.
 
 [Windows](/de/download#windows-download) · [macOS](/de/download#macos) · [Linux x86_64](/de/download#linux) · [Versionshinweise auf GitHub](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4)
 

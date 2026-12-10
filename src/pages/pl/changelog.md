@@ -12,8 +12,8 @@ showReleaseDates: true
 - **Więcej opcji dostosowania paska narzędzi.** Można przenosić lub usuwać domyślne grupy, zmieniać położenie lub ukrywać przyciski zatwierdzania i anulowania oraz przywracać elementy z biblioteki przycisków.
 - **Diagnostyka i aktualizacje.** W ustawieniach można wysłać raport diagnostyczny, zapisać pakiet diagnostyczny lokalnie lub włączyć automatyczne wysyłanie raportów o przyszłych awariach. Przypomnienia o aktualizacjach pojawiają się w dogodnym momencie.
 - **Windows.** Usunięto konflikt między przesuwaniem kursora klawiszami WASD a skrótami narzędzi do adnotacji. Narzędzia można przełączać za pomocą Alt+cyfra. Lupa zachowuje prawidłowy rozmiar po zmianie ekranu lub skali. Szybki start jest dostępny w menu zasobnika.
-- **macOS.** Poprawiono położenie paska przy pierwszym zrzucie, wyświetlanie angielskiego tekstu w adnotacjach i eksportowanych PNG oraz składanie tekstu pinyin i położenie okna podpowiedzi. Usunięto automatyczne okno wprowadzenia przy pierwszym uruchomieniu.
-- **Wersja testowa dla Linuksa.** Szybki start wyjaśnia, że w sesji Wayland przypięte obrazy otwierają się w osobnym oknie.
+- **macOS.** Poprawiono położenie paska narzędzi przy pierwszym zrzucie i podczas edycji przypiętych obrazów. Podczas zapisu pasek znika przed otwarciem okna dialogowego, a ekran nie miga na czarno. Poprawiono obrysy formuł LaTeX, wyświetlanie angielskiego tekstu w adnotacjach i eksportowanych plikach PNG, składanie tekstu pinyin i położenie okna podpowiedzi. Usunięto automatyczne okno wprowadzenia przy pierwszym uruchomieniu.
+- **Wersja testowa dla Linuksa.** Usunięto nadmiarowe tło pod paskiem edycji przypiętych obrazów w sesji Wayland. Szybki start wyjaśnia, że te obrazy otwierają się w osobnym oknie.
 
 [Windows](/pl/download#windows-download) · [macOS](/pl/download#macos) · [Linux x86_64](/pl/download#linux) · [Informacje o wydaniu na GitHubie](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4)
 
