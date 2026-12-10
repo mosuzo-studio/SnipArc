@@ -10,7 +10,7 @@ Check the [download page](/download) for available packages.
 
 - **LaTeX formulas in text annotations.** Insert inline or display formulas with a live preview. The formula editor includes searchable templates, LaTeX completion, and local history. Formulas stay editable and render in exported screenshots.
 - **Toolbar customization.** Move or remove default groups and rearrange or hide the Confirm and Cancel buttons. Use the button library to restore items.
-- **Diagnostics and updates.** Send a diagnostic report from Settings or save a diagnostic package locally. You can enable automatic sending for future crash reports. The app waits for a suitable moment to show update reminders. In-app update downloads try the Tencent Cloud mirror first when your connection is confirmed to be in mainland China and you have used SnipArc in the past 24 hours. Downloads use GitHub in other cases and when the mirror fails.
+- **Diagnostics and updates.** Send a diagnostic report from Settings or save a diagnostic package locally. You can enable automatic sending for future crash reports. Update reminders appear at a less disruptive moment.
 - **Windows** fixes conflicts between WASD cursor movement and annotation tool shortcuts. Use Alt+number to switch tools. The capture magnifier keeps the correct size after display or scaling changes. Open Quick Start from the tray menu when you need it.
 - **macOS** fixes toolbar placement on the first capture, English text rendering in annotations and exported PNGs, and Pinyin composition and candidate window placement. The first-launch walkthrough pop-up has been removed.
 - **Linux preview** clarifies in Quick Start that pinning on Wayland opens the image in a separate window.

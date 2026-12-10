@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Downloads ansehen](/de/download)
 
+## v8.4.4
+
+- **LaTeX-Formeln in Textanmerkungen.** Formeln lassen sich im Text oder als eigener Block einfügen und in Echtzeit anzeigen. Der Formeleditor bietet durchsuchbare Vorlagen, LaTeX-Vervollständigung und einen lokalen Verlauf. Formeln bleiben bearbeitbar und erscheinen auch in exportierten Screenshots.
+- **Flexiblere Symbolleiste.** Standardgruppen lassen sich verschieben oder entfernen. Die Schaltflächen zum Bestätigen und Abbrechen können verschoben, ausgeblendet und aus der Schaltflächenbibliothek wiederhergestellt werden.
+- **Diagnose und Updates.** In den Einstellungen können Sie einen Diagnosebericht senden, ein Diagnosepaket lokal speichern oder künftige Absturzberichte automatisch senden lassen. Update-Hinweise erscheinen zu einem passenden Zeitpunkt.
+- **Windows.** Konflikte zwischen der Cursorsteuerung per WASD und den Tastenkürzeln der Anmerkungswerkzeuge wurden behoben. Werkzeuge wechseln Sie mit Alt+Ziffer. Die Lupe behält nach einem Bildschirm- oder Skalierungswechsel die richtige Größe. Der Schnellstart ist über das Infobereichsmenü erreichbar.
+- **macOS.** Korrigiert wurden die Position der Symbolleiste beim ersten Screenshot, die Darstellung englischer Texte in Anmerkungen und PNG-Exporten sowie die Pinyin-Eingabe und die Position des Vorschlagsfensters. Das Einführungsfenster beim ersten Start entfällt.
+- **Linux-Vorschau.** Der Schnellstart erklärt, dass angeheftete Bilder unter Wayland in einem eigenen Fenster geöffnet werden.
+
+[Windows](/de/download#windows-download) · [macOS](/de/download#macos) · [Linux x86_64](/de/download#linux) · [Versionshinweise auf GitHub](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4)
+
 ## v8.4.1
 
 - Offline-OCR, KI-Freistellung und KI-Radierer werden beim ersten Einsatz mit Fortschritt, Geschwindigkeit, Fortsetzung und Proxy-Unterstützung heruntergeladen. Der Windows-Installer ist etwa 13 MB groß.

@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Ver a página de downloads](/pt-br/download)
 
+## v8.4.4
+
+- **Fórmulas LaTeX nas anotações de texto.** Insira fórmulas na mesma linha do texto ou em um bloco separado, com prévia em tempo real. O editor oferece busca de modelos, preenchimento automático de LaTeX e histórico local. As fórmulas continuam editáveis e aparecem nas capturas exportadas.
+- **Barra de ferramentas mais personalizável.** Mova ou remova grupos padrão, reorganize ou oculte os botões de confirmação e cancelamento e restaure itens na biblioteca de botões.
+- **Diagnóstico e atualizações.** Nas configurações, você pode enviar um relatório de diagnóstico, salvar um pacote de diagnóstico localmente ou ativar o envio automático de relatórios de falhas futuros. Os lembretes de atualização aparecem no momento oportuno.
+- **Windows.** Foi corrigido o conflito entre mover o cursor com WASD e os atalhos de anotação. Use Alt+número para alternar ferramentas. A lupa mantém o tamanho correto após trocar de monitor ou mudar a escala. O guia de início rápido fica no menu da bandeja.
+- **macOS.** Foram corrigidas a posição da barra de ferramentas na primeira captura, a exibição de texto em inglês nas anotações e nos PNGs exportados, a composição em pinyin e a posição da janela de sugestões. O guia não abre mais automaticamente na primeira execução.
+- **Prévia para Linux.** O guia de início rápido esclarece que imagens fixadas no Wayland abrem em uma janela separada.
+
+[Windows](/pt-br/download#windows-download) · [macOS](/pt-br/download#macos) · [Linux x86_64](/pt-br/download#linux) · [Notas da versão no GitHub](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4)
+
 ## v8.4.1
 
 - OCR offline, recorte com IA e borracha com IA são baixados no primeiro uso, com progresso, velocidade, retomada e proxy. O instalador do Windows tem cerca de 13 MB.

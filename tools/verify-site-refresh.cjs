@@ -68,16 +68,14 @@ for (const locale of locales) {
   }
   const changelog = read(prefix + 'changelog');
   const release844 = changelog.split('<h2 id="v844">')[1]?.split('<h2')[0];
-  assert.equal(Boolean(release844), hasBilingualReleaseNotes, prefix + ': v8.4.4 changelog scope');
-  if (release844) {
-    for (const id of ['windows-download', 'macos', 'linux']) {
-      assert(release844.includes(`href="/${prefix}download#${id}"`), prefix + ': v8.4.4 download for ' + id);
-    }
-    assert(
-      release844.includes('https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4'),
-      prefix + ': v8.4.4 release link'
-    );
+  assert(release844, prefix + ': v8.4.4 changelog section');
+  for (const id of ['windows-download', 'macos', 'linux']) {
+    assert(release844.includes(`href="/${prefix}download#${id}"`), prefix + ': v8.4.4 download for ' + id);
   }
+  assert(
+    release844.includes('https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4'),
+    prefix + ': v8.4.4 release link'
+  );
   const latest = changelog.split('<h2 id="v843">')[1]?.split('<h2')[0];
   assert.equal(Boolean(latest), hasBilingualReleaseNotes, prefix + ': v8.4.3 changelog scope');
   if (latest) {

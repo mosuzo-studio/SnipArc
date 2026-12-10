@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Visa nedladdningar](/sv/download)
 
+## v8.4.4
+
+- **LaTeX-formler i textanteckningar.** Infoga formler i löptext eller som separata block och förhandsgranska dem direkt. Formeleditorn har sökbara mallar, LaTeX-komplettering och lokal historik. Formler går att redigera i efterhand och visas i exporterade skärmbilder.
+- **Mer anpassningsbart verktygsfält.** Flytta eller ta bort standardgrupper och flytta eller dölj knapparna för att bekräfta och avbryta. Återställ objekt från knappbiblioteket.
+- **Diagnostik och uppdateringar.** I inställningarna kan du skicka en diagnostikrapport, spara ett diagnostikpaket lokalt eller aktivera automatisk sändning av framtida kraschrapporter. Uppdateringspåminnelser visas när det passar bättre.
+- **Windows.** Åtgärdade konflikten mellan markörförflyttning med WASD och kortkommandon för anteckningsverktyg. Växla verktyg med Alt+siffra. Förstoringsglaset behåller rätt storlek när bildskärm eller skalning ändras. Snabbstart finns i menyn i meddelandefältet.
+- **macOS.** Åtgärdade verktygsfältets placering vid den första skärmbilden, visningen av engelsk text i anteckningar och exporterade PNG-filer samt pinyin-inmatningen och förslagsfönstrets placering. Introduktionsrutan visas inte längre vid första start.
+- **Förhandsversion för Linux.** Snabbstart förklarar att fästa bilder öppnas i ett separat fönster på Wayland.
+
+[Windows](/sv/download#windows-download) · [macOS](/sv/download#macos) · [Linux x86_64](/sv/download#linux) · [Versionsinformation på GitHub](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4)
+
 ## v8.4.1
 
 - Offline-OCR, friläggning med AI och suddgummi med AI hämtas första gången de används, med förlopp, hastighet, återupptagning och proxy. Windows-installationsprogrammet är ungefär 13 MB.

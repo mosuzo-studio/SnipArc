@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Ver la página de descargas](/es/download)
 
+## v8.4.4
+
+- **Fórmulas LaTeX en las anotaciones de texto.** Inserta fórmulas en línea o en un bloque separado con una vista previa en tiempo real. El editor permite buscar plantillas, completar comandos LaTeX y consultar el historial local. Las fórmulas se pueden volver a editar y aparecen en las capturas exportadas.
+- **Barra de herramientas más personalizable.** Mueve o elimina grupos predeterminados, reorganiza u oculta los botones de confirmar y cancelar, y recupera elementos desde la biblioteca de botones.
+- **Diagnósticos y actualizaciones.** Desde los ajustes puedes enviar un informe de diagnóstico o guardar un paquete de diagnóstico localmente. También puedes activar el envío automático de futuros informes de fallos. Los avisos de actualización se muestran en un momento oportuno.
+- **Windows.** Se corrigió el conflicto entre mover el cursor con WASD y los atajos de las herramientas de anotación. Usa Alt+número para cambiar de herramienta. La lupa mantiene el tamaño correcto al cambiar de pantalla o de escala. La guía de inicio rápido está disponible en el menú de la bandeja.
+- **macOS.** Se corrigieron la posición de la barra de herramientas en la primera captura, la visualización de texto en inglés en anotaciones y archivos PNG exportados, y la composición en pinyin y la posición de la ventana de sugerencias. Se eliminó el aviso de inicio rápido al abrir la aplicación por primera vez.
+- **Versión preliminar para Linux.** La guía de inicio rápido aclara que las imágenes fijadas en Wayland se abren en una ventana independiente.
+
+[Windows](/es/download#windows-download) · [macOS](/es/download#macos) · [Linux x86_64](/es/download#linux) · [Notas de la versión en GitHub](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4)
+
 ## v8.4.1
 
 - El OCR sin conexión, el recorte con IA y el borrador con IA se descargan al usarlos por primera vez, con progreso, velocidad, reanudación y proxy. El instalador de Windows ocupa unos 13 MB.

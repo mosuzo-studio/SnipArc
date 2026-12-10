@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Voir les téléchargements](/fr/download)
 
+## v8.4.4
+
+- **Formules LaTeX dans les annotations de texte.** Insérez une formule en ligne ou sur une ligne distincte et visualisez-la en temps réel. L’éditeur propose la recherche de modèles, la saisie semi-automatique et un historique local. Les formules restent modifiables et figurent dans les captures exportées.
+- **Barre d’outils plus personnalisable.** Déplacez ou supprimez les groupes par défaut, réorganisez ou masquez les boutons de confirmation et d’annulation, et restaurez les éléments depuis la bibliothèque de boutons.
+- **Diagnostics et mises à jour.** Les réglages permettent d’envoyer un rapport de diagnostic, d’enregistrer un paquet de diagnostic localement ou d’activer l’envoi automatique des futurs rapports de plantage. Les rappels de mise à jour s’affichent au moment opportun.
+- **Windows.** Correction du conflit entre le déplacement du curseur avec WASD et les raccourcis des outils d’annotation. Utilisez Alt+chiffre pour changer d’outil. La loupe conserve aussi la bonne taille après un changement d’écran ou d’échelle. Le guide de démarrage rapide est accessible depuis la zone de notification.
+- **macOS.** Correction de la position de la barre d’outils lors de la première capture, de l’affichage du texte anglais dans les annotations et les PNG exportés, ainsi que de la saisie pinyin et de la position de la fenêtre de suggestions. Le guide ne s’ouvre plus automatiquement au premier lancement.
+- **Aperçu Linux.** Le guide de démarrage rapide précise que sous Wayland, une image épinglée s’ouvre dans une fenêtre distincte.
+
+[Windows](/fr/download#windows-download) · [macOS](/fr/download#macos) · [Linux x86_64](/fr/download#linux) · [Notes de version sur GitHub](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4)
+
 ## v8.4.1
 
 - Au premier usage, l’OCR hors ligne, le détourage par IA et la gomme IA se téléchargent à la demande, avec progression, débit, reprise et proxy. L’installeur Windows fait environ 13 Mo.

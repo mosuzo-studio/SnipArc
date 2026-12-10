@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [查看下載頁面](/zh-tw/download)
 
+## v8.4.4
+
+- **文字標註支援 LaTeX 公式。** 可插入行內或獨立公式並即時預覽。公式編輯器支援搜尋範本、LaTeX 自動補全與本機歷史記錄。公式可再次編輯，匯出的截圖也會保留排版效果。
+- **工具列自訂更靈活。** 可移動或移除預設群組、調整或隱藏確認與取消按鈕，並從按鈕庫復原。
+- **診斷與更新。** 可在設定中傳送診斷報告或將診斷套件儲存到本機，也可開啟後續當機報告的自動傳送。更新提醒會在適當時機顯示。
+- **Windows** 修正 WASD 移動游標與標註工具快速鍵的衝突。以 Alt+數字切換工具。修正切換顯示器或縮放比例後放大鏡大小異常的問題。可從系統匣選單開啟快速入門。
+- **macOS** 修正首次截圖時的工具列偏移、標註與匯出 PNG 中的英文顯示，以及拼音組字和候選視窗定位問題。移除首次啟動時的入門提示。
+- **Linux 體驗版**的快速入門會說明，Wayland 下釘選的圖片會在獨立視窗中開啟。
+
+[Windows](/zh-tw/download#windows-download) · [macOS](/zh-tw/download#macos) · [Linux x86_64](/zh-tw/download#linux) · [GitHub 發行說明](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4)
+
 ## v8.4.1
 
 - 離線 OCR、AI 去背與 AI 擦除改為首次使用時下載，支援進度、即時速度、續傳及代理伺服器。Windows 安裝程式約 13 MB。

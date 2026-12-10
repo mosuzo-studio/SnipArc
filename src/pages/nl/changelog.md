@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Bekijk de downloads](/nl/download)
 
+## v8.4.4
+
+- **LaTeX-formules in tekstannotaties.** Voeg formules in een tekstregel of in een apart blok in en bekijk meteen het resultaat. De formule-editor biedt doorzoekbare sjablonen, LaTeX-aanvulling en lokale geschiedenis. Formules blijven bewerkbaar en verschijnen ook in geëxporteerde schermafbeeldingen.
+- **Meer vrijheid bij het aanpassen van de werkbalk.** Verplaats of verwijder standaardgroepen en herschik of verberg de knoppen voor bevestigen en annuleren. Je kunt onderdelen herstellen vanuit de knoppenbibliotheek.
+- **Diagnostiek en updates.** Via Instellingen kun je een diagnostisch rapport versturen, een diagnosepakket lokaal opslaan of toekomstige crashrapporten automatisch laten versturen. Updateherinneringen verschijnen op een geschikt moment.
+- **Windows.** Het conflict tussen cursorverplaatsing met WASD en sneltoetsen voor annotatiegereedschap is verholpen. Wissel van gereedschap met Alt+cijfer. Het vergrootglas behoudt de juiste grootte na een wijziging van beeldscherm of schaal. Snel aan de slag is via het systeemvakmenu te openen.
+- **macOS.** De positie van de werkbalk bij de eerste schermafbeelding, Engelse tekst in annotaties en geëxporteerde PNG’s, en pinyin-invoer en de positie van het suggestievenster zijn gecorrigeerd. De introductie verschijnt niet meer automatisch bij de eerste start.
+- **Linux-preview.** De snelstartgids legt uit dat vastgemaakte afbeeldingen onder Wayland in een apart venster openen.
+
+[Windows](/nl/download#windows-download) · [macOS](/nl/download#macos) · [Linux x86_64](/nl/download#linux) · [Releaseopmerkingen op GitHub](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4)
+
 ## v8.4.1
 
 - Offline OCR, uitsnijden met AI en de AI-gum worden bij het eerste gebruik gedownload, met voortgang, snelheid, hervatten en proxy. Het Windows-installatieprogramma is ongeveer 13 MB.
