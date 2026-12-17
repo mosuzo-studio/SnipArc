@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="217" height="34" viewBox="0 0 217 34">
+  <title>sniparc.mosuzo.com</title>
+  <rect width="217" height="34" rx="4" fill="#705bb1"/>
+  <path fill="#363b46" d="M4 0h35v34H4a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4Z"/>
+  <g transform="translate(9.5 7) scale(.8333)"><g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0-18 0m.6-3h16.8M3.6 15h16.8"/><path d="M11.5 3a17 17 0 0 0 0 18m1-18a17 17 0 0 1 0 18"/></g></g>
+  <text x="128" y="22" font-family="Segoe UI, Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="600" fill="#fff" text-anchor="middle" font-size="13" letter-spacing=".9">SNIPARC.MOSUZO.COM</text>
+</svg>

@@ -1,38 +1,17 @@
 <p align="center">
-  <img src="src/assets/favicons/favicon.svg" width="88" alt="SnipArc 标志" />
+  <img src="src/assets/favicons/favicon.svg" width="76" alt="SnipArc 标志" />
 </p>
 
 <h1 align="center">SnipArc</h1>
 
 <p align="center">
-  <strong>精准截图，清晰表达，让工作持续向前。</strong><br/>
-  截图 · 标注 · 贴图 · 离线 OCR
-</p>
-
-<p align="center">
-  适用于 Windows 与 macOS 的截图与标注工具。<br/>
-  截图、标注、复制，或贴到桌面随时对照。
-</p>
-
-<p align="center">
-  <a href="https://sniparc.mosuzo.com"><img src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-sniparc.mosuzo.com-8172b3?style=for-the-badge" height="40" alt="访问 SnipArc 官网" /></a>
-  <a href="https://sniparc.mosuzo.com/zh-cn/faq"><img src="https://img.shields.io/badge/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98-4c72b0?style=for-the-badge" height="40" alt="查看常见问题" /></a>
-  <a href="https://sniparc.mosuzo.com/zh-cn/changelog"><img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97-3F7C73?style=for-the-badge" height="40" alt="查看 SnipArc 更新日志" /></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/platform-Windows_10%2F11%2B-748aa0?logo=windows&logoColor=white" alt="Windows 10/11+" />
-  <img src="https://img.shields.io/badge/platform-macOS_15%2B-748aa0?logo=apple&logoColor=white" alt="macOS 15 或更新版本" />
-  <img src="https://img.shields.io/badge/languages-15-55a868" alt="支持 15 种界面语言" />
-</p>
-
-<p align="center">
+  <img src="src/assets/images/readme/icons/language.svg" width="17" align="absmiddle" alt="" />
   <a href="README.md">English</a> ·
-  <strong><a href="README.zh-CN.md">简体中文</a></strong> ·
+  <strong>简体中文</strong> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
   <a href="README.ja.md">日本語</a> ·
-  <a href="README.pt-BR.md">Português (Brasil)</a> ·
-  <a href="README.es.md">Español</a> ·
+  <a href="README.pt-BR.md">Português&nbsp;(Brasil)</a> ·
+  <a href="README.es.md">Español</a><br />
   <a href="README.de.md">Deutsch</a> ·
   <a href="README.fr.md">Français</a> ·
   <a href="README.it.md">Italiano</a> ·
@@ -44,305 +23,165 @@
   <a href="README.sv.md">Svenska</a>
 </p>
 
-<br/>
-
 <p align="center">
-  <a href="https://sniparc.mosuzo.com/zh-cn/download"><strong>下载 SnipArc</strong></a> · Windows 与 macOS
+  <strong>截图快，工具全，安装包轻巧。</strong><br />
+  长截图 · 贴图 · 录屏 · 离线 OCR · AI 抠图与擦图
 </p>
 
 <p align="center">
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases" target="_self"><img src="https://img.shields.io/badge/GitHub_Releases-%E4%B8%8B%E8%BD%BD%E6%9B%B4%E5%A4%9A%E7%89%88%E6%9C%AC-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" height="40" alt="从 GitHub Releases 下载更多版本" /></a>
+  在 Windows、macOS 或 Linux 上，框选区域，松手即复制。要讲清操作步骤，直接在选区里标注。<br />
+  Windows x64 安装版仅 <strong>13.8&nbsp;MB</strong>
 </p>
 
-<details open>
-<summary><strong>🧭 快速导航</strong></summary>
+<p align="center">
+  <a href="https://sniparc.mosuzo.com/zh-cn"><img src="src/assets/images/readme/badges/website.svg" width="217" alt="SnipArc 官网 · sniparc.mosuzo.com" /></a>
+  <a href="https://sniparc.mosuzo.com/zh-cn/download"><img src="src/assets/images/readme/badges/download.zh-cn.svg" width="120" alt="下载 SnipArc" /></a>
+  <a href="https://sniparc.mosuzo.com/zh-cn/faq"><img src="src/assets/images/readme/badges/faq.zh-cn.svg" width="88" alt="常见问题" /></a>
+  <a href="https://sniparc.mosuzo.com/zh-cn/changelog"><img src="src/assets/images/readme/badges/changelog.zh-cn.svg" width="88" alt="更新日志" /></a>
+</p>
 
-| 主要功能 | 了解更多 | 开始使用 |
-| --- | --- | --- |
-| [核心能力](#核心能力)：截图 · 长截图 · 贴图 · 录屏 & GIF · 离线 OCR · AI 抠图与擦图<br/>[更多能力](#更多能力)：标注与脱敏 · Emoji 贴纸 · 演示模式 · 深色模式 · 多显示器 | [为截图之后的工作而生](#为截图之后的工作而生)<br/>[常见问题](#常见问题)<br/>[Windows 工作流](#专注的-windows-工作流)<br/>[隐私与掌控感](#隐私与掌控感)<br/>[支持语言](#支持语言) | [下载与版本](#下载与版本)<br/>[支持与反馈](#支持与反馈)<br/>[在 Ko-fi 上支持 SnipArc](#在-ko-fi-上支持-sniparc) |
+<p align="center">
+  <a href="#windows"><img src="src/assets/images/readme/badges/windows.svg" width="117" alt="Windows 10 / 11 实机截图" /></a>
+  <a href="#macos"><img src="src/assets/images/readme/badges/macos.svg" width="95" alt="macOS 15+ 实机截图" /></a>
+  <a href="#linux"><img src="src/assets/images/readme/badges/linux.svg" width="130" alt="Linux 实机截图，支持 Wayland 和 X11" /></a>
+</p>
+
+<p align="center">
+  <img src="src/assets/images/readme/icons/features.svg" width="17" align="absmiddle" alt="" /> <strong>目录</strong> &ensp;
+  <a href="#功能介绍">功能介绍</a> ·
+  <a href="#实机截图">实机截图</a> ·
+  <a href="#下载与上手">下载与上手</a> ·
+  <a href="#帮助与反馈">帮助与反馈</a>
+</p>
+
+<p align="center">
+  <a href="#windows"><img src="src/assets/images/real/windows-8.4.1/live-annotation.zh-cn.png" width="32%" alt="查看 Windows 截图与标注" /></a>
+  <a href="#macos"><img src="src/assets/images/real/macos/desktop.zh-cn.webp" width="32%" alt="查看 macOS 桌面贴图" /></a>
+  <a href="#linux"><img src="src/assets/images/real/linux/ubuntu-26.04-annotation.zh-cn.png" width="32%" alt="查看 Ubuntu 26.04 截图与标注" /></a>
+</p>
+
+<p align="center">
+  如果您也喜欢 SnipArc，欢迎给<a href="https://github.com/mosuzo-studio/SnipArc"><strong>这个项目点个 ⭐ Star</strong></a>，这对我来说是莫大的支持！
+</p>
+
+## 功能介绍
+
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **截图与标注**　选「优雅简洁」，松手即复制。选「所见即所得」，先画箭头、加序号、打马赛克。
+
+<img src="src/assets/images/readme/icons/scroll.svg" width="21" align="absmiddle" alt="" /> **长截图**　把一整页路线攻略或一段聊天记录拼成一张图，前后文都看得见。
+
+<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **贴图**　把参考图钉在桌面，切换窗口也能对照。开启「切换缩略图」后，双击收起，再双击恢复。
+
+<img src="src/assets/images/readme/icons/record.svg" width="21" align="absmiddle" alt="" /> **录屏**　在 Windows 上把教程录成 MP4，演示几个简单步骤时用 GIF 录制。
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **离线 OCR**　从截图或贴图中选字复制，还能在贴图上用荧光笔划出重点。
+
+<img src="src/assets/images/readme/icons/ai.svg" width="21" align="absmiddle" alt="" /> **AI 抠图与擦图**　给商品图去掉背景，或擦掉照片里多余的物品。安装[离线 AI 组件](https://sniparc.mosuzo.com/zh-cn/guide/troubleshooting#offline-ai)后，图片在本机处理。
+
+<img src="src/assets/images/readme/icons/qr.svg" width="21" align="absmiddle" alt="" /> **二维码识别**　离线读取截图或贴图中的二维码和条形码，随时回看本次会话的扫码历史。
+
+<img src="src/assets/images/readme/icons/translate.svg" width="21" align="absmiddle" alt="" /> **图片翻译**　读外文图表时，直接翻译图中文字。图片会发送给你选择的在线翻译服务。
+
+<details>
+<summary><strong>更多工具</strong> · 自定义截图、图片查看与编辑、LaTeX 公式和工具栏定制</summary>
+
+- **自定义截图**可以预设区域，方便每次都截取同一位置。
+- **图片查看与编辑**可以直接打开已有图片，补上文字和标记。
+- 写讲义时，在文字标注里插入 **LaTeX 公式**，边写边预览。
+- 通过**工具栏定制**调整按钮顺序，隐藏不常用的工具。
 
 </details>
 
-> **三步上手：** ① 下载安装 → ② 按 `F1` 框选区域 → ③ 标注、复制，或按 `F3` 钉在桌面上。
+<img src="src/assets/images/readme/icons/website.svg" width="17" align="absmiddle" alt="" /> [在官网了解更多功能](https://sniparc.mosuzo.com/zh-cn/#features) · [查看各平台支持的功能](#下载与上手)
 
-<figure>
-  <img src="src/assets/images/readme/01-overview.png" alt="SnipArc 产品概览" />
-  <p align="center"><strong>SnipArc 一览。</strong> 从截图、长图到贴图、录屏、提字与 AI 处理，一个窗口全都有。</p>
-</figure>
+## 实机截图
 
-<br/>
+### Windows
 
-## 为截图之后的工作而生
+**出发前，先把路线发到群里。** 用箭头和序号标出全程 8.4 公里、累计爬升 420 米。
 
-麻烦的往往不是「截」，而是截完之后：标注、打码、拼长图、提文字、放参考。SnipArc 把这些收进一条流畅的流程——截完就能用。
+![Windows 上的 SnipArc 截图选区，红框和箭头指向北岭环线的 8.4 公里里程，下方是标注工具栏](src/assets/images/real/windows-8.4.1/live-annotation.zh-cn.png)
 
-- **截完不用二次加工：** 标注、打码、放大，都在同一个工具栏
-- **长内容一张装下：** 长网页、长聊天、整份文档，自动拼成一张
-- **参考不用切窗口：** `F3` 钉在屏幕最上层，边看边做
+<details>
+<summary><strong>查看长截图</strong> · 把沿途路标和休息点拼成一张图</summary>
 
-常见场景：产品反馈、缺陷报告、教程与文档、客服支持、设计评审、会议演示。
+滚动路线手记时，右侧会实时预览已经拼好的内容。
 
-<br/>
+![Windows 上正在截取北岭路线手记，右侧实时预览已拼接的长图](src/assets/images/real/windows-8.4.1/scrolling-capture-active.zh-cn.png)
 
-## 核心能力
+</details>
 
-### 📸 截图 · 鼠标划过就框对，截完即标
+### macOS
 
-按 `F1` 唤起；鼠标划过自动框住窗口与按钮，放大镜微调边界。
+**把色板贴在清单旁。** 逐项核对纸张和油墨时，参考色始终在眼前。
 
-- 箭头、序号、文字、马赛克，随手就加
-- 固定尺寸、比例、坐标与延时，做素材更省事
+![macOS 桌面上，春季色板贴在材料清单旁，方便对照纸张和油墨的颜色](src/assets/images/real/macos/desktop.zh-cn.webp)
 
-<sub>**详解：** 悬停即吸附窗口与界面控件边界，支持像素级微调、常用预设与延时截图。</sub>
+<details>
+<summary><strong>查看贴图细节</strong> · 对照色板挑选油墨</summary>
 
-<figure>
-  <img src="src/assets/images/readme/02-smart-capture.png" alt="SnipArc 智能截图与标注工作区" />
-  <p align="center"><strong>智能截图。</strong> 选好窗口或控件，直接在工具栏里完成标注。</p>
-</figure>
+![macOS 桌面上的春季色板贴图悬浮在材料清单左侧，方便对照纸张和油墨的颜色](src/assets/images/real/macos/pinned-image.zh-cn.webp)
 
-> **两种完成模式，随你切换**
->
-> **优雅简洁**：截完即复制，右下角通知点开进编辑器。**所见即所得**：工具栏随选区出现，画完再复制。可在「设置 → 截图」切换。
+</details>
 
-<figure>
-  <img src="src/assets/images/readme/12-two-modes.png" alt="SnipArc 两种完成模式：优雅简洁与所见即所得" />
-  <p align="center"><strong>两种完成模式。</strong> 左：优雅简洁；右：所见即所得。</p>
-</figure>
+<details>
+<summary><strong>查看截图与标注</strong> · 标出活动时间和预约入口</summary>
 
-### 📜 长截图 · 页面再长，也一张装下
+![macOS 上的 SnipArc 用红框和序号标出设计工作坊的入场时间和预约按钮](src/assets/images/real/macos/capture-annotation.zh-cn.webp)
 
-滚动到底，一张长图到手。
+</details>
 
-- 自动滚动，或自己手动滚，逐帧捕捉
-- 相邻帧自动匹配、融合，接缝自然
-- 拼接实时可见，凑齐即停
+<details>
+<summary><strong>查看离线 OCR</strong> · 从现场记录中复制集合信息</summary>
 
-<sub>**详解：** 适合长网页、长聊天记录与整份文档；成品可直接进文档与 Issue。</sub>
+选中集合时间和地点，直接粘贴到日历里。
 
-<figure>
-  <img src="src/assets/images/readme/09-longshot.png" alt="SnipArc 长截图" />
-  <p align="center"><strong>长截图。</strong> 长网页、长聊天与整份文档，一张到底。</p>
-</figure>
+![macOS 上的离线 OCR 在截图右侧列出集合地点、时间和随身物品](src/assets/images/real/macos/offline-ocr.zh-cn.webp)
 
-### 📌 贴图 · 参考贴在屏幕最上层，边看边做
+</details>
 
-按 `F3` 钉住截图，多图并排也不乱。
+### Linux
 
-- 缩放、旋转、透明度、鼠标穿透
-- 双击切换原尺寸与缩略图；一键找回上次关闭的贴图
+**Wayland 和 X11 均支持截图、标注和贴图。** 所有满足运行要求的 x86_64 Linux 发行版都使用同一个 AppImage。
 
-<sub>**详解：** 拖拽边缘或四角即可缩放并锁定宽高比；贴图始终置顶，不打断手上的操作。</sub>
+在 Ubuntu 的「关于」页，用序号和箭头标出查看系统版本的步骤。
 
-<figure>
-  <img src="src/assets/images/readme/10-pin.png" alt="SnipArc 贴图" />
-  <p align="center"><strong>贴图。</strong> 参考钉在屏幕最上层，边看边做。</p>
-</figure>
+![Ubuntu 26.04 LTS 桌面上的 SnipArc 选区与中文标注工具栏，系统设置中的版本号已用红框、箭头和序号标出](src/assets/images/real/linux/ubuntu-26.04-annotation.zh-cn.png)
 
-### 🎬 录屏 & GIF · 4K 录屏，想录多久录多久
+<sub>Ubuntu 26.04 LTS 虚拟机 · GNOME Wayland</sub>
 
-把「说不清」的操作，变成一看就懂的演示。
+<details>
+<summary><strong>查看二维码识别</strong> · 从电子票复制入场码</summary>
 
-- 720p / 1080p / 2K / 4K，30 或 60 帧，无时长限制
-- 记录光标与点击高亮；导出 MP4 或轻量 GIF
+框选电子票上的二维码，离线识别后直接复制入场码。
 
-<sub>**详解：** GIF 体积小巧，适合贴进文档、Issue 与聊天窗口；高分辨率屏也够用。</sub>
+![Linux 上的 SnipArc 在观星夜电子票旁显示二维码识别结果，入场码已选中](src/assets/images/real/linux/qr-scan.zh-cn.png)
 
-<figure>
-  <img src="src/assets/images/readme/11-recording.png" alt="SnipArc 录屏与 GIF" />
-  <p align="center"><strong>录屏 & GIF。</strong> 操作一遍，比说十遍更快。</p>
-</figure>
+</details>
 
-### 🔍 离线 OCR 与图片翻译 · 截图里的字，就地变文本
+## 下载与上手
 
-- **离线 OCR：** 中英日等多语言，复制即用
-- **图片翻译：** 外文截图就地翻成你的语言
-- **二维码识别：** 在 Windows、macOS 和 Linux 上，可从截图或贴图离线识别链接、Wi-Fi、联系人和商品条码
+三个平台都支持截图、标注、贴图和二维码识别。Windows 和 macOS 还支持离线 OCR、图片翻译、AI 抠图与 AI 擦图。
 
-<sub>**详解：** 识别在本机完成，结果可一键复制或打开。</sub>
+| 选择平台                                                                                                                                                                                                        | 第一次截图                                                    |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| <img src="src/assets/images/readme/icons/windows.svg" width="18" align="absmiddle" alt="" /> [Windows 10 / 11](https://sniparc.mosuzo.com/zh-cn/download#windows-download)<br /><sub>x64 · 安装版或便携版</sub> | 按 <kbd>F1</kbd> 框选区域。还支持长截图、录屏和 GIF 录制。    |
+| <img src="src/assets/images/readme/icons/macos.svg" width="18" align="absmiddle" alt="" /> [macOS 15+](https://sniparc.mosuzo.com/zh-cn/download#macos)<br /><sub>Intel · Apple Silicon</sub>                   | 将 SnipArc 拖入「应用程序」。从菜单栏选「截图」，按提示授权。 |
+| <img src="src/assets/images/readme/icons/linux.svg" width="19" align="absmiddle" alt="" /> [Linux](https://sniparc.mosuzo.com/zh-cn/download#linux)<br /><sub>x86_64 · AppImage<br />Wayland · X11</sub>        | 在控制窗口点击「截图」。Wayland 下可手动拼接长截图。          |
 
-<figure>
-  <img src="src/assets/images/readme/04-ocr-translation.png" alt="SnipArc 离线 OCR 与图片翻译" />
-  <p align="center"><strong>离线 OCR 与图片翻译。</strong> 截完就地提字，外文一眼看懂。</p>
-</figure>
+<img src="src/assets/images/readme/icons/download.svg" width="17" align="absmiddle" alt="" /> **10 MB 级轻量安装包**　[Windows x64](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5) 安装版 13.8 MB，便携版 11.6 MB。离线 AI 组件按需下载。
 
-### ✨ AI 抠图与擦图 · 把截图收尾交给 AI
+<img src="src/assets/images/readme/icons/guide.svg" width="17" align="absmiddle" alt="" /> [快速开始](https://sniparc.mosuzo.com/zh-cn/guide) · [快捷键速查](https://sniparc.mosuzo.com/zh-cn/guide/shortcuts) · [Linux 使用指南](https://sniparc.mosuzo.com/zh-cn/guide#linux-appimage) · <img src="src/assets/images/readme/icons/github.svg" width="17" align="absmiddle" alt="" /> [前往 GitHub 下载页](https://github.com/mosuzo-studio/SnipArc/releases)
 
-- **AI 抠图：** 人像、商品、Logo，几秒拿到透明底
-- **AI 擦图：** 抹掉杂物与水印，自动补全背景
+## 帮助与反馈
 
-<sub>**详解：** 本地模型处理，不上传原图；抠图结果可直接复制或另存为透明 PNG。</sub>
-
-<figure>
-  <img src="src/assets/images/readme/05-ai-cutout.png" alt="SnipArc AI 抠图" />
-  <p align="center"><strong>AI 抠图。</strong> 透明底图，一步到手。</p>
-</figure>
-
-<br/>
-
-## 更多能力
-
-### 🖊️ 标注与脱敏
-
-箭头、文字、画笔、荧光笔、序号、放大镜；马赛克与高斯模糊打码。
-
-<sub>**详解：** 标注可移动、缩放、旋转并调整样式，支持撤销与重做。</sub>
-
-<figure>
-  <img src="src/assets/images/readme/03-annotation-redaction.png" alt="SnipArc 标注与脱敏工具" />
-  <p align="center"><strong>标注与脱敏。</strong> 说明操作更清楚，敏感内容更安全。</p>
-</figure>
-
-### 😀 Emoji 贴纸
-
-几百种表情随手贴，可缩放、任意摆放。
-
-<figure>
-  <img src="src/assets/images/readme/06-emoji-stickers.png" alt="SnipArc Emoji 表情贴纸" />
-  <p align="center"><strong>Emoji 贴纸。</strong> 给截图加点乐子，重点也更醒目。</p>
-</figure>
-
-### 🖥️ 演示模式
-
-按 `Pause` 收起杂乱窗口、隐藏桌面图标；结束后原样恢复。
-
-<figure>
-  <img src="src/assets/images/readme/07-presentation-mode.png" alt="SnipArc 演示模式" />
-  <p align="center"><strong>演示模式。</strong> 会议与录屏前，一键清场。</p>
-</figure>
-
-### 🧰 还有这些细节
-
-- **图片查看与编辑：** 独立窗口打开，同目录翻页、缩放、改两笔
-- **多显示器与高 DPI：** 多屏统一坐标系，高分屏依旧清晰
-- **深色模式：** 跟随系统或手动切换
-- **输出与个性化：** 快捷保存、自动保存、文件名模板；快捷键、语言、字体、启动方式都可改
-
-<br/>
-
-## 常见问题
-
-**需要联网吗？**
-截图、编辑与离线 OCR、AI 处理都在本机完成。
-
-**快捷键是什么？**
-`F1` 截图 · `F3` 贴图 · `Pause` 演示模式。
-
-**长截图怎么用？**
-切到长截图，滚动页面，自动拼成一张长图。
-
-更多问题见[常见问题（官网）](https://sniparc.mosuzo.com/zh-cn/faq)。
-
-<br/>
-
-## 专注的 Windows 工作流
-
-1. 截完就画（所见即所得），或先复制稍后再改（优雅简洁）。
-2. 长内容改用长截图；需要演示，就用录屏 & GIF 录一段。
-3. 结果保存、复制或分享；要对照时按 `F3` 钉在桌面上。
-
-<br/>
-
-## 隐私与掌控感
-
-截图保存在本地；离线 OCR 与 AI 处理在设备上运行，处理时不上传截图。详情见[隐私政策](https://sniparc.mosuzo.com/zh-cn/privacy)。
-
-<br/>
-
-## 支持语言
-
-SnipArc 支持 **15 种界面语言**：
-
-<p>
-  <kbd>英语</kbd>
-  <kbd>简体中文</kbd>
-  <kbd>繁体中文</kbd>
-  <kbd>日语</kbd>
-  <kbd>巴西葡萄牙语</kbd>
-  <kbd>西班牙语</kbd>
-  <kbd>德语</kbd>
-  <kbd>法语</kbd>
-  <kbd>意大利语</kbd>
-  <kbd>韩语</kbd>
-  <kbd>俄语</kbd>
-  <kbd>阿拉伯语</kbd>
-  <kbd>荷兰语</kbd>
-  <kbd>波兰语</kbd>
-  <kbd>瑞典语</kbd>
-</p>
-
-<br/>
-
-## 关键词
-
-SnipArc；SnipArc AI；Mosuzo Studio；截图工具；长截图；滚动截图；截图标注；桌面贴图；录屏；GIF 录制；AI 抠图；AI 擦图；离线 OCR；图片翻译
-
-<br/>
-
-## 下载与版本
-
-<p align="center">
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases" target="_self">
-    <img src="src/assets/images/readme/github-releases-badge.zh-CN.svg" height="44" alt="从 GitHub Releases 下载更多版本" />
-  </a>
-</p>
-
-| 平台 | 系统要求 | 安装包 |
-| --- | --- | --- |
-| Windows | Windows 10 / 11（x64） | 安装版（EXE）、便携版（7z） |
-| macOS | macOS 15.0 或更新版本，Intel 与 Apple Silicon | 通用安装包（DMG） |
-
-从[下载页面](https://sniparc.mosuzo.com/zh-cn/download)获取最新版本。自 v8.4.1 起，SnipArc 内置图片查看与编辑。macOS 用户打开 DMG 后，将 SnipArc 拖入「应用程序」即可。
-
-本文的功能截图来自 Windows。macOS 版更新和平台差异见[更新说明](https://sniparc.mosuzo.com/zh-cn/changelog)。
-
-<br/>
-
-## 支持与反馈
-
-有问题或想法，欢迎告诉我们。
-
-<p align="center">
-  <a href="https://sniparc.mosuzo.com">
-    <img src="src/assets/images/readme/official-website-badge.zh-CN.svg" height="40" alt="访问 SnipArc 官方网站" />
-  </a>
-  <a href="https://github.com/mosuzo-studio/SnipArc/issues">
-    <img src="https://img.shields.io/badge/%E5%BB%BA%E8%AE%AE%E4%B8%8E%E5%8F%8D%E9%A6%88%20%26%20Bug-715A8A?style=for-the-badge&amp;logo=github&amp;logoColor=white" height="40" alt="提出建议、反馈问题或报告 Bug" />
-  </a>
-  <a href="https://sniparc.mosuzo.com/zh-cn/changelog">
-    <img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97-3F7C73?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" height="40" alt="查看 SnipArc 更新日志" />
-  </a>
-  <a href="mailto:mosuzo.studio@gmail.com">
-    <img src="https://img.shields.io/badge/%E8%81%94%E7%B3%BB%E9%82%AE%E7%AE%B1-A75D5D?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" height="40" alt="发送邮件至 Mosuzo Studio" />
-  </a>
-</p>
-
-<br/>
-
-## 在 Ko-fi 上支持 SnipArc
-
-觉得好用的话，欢迎在 Ko-fi 支持我们；产品进展也会在那里更新。
-
-<p align="center">
-  <a href="https://ko-fi.com/mosuzo">
-    <img src="src/assets/images/readme/support_me_on_kofi_beige.png" width="180" alt="在 Ko-fi 上支持 SnipArc" />
-  </a>
-</p>
+遇到截图或安装问题，先看[问题排查](https://sniparc.mosuzo.com/zh-cn/guide/troubleshooting)。也可以[反馈问题](https://github.com/mosuzo-studio/SnipArc/issues)或[发邮件给我们](mailto:mosuzo.studio@gmail.com)。附上系统版本、SnipArc 版本和操作步骤，方便我们复现。
 
 ---
 
 <p align="center">
-  <a href="https://sniparc.mosuzo.com">
-    <img src="src/assets/images/readme/mosuzo-studio-logo.svg" width="24" align="middle" alt="Mosuzo Studio 标志" />
-  </a>
-  <strong>Mosuzo Studio</strong> · © 2026 保留所有权利<br/>
-  在 Windows 与 macOS 上截图、标注和贴图。
-</p>
-
-<p align="center">
-  <a href="https://sniparc.mosuzo.com">官网</a> ·
-  <a href="https://sniparc.mosuzo.com/zh-cn/versions">版本对比</a> ·
-  <a href="https://sniparc.mosuzo.com/zh-cn/changelog">更新日志</a> ·
-  <a href="https://sniparc.mosuzo.com/zh-cn/faq">常见问题</a> ·
+  <strong>Mosuzo Studio</strong> ·
   <a href="https://sniparc.mosuzo.com/zh-cn/privacy">隐私政策</a> ·
-  <a href="https://github.com/mosuzo-studio/SnipArc/issues">反馈与建议</a>
+  <a href="https://ko-fi.com/mosuzo">支持 SnipArc</a> ·
+  <a href="#sniparc">回到顶部 ↑</a>
 </p>

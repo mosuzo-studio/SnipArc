@@ -12,11 +12,11 @@
 
 - 当前源码参考：`D:\project\research_mosuzo\SnipArc`；网站现有实机素材来自 v7.20.9 实机截图。
 - v7.20.9 表示截图对应的软件版本，不自动等于最新正式发行版本；v7.20.8 更新条目保留为历史记录，不标为 Current。
-- 产品名称 SnipArc；适用于 Windows 和 macOS，并提供 Linux 体验版的截图与标注工具 / screenshot and annotation tool for Windows and macOS, with a Linux preview；Qt 原生实现。
+- 产品名称 SnipArc；适用于 Windows、macOS 和 Linux 的截图与标注工具 / screenshot and annotation tool for Windows, macOS and Linux；Qt 原生实现。
 - 支持 Windows 10 / 11（x64）以及 macOS 15.0 或更新版本（Intel 与 Apple Silicon）。首个面向用户的 macOS 版本为 v8.4.0。平台要求与打包方式依据 SnipArc 提交 `c6a4c458` 的 `macos/README.md` 和打包脚本。
-- 分发名称：Windows 安装版 / Windows installer（EXE）、Windows 便携版 / Windows portable（7z）、macOS 通用安装包 / macOS Universal DMG（Intel x86_64 与 Apple Silicon arm64 共用）、Linux 体验版 / Linux preview（x86_64 AppImage）。
+- 分发名称：Windows 安装版 / Windows installer（EXE）、Windows 便携版 / Windows portable（7z）、macOS 通用安装包 / macOS Universal DMG（Intel x86_64 与 Apple Silicon arm64 共用）、Linux 版 / Linux（x86_64 AppImage）。
 - 下载 Windows 版 / Download for Windows、下载 macOS 版 / Download for macOS 和下载 Linux 版 / Download for Linux 对应安装包直链。所有下载 / All downloads 导向平台选择页；前往 GitHub 下载页 / View downloads on GitHub 打开发行列表。按包型优先使用最新稳定版的正式附件，查询失败时使用 v8.4.4 附件。
-- Linux 下载提供 x86_64 AppImage 体验版。依据 [v8.4.2 发布说明](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.2)，Linux 体验版支持在 X11 和 Wayland 下截图、标注、复制、保存及贴图，可在没有系统托盘时使用控制窗口。Wayland 支持手动长截图，X11 可选取顶层窗口，GNOME Wayland 可通过选装扩展选取顶层窗口。主要测试环境为 Ubuntu 26.04 GNOME Wayland。
+- Linux 版支持 Wayland 和 X11 / supports Wayland and X11。面向满足运行要求的各 Linux 发行版提供同一个 x86_64 AppImage，兼容基线为 Ubuntu 24.04 x86_64，依据应用仓库的《SnipArc Linux 移植计划》和 Linux 发行说明。依据 [v8.4.2 发布说明](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.2)，Linux 支持在 X11 和 Wayland 下截图、标注、复制、保存及贴图，可在没有系统托盘时使用控制窗口。Wayland 支持手动长截图，X11 可选取顶层窗口，GNOME Wayland 可通过选装扩展选取顶层窗口。主要测试环境为 Ubuntu 26.04 GNOME Wayland。
 - 夸克网盘下载 / Download from Quark Drive 在首页和下载详情页均指向历次发布下载包的汇总分享页。用户进入 SnipArc 文件夹后可按版本查找所需的下载包。
 - 官网访问统计 / Website analytics 指通过自托管 Umami 统计官网页面浏览和下载链接点击。下载链接点击次数不代表安装包下载完成次数。
 - 官网访问统计也使用 Cloudflare Web Analytics 查看访问趋势和页面性能。访问 SnipArc 官网时，Microsoft Clarity 默认以无 Cookie 模式收集有限的交互数据，用于热力图 / heatmaps。只有访客明确允许会话统计后才启用 Clarity 统计 Cookie，以支持完整的会话录制 / session recordings。用户可从中英文页脚的「统计偏好 / Analytics preferences」进入隐私政策页修改选择。
@@ -31,6 +31,9 @@
 - v8.4.4 在最近 24 小时内使用过 SnipArc 且网络出口确认为中国大陆时，应用内更新下载优先使用腾讯云镜像。其余情况或镜像失败时使用 GitHub。此规则适用于应用内更新，官网安装包仍按 GitHub 正式发布附件解析。
 - v8.4.4 macOS 安装包包含 LaTeX 公式描边、贴图编辑工具栏定位和截图保存闪黑的修复。Linux AppImage 修复 Wayland 下贴图编辑工具栏多余的底板。发布附件与对应平台的验收记录按 SHA-256 核对。
 - v8.4.5 的二维码识别 / QR & barcode scanning 在 Windows、macOS 和 Linux 的截图和贴图中均可离线使用。贴图右键菜单中的「双击 / Double-click」可设为「切换缩略图 / Toggle thumbnail」，再次双击恢复之前的缩放比例。较大的 AI 模型可在设置中独立下载。对应 [Issue #3](https://github.com/mosuzo-studio/SnipArc/issues/3) 和 [Issue #4](https://github.com/mosuzo-studio/SnipArc/issues/4)。
+- README 可用「截图快、功能丰富、安装包轻巧」/ “Fast capture, a full set of tools, and a lightweight installer”。速度以「优雅简洁」框选松手即复制和「所见即所得」在选区内标注为例。各平台的功能范围分别说明。
+- [v8.4.5 正式附件](https://github.com/mosuzo-studio/SnipArc/releases/expanded_assets/v8.4.5)按 GitHub 显示，Windows x64 安装版 / Windows x64 installer 为 13.8 MB，Windows x64 便携版 / Windows x64 portable 为 11.6 MB。可概括为「10 MB 级」，注明平台和实际体积，链接到对应版本的正式附件。离线 AI 组件单独下载。其他平台和版本的体积按各自附件核实。
+- README 的 macOS 桌面与功能截图来自应用仓库 `docs/media/macos/` 的中英文实拍素材。Linux 截图与标注示例取自 SnipArc v8.4.5 在 Ubuntu 26.04 LTS 虚拟机的 GNOME Wayland 桌面实测。中英文版分别展示对应语言的系统「关于」/ About 页面。
 - 从 v8.4.1 起，SnipArc 内置图片查看与编辑 / Image viewer & editor。macOS 用户打开通用安装包后，将 SnipArc 拖入「应用程序」。v8.4.0 中同时安装 SnipArc 与 ImagePerch 的步骤仅适用于该历史版本。
 - macOS 提供区域与窗口截图、标注、贴图、离线 OCR 及图片翻译。图片翻译需要联网及可用服务，AI 抠图与 AI 擦图取决于可用运行库和模型。长截图、录屏与 GIF 录制、系统音频采集、子控件识别及 WindowSift 属于平台差异。
 - 安装版与便携版是分发方式，不据此推断授权与功能差异。不展示未经核实的 Lite/Standard 比较、免费期限、安装包大小或未来平台路线图。

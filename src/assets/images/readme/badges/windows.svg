@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="24" viewBox="0 0 136 24">
+  <title>Windows 10 / 11</title>
+  <rect width="136" height="24" rx="4" fill="#226bb4"/>
+  <path fill="#343a46" d="M4 0H86v24H4a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4Z"/>
+  <g transform="translate(8 5)"><path fill="#fff" d="M0 0h6.4v6.4H0zm7.6 0H14v6.4H7.6zM0 7.6h6.4V14H0zm7.6 0H14V14H7.6z"/></g>
+  <g font-family="Segoe UI, Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="600" fill="#fff" text-anchor="middle" font-size="12">
+    <text x="54" y="16.5">Windows</text>
+    <text x="111" y="16.5">10 / 11</text>
+  </g>
+</svg>
