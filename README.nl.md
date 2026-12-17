@@ -1,344 +1,181 @@
 <p align="center">
-  <img src="src/assets/favicons/favicon.svg" width="88" alt="SnipArc-logo" />
+  <img src="src/assets/favicons/favicon.svg" width="76" alt="SnipArc-logo" />
 </p>
 
 <h1 align="center">SnipArc</h1>
 
 <p align="center">
-  <strong>Leg nauwkeurig vast. Leg helder uit. Blijf doorwerken.</strong><br/>
-  Schermafbeelding · Lange schermafbeelding · Vastpinnen op bureaublad · Schermopname & GIF · Offline OCR · AI-uitsnede & AI-gum
-</p>
-
-<p align="center">
-  Een Windows-app voor vastleggen: snel geschoten, snel geannoteerd, altijd binnen handbereik;<br/>
-  direct kopiëren, of meteen annoteren.
-</p>
-
-<p align="center">
-  <a href="https://sniparc.mosuzo.com"><img src="https://img.shields.io/badge/Website-sniparc.mosuzo.com-8172b3?style=for-the-badge" height="40" alt="Bezoek de officiële SnipArc-website" /></a>
-  <a href="https://sniparc.mosuzo.com/nl/faq"><img src="https://img.shields.io/badge/FAQ-4c72b0?style=for-the-badge" height="40" alt="Bekijk de FAQ" /></a>
-  <a href="https://sniparc.mosuzo.com/nl/changelog"><img src="https://img.shields.io/badge/Updates-3F7C73?style=for-the-badge" height="40" alt="Bekijk de updates van SnipArc" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases"><img src="https://img.shields.io/github/v/release/mosuzo-studio/SnipArc?display_name=tag&label=Release&color=4c72b0" alt="Nieuwste versie" /></a>
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases"><img src="https://img.shields.io/github/downloads/mosuzo-studio/SnipArc/total?label=downloads&color=dd8452" alt="Totale downloads" /></a>
-  <img src="https://img.shields.io/badge/platform-Windows_10%2F11%2B-748aa0?logo=windows&logoColor=white" alt="Windows 10/11+" />
-  <img src="https://img.shields.io/badge/languages-15-55a868" alt="15 interfacetalen" />
-</p>
-
-<p align="center">
+  <img src="src/assets/images/readme/icons/language.svg" width="17" align="absmiddle" alt="" />
   <a href="README.md">English</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
   <a href="README.ja.md">日本語</a> ·
-  <a href="README.pt-BR.md">Português (Brasil)</a> ·
-  <a href="README.es.md">Español</a> ·
+  <a href="README.pt-BR.md">Português&nbsp;(Brasil)</a> ·
+  <a href="README.es.md">Español</a><br />
   <a href="README.de.md">Deutsch</a> ·
   <a href="README.fr.md">Français</a> ·
   <a href="README.it.md">Italiano</a> ·
   <a href="README.ko.md">한국어</a> ·
   <a href="README.ru.md">Русский</a> ·
   <a href="README.ar.md">العربية</a> ·
-  <strong><a href="README.nl.md">Nederlands</a></strong> ·
+  <strong>Nederlands</strong> ·
   <a href="README.pl.md">Polski</a> ·
   <a href="README.sv.md">Svenska</a>
 </p>
 
-<br/>
+<p align="center">
+  <strong>Snel vastleggen, volop gereedschap en een klein installatiebestand.</strong><br />
+  Scrollopname · Vastmaken op het bureaublad · Schermopname · Offline OCR · Achtergronden en objecten verwijderen met AI
+</p>
 
 <p align="center">
-  <strong>SnipArc downloaden</strong> · Windows 10 / 11 (64-bit)
+  Selecteer een gebied op Windows, macOS of Linux. Laat de muisknop los om het te kopiëren of voeg eerst markeringen toe.<br />
+  Het installatiebestand voor Windows x64 is maar <strong>13,8&nbsp;MB</strong>.
 </p>
 
 <p align="center">
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases" target="_self"><img src="https://img.shields.io/badge/GitHub_Releases-Meer_versies-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" height="40" alt="Meer versies op GitHub Releases" /></a>
+  <a href="https://sniparc.mosuzo.com/nl"><img src="src/assets/images/readme/badges/website.svg" width="217" alt="Website van SnipArc · sniparc.mosuzo.com" /></a>
+  <a href="https://sniparc.mosuzo.com/nl/download"><img src="src/assets/images/readme/badges/download.nl.svg" width="142" alt="Downloaden" /></a>
+  <a href="https://sniparc.mosuzo.com/nl/faq"><img src="src/assets/images/readme/badges/faq.nl.svg" width="174" alt="Veelgestelde vragen" /></a>
+  <a href="https://sniparc.mosuzo.com/nl/changelog"><img src="src/assets/images/readme/badges/changelog.nl.svg" width="138" alt="Wat is er nieuw" /></a>
 </p>
-
-<details open>
-<summary><strong>🧭 Snelle navigatie</strong></summary>
-
-| Wat het doet | Meer weten | Aan de slag |
-| --- | --- | --- |
-| [Kernfuncties](#kernfuncties): Schermafbeelding · Lange schermafbeelding · Vastpinnen op bureaublad · Schermopname & GIF · Offline OCR · AI-uitsnede & AI-gum<br/>[Meer functies](#meer-functies): annotatie en afscherming · Emoji-stickers · Presentatiemodus · donkere modus · meerdere monitoren | [Gemaakt voor het werk na elke schermafbeelding](#gemaakt-voor-het-werk-na-elke-schermafbeelding)<br/>[FAQ](#faq)<br/>[Windows-workflow](#een-gerichte-windows-workflow)<br/>[Privacy en controle](#privacy-en-controle)<br/>[Ondersteunde talen](#ondersteunde-talen) | [Download en edities](#download-en-edities)<br/>[Ondersteuning en feedback](#ondersteuning-en-feedback)<br/>[Steun SnipArc op Ko-fi](#steun-sniparc-op-ko-fi) |
-
-</details>
-
-> **Drie stappen om te beginnen:** ① installeren → ② op `F1` drukken en het gebied afbakenen → ③ annoteren en kopiëren, of op `F3` drukken om de opname op je bureaublad vast te pinnen.
-
-<figure>
-  <img src="src/assets/images/readme/01-overview.png" alt="SnipArc-overzicht" />
-  <p align="center"><strong>SnipArc in één oogopslag.</strong> Van schermafbeeldingen en lange pagina’s tot vastpinnen, opnemen, tekstextractie en AI-afwerking — alles in één venster.</p>
-</figure>
-
-<br/>
-
-## Gemaakt voor het werk na elke schermafbeelding
-
-Het moeilijke zit zelden in het vastleggen zelf — het zit in alles daarna: annoteren, afschermen, een lange pagina aan elkaar zetten, tekst eruit halen, een referentie in het zicht houden. SnipArc brengt dat werk samen in één flow, zodat een opname klaar is zodra je hem maakt.
-
-- **Geen tweede ronde nodig:** annoteer, scherm af en vergroot vanuit dezelfde werkbalk
-- **Alles wat lang is in één afbeelding:** lange pagina’s, chats en documenten, automatisch samengevoegd
-- **Referenties blijven in zicht:** druk op `F3` om een opname bovenop vast te pinnen terwijl je werkt
-
-Veelgebruikte toepassingen: productfeedback, bugmeldingen, tutorials en documentatie, supportreacties, designreviews en demo’s.
-
-<br/>
-
-## Kernfuncties
-
-### 📸 Schermafbeelding · Eén toets, precies het juiste kader
-
-Druk op `F1`; beweeg de muis en SnipArc klikt vast op het venster of de knop eronder — daarna stel je de randen bij met de loep.
-
-- Pijlen, nummering, tekst en mozaïek, direct toegepast
-- Vaste afmetingen, verhouding, coördinaten en vertraging voor herhaalbare opnamen
-
-<sub>**Details:** het automatisch vastklikken op vensters en UI-elementen, bijstellen tot op de pixel, opgeslagen voorinstellingen en vertraagde opname.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/02-smart-capture.png" alt="SnipArc slim vastleggen en annoteren" />
-  <p align="center"><strong>Slim vastleggen.</strong> Kies een venster of element en annoteer direct in de werkbalk.</p>
-</figure>
-
-> **Twee manieren om af te ronden — wissel wanneer je wilt**
->
-> **Strak en simpel:** direct gekopieerd zodra je loslaat; de melding rechtsonder opent de editor. **Direct annoteren:** de werkbalk verschijnt met de selectie, zodat je eerst tekent en dan kopieert. Je vindt beide in Instellingen → Schermafbeelding.
-
-<figure>
-  <img src="src/assets/images/readme/12-two-modes.png" alt="SnipArc twee manieren om af te ronden: Strak en simpel en Direct annoteren" />
-  <p align="center"><strong>Twee manieren om af te ronden.</strong> Links: Strak en simpel; rechts: Direct annoteren.</p>
-</figure>
-
-### 📜 Lange schermafbeelding · Een pagina langer dan het scherm, in één opname
-
-Lange pagina’s, lange chats en complete documenten — van boven tot onder vastgelegd in één afbeelding.
-
-- Laat automatisch scrollen of scroll zelf — elk beeld wordt onderweg vastgelegd
-- Aangrenzende beelden worden op elkaar afgestemd en samengevoegd, zodat er geen zichtbare naden zijn
-- Live voorbeeld van het samenvoegen: stop zodra alles erin staat
-
-<sub>**Details:** gemaakt voor lange webpagina’s, chatgesprekken en complete documenten; het resultaat gaat direct naar documentatie en issues.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/09-longshot.png" alt="SnipArc lange schermafbeelding" />
-  <p align="center"><strong>Lange schermafbeelding.</strong> Lange pagina’s en chats, aan elkaar gezet tot één afbeelding.</p>
-</figure>
-
-### 📌 Vastpinnen op bureaublad · Referenties bovenop, werk ernaast verder
-
-Druk op `F3` om een opname bovenop alles te houden — vergelijk en raadpleeg zonder van venster te wisselen.
-
-- Schalen, roteren, transparant maken en doorklikken
-- Dubbelklik schakelt tussen de oorspronkelijke grootte en de miniatuur; de laatst gesloten vastgepinde opname zet je met één klik terug
-
-<sub>**Details:** sleep elke rand of hoek om te schalen met vergrendelde beeldverhouding; vastgepinde opnamen blijven boven je vensters en blokkeren nooit je klikken.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/10-pin.png" alt="SnipArc vastpinnen op bureaublad" />
-  <p align="center"><strong>Vastpinnen op bureaublad.</strong> Houd referenties bovenop terwijl je werkt.</p>
-</figure>
-
-### 🎬 Schermopname & GIF · Neem op in 4K, zo lang als nodig is
-
-Maak van «moeilijk uit te leggen» een opname die iedereen kan volgen.
-
-- 720p / 1080p / 2K / 4K bij 30 of 60 fps, zonder tijdslimiet
-- Cursor- en klikaccenten; exporteer naar MP4 of een lichtgewicht GIF
-
-<sub>**Details:** GIF’s blijven klein genoeg voor documentatie, issues en chat, en de hoge resoluties blijven scherp op HiDPI-schermen.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/11-recording.png" alt="SnipArc schermopname en GIF-export" />
-  <p align="center"><strong>Schermopname & GIF.</strong> Laat het één keer zien in plaats van het twee keer uit te leggen.</p>
-</figure>
-
-### 🔍 Offline OCR & beeldvertaling · Zet pixels weer om in tekst
-
-- **Offline OCR:** meerdere talen, in één keer kopiëren en plakken
-- **Beeldvertaling:** lees buitenlandse schermafbeeldingen in je eigen taal
-- **QR- en barcodes scannen:** links, Wi-Fi, contacten en productcodes
-
-<sub>**Details:** de herkenning draait op je apparaat, en resultaten staan met één klik op het klembord.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/04-ocr-translation.png" alt="SnipArc offline OCR en beeldvertaling" />
-  <p align="center"><strong>Offline OCR & beeldvertaling.</strong> Extraheer en vertaal zonder de opnameflow te verlaten.</p>
-</figure>
-
-### ✨ AI-uitsnede & AI-gum · AI die je schermafbeelding voor je afmaakt
-
-- **AI-uitsnede:** personen, producten, logo’s — binnen enkele seconden een transparante PNG
-- **AI-gum:** ruim rommel en watermerken op; AI herstelt wat erachter zat
-
-<sub>**Details:** beide draaien op lokale modellen — de originele afbeelding wordt nooit geüpload. Uitsnedes kun je kopiëren of opslaan als transparante PNG.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/05-ai-cutout.png" alt="SnipArc AI-uitsnede" />
-  <p align="center"><strong>AI-uitsnede.</strong> Onderwerp en achtergrond in één stap gescheiden.</p>
-</figure>
-
-<br/>
-
-## Meer functies
-
-### 🖊️ Annotatie en afscherming
-
-Pijlen, tekst, penseel, markeerstift, nummering en loep; mozaïek en Gaussiaanse vervaging voor alles wat privé moet blijven.
-
-<sub>**Details:** annotaties kun je verplaatsen, schalen en roteren, met ongedaan maken en opnieuw uitvoeren wanneer je van gedachten verandert.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/03-annotation-redaction.png" alt="SnipArc annotatie- en afschermingstools" />
-  <p align="center"><strong>Annotatie en afscherming.</strong> Leg stappen duidelijk uit en houd gevoelige delen privé.</p>
-</figure>
-
-### 😀 Emoji-stickers
-
-Honderden stickers, overal te schalen en te plaatsen — een beetje plezier, en veel meer nadruk.
-
-<figure>
-  <img src="src/assets/images/readme/06-emoji-stickers.png" alt="SnipArc Emoji-stickers" />
-  <p align="center"><strong>Emoji-stickers.</strong> Trek de blik precies naar wat belangrijk is.</p>
-</figure>
-
-### 🖥️ Presentatiemodus
-
-Druk op `Pause` om rommel op te ruimen voor een demo of een opname; daarna wordt alles weer teruggezet.
-
-<figure>
-  <img src="src/assets/images/readme/07-presentation-mode.png" alt="SnipArc presentatiemodus" />
-  <p align="center"><strong>Presentatiemodus.</strong> Eén druk om het bureaublad op te ruimen, één druk om het terug te draaien.</p>
-</figure>
-
-### 🧰 Kleine details
-
-- **Beeldviewer en editor:** open opnamen in een eigen venster — blader door de map, zoom in en retoucheer
-- **Meerdere monitoren en HiDPI:** één coördinatenstelsel over alle schermen; blijft scherp op hoog-DPI-schermen
-- **Donkere modus:** volg het systeem of kies je eigen thema
-- **Exporteren en personaliseren:** snel opslaan, automatisch opslaan en sjablonen voor bestandsnamen; aangepaste sneltoetsen, taal, lettertypen en opstarten
-
-<br/>
-
-## FAQ
-
-**Heb ik een internetverbinding nodig?**
-Schermafbeeldingen en het bewerken ervan gebeuren op je pc; offline OCR, AI-uitsnede en AI-gum draaien ook op je apparaat.
-
-**Welke sneltoetsen gebruikt het?**
-`F1` schermafbeelding · `F3` vastpinnen · `Pause` presentatiemodus.
-
-**Hoe leg ik een lange pagina vast?**
-Schakel over naar Lange schermafbeelding en scroll — de beelden worden automatisch aan elkaar gezet tot één afbeelding.
-
-Meer antwoorden vind je in de [FAQ op de website](https://sniparc.mosuzo.com/nl/faq).
-
-<br/>
-
-## Een gerichte Windows-workflow
-
-1. Annoteer meteen (Direct annoteren), of kopieer eerst en bewerk later (Strak en simpel).
-2. Lange inhoud leg je vast met Lange schermafbeelding; voor een demo neem je een clip op met Schermopname & GIF.
-3. Sla op, kopieer of deel; druk op `F3` als je de opname naast je wilt hebben.
-
-<br/>
-
-## Privacy en controle
-
-Schermafbeeldingen worden lokaal opgeslagen; offline OCR, AI-uitsnede en AI-gum draaien op je apparaat, zodat die verwerking je schermafbeeldingen niet uploadt. Lees het [privacybeleid](https://sniparc.mosuzo.com/nl/privacy) voor de details.
-
-<br/>
-
-## Ondersteunde talen
-
-SnipArc wordt geleverd met **15 interfacetalen**:
-
-<p>
-  <kbd>Engels</kbd>
-  <kbd>Vereenvoudigd Chinees</kbd>
-  <kbd>Traditioneel Chinees</kbd>
-  <kbd>Japans</kbd>
-  <kbd>Braziliaans Portugees</kbd>
-  <kbd>Spaans</kbd>
-  <kbd>Duits</kbd>
-  <kbd>Frans</kbd>
-  <kbd>Italiaans</kbd>
-  <kbd>Koreaans</kbd>
-  <kbd>Russisch</kbd>
-  <kbd>Arabisch</kbd>
-  <kbd>Nederlands</kbd>
-  <kbd>Pools</kbd>
-  <kbd>Zweeds</kbd>
-</p>
-
-<br/>
-
-## Trefwoorden
-
-SnipArc; SnipArc AI; Mosuzo Studio; schermafbeeldingstool; scrollende schermafbeelding; lange schermafbeelding; schermafbeeldingen annoteren; vastpinnen op bureaublad; schermopname; GIF-opname; AI-uitsnede; AI-gum; offline OCR; beeldvertaling
-
-<br/>
-
-## Download en edities
 
 <p align="center">
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases" target="_self">
-    <img src="src/assets/images/readme/github-releases-badge.nl.svg" height="44" alt="Meer versies op GitHub Releases" />
-  </a>
+  <img src="src/assets/images/readme/icons/features.svg" width="17" align="absmiddle" alt="" /> <strong>Inhoud</strong> &ensp;
+  <a href="#schermafbeeldingen">Schermafbeeldingen</a> ·
+  <a href="#functies">Functies</a> ·
+  <a href="#downloads">Downloads</a> ·
+  <a href="#hulp-en-feedback">Hulp</a>
 </p>
 
-> **Systeemvereisten:** Windows 10 / 11 (64-bit).
->
-> **Edities:** Standard en Lite — zie de [versievergelijking](https://sniparc.mosuzo.com/nl/versions).
-
-<br/>
-
-## Ondersteuning en feedback
-
-Vragen, suggesties en feedback zijn altijd welkom.
+<table>
+  <tr>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#windows"><img src="src/assets/images/readme/badges/windows.svg" width="117" alt="Windows 10 / 11" /></a><br />
+      <a href="#windows"><img src="src/assets/images/real/windows-8.4.1/live-annotation.en.png" width="100%" alt="Wandelkaart in SnipArc op Windows met een pijl en nummers bij de afstand en de hoogtemeters" /></a><br />
+      <sub>Deel de route</sub>
+    </td>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#macos"><img src="src/assets/images/readme/badges/macos.svg" width="95" alt="macOS 15+" /></a><br />
+      <a href="#macos"><img src="src/assets/images/real/macos/desktop.en.webp" width="100%" alt="Lentepalet naast de lijst met papier en inkt op het bureaublad van macOS" /></a><br />
+      <sub>Vergelijk kleuren</sub>
+    </td>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#linux"><img src="src/assets/images/readme/badges/linux.svg" width="130" alt="Linux · Wayland en X11" /></a><br />
+      <a href="#linux"><img src="src/assets/images/real/linux/ubuntu-26.04-annotation.en.png" width="100%" alt="SnipArc markeert de systeemversie in de instellingen van Ubuntu 26.04 LTS met nummers en een pijl" /></a><br />
+      <sub>Wijs de weg</sub>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <a href="https://sniparc.mosuzo.com">
-    <img src="src/assets/images/readme/official-website-badge.svg" height="40" alt="Bezoek de officiële SnipArc-website" />
-  </a>
-  <a href="https://github.com/mosuzo-studio/SnipArc/issues">
-    <img src="https://img.shields.io/badge/Feedback%20%26%20bugs-715A8A?style=for-the-badge&amp;logo=github&amp;logoColor=white" height="40" alt="Deel feedback of meld een bug" />
-  </a>
-  <a href="https://sniparc.mosuzo.com/nl/changelog">
-    <img src="https://img.shields.io/badge/Updates-3F7C73?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" height="40" alt="Bekijk de updates van SnipArc" />
-  </a>
-  <a href="mailto:mosuzo.studio@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail%20ons-A75D5D?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" height="40" alt="E-mail Mosuzo Studio" />
-  </a>
+  Gebruik je SnipArc graag? <a href="https://github.com/mosuzo-studio/SnipArc"><strong>⭐ Geef het project een ster op GitHub</strong></a>. Je steun betekent veel voor mij!
 </p>
 
-<br/>
+## Schermafbeeldingen
 
-## Steun SnipArc op Ko-fi
+### Windows
 
-Als SnipArc je werk makkelijker maakt, steun ons dan op Ko-fi — we delen daar ook ontwikkelupdates.
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Hoe ver is het lopen?** Markeer de afstand van 8,4 km en de 420 hoogtemeters op de kaart en stuur die naar de groep.
 
-<p align="center">
-  <a href="https://ko-fi.com/mosuzo">
-    <img src="src/assets/images/readme/support_me_on_kofi_beige.png" width="180" alt="Steun SnipArc op Ko-fi" />
-  </a>
-</p>
+![Wandelkaart in SnipArc op Windows met een pijl en nummers bij de afstand en de hoogtemeters](src/assets/images/real/windows-8.4.1/live-annotation.en.png)
+
+<img src="src/assets/images/readme/icons/scroll.svg" width="21" align="absmiddle" alt="" /> **Waar kunnen we uitrusten?** Leg met een scrollopname alle herkenningspunten en rustplaatsen uit het wandelverslag in één afbeelding vast.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="src/assets/images/real/windows-8.4.1/scrolling-capture-active.en.png" width="100%" alt="Wandelverslag op Windows met rechts tijdens het scrollen een voorbeeld van de samengevoegde delen" /><br />
+      <sub>Kijk mee tijdens het scrollen</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="src/assets/images/real/windows-8.4.1/scrolling-capture.en.png" width="100%" alt="Volledig wandelverslag in het voorbeeldvenster van Windows, klaar om als één PNG te bewaren" /><br />
+      <sub>Bewaar de hele route</sub>
+    </td>
+  </tr>
+</table>
+
+### macOS
+
+<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **Kies de kleuren voor de voorjaarscollectie** Zet de kleurstalen naast je materiaallijst om te zien welke inkt bij het papier past.
+
+![Lentepalet naast de lijst met papier en inkt op het bureaublad van macOS](src/assets/images/real/macos/desktop.en.webp)
+
+<table>
+  <tr>
+    <td width="39.4%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="Vier vastgemaakte kleurstalen naast de materiaallijst op macOS" /><br />
+      <strong>Vastmaken</strong><br />
+      <sub>Vergelijk inkten</sub>
+    </td>
+    <td width="29.2%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="Uitnodiging voor een workshop op macOS met de begintijd en de reserveringsknop in het rood" /><br />
+      <strong>Markeren</strong><br />
+      <sub>Geef de tijd aan</sub>
+    </td>
+    <td width="31.4%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="Verzamelplaats, tijd en benodigdheden uit veldnotities gehaald met offline OCR op macOS" /><br />
+      <strong>Tekst kopiëren</strong><br />
+      <sub>Tijd van de afspraak</sub>
+    </td>
+  </tr>
+</table>
+
+### Linux
+
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Laat zien waar de systeemversie staat** Nummer de stappen in de instellingen van Ubuntu en wijs de versie op de pagina Info aan met een pijl.
+
+![SnipArc markeert de systeemversie in de instellingen van Ubuntu 26.04 LTS met nummers en een pijl](src/assets/images/real/linux/ubuntu-26.04-annotation.en.png)
+
+<p align="center"><sub>Virtuele machine met Ubuntu 26.04 LTS · GNOME Wayland</sub></p>
+
+<img src="src/assets/images/readme/icons/qr.svg" width="21" align="absmiddle" alt="" /> **Lees een kaartje op je scherm** Kopieer de toegangscode uit de QR-code op het kaartje voor de sterrenkijkavond. Je vindt het resultaat terug in de scangeschiedenis van deze sessie.
+
+![Toegangskaartje en offline gelezen QR-code op Linux met de toegangscode geselecteerd](src/assets/images/real/linux/qr-scan.en.png)
+
+## Functies
+
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Schermafbeeldingen en markeringen** Kopieer zodra je de muisknop loslaat of voeg eerst pijlen, nummers en mozaïek toe.
+
+<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **Vastmaken op het bureaublad** Kies **Miniatuurweergave wisselen** voor dubbelklikken om een voorbeeld te verkleinen of weer te vergroten.
+
+<img src="src/assets/images/readme/icons/record.svg" width="21" align="absmiddle" alt="" /> **Schermopname** Neem op Windows een uitleg op als MP4 of maak een kort, herhalend GIF-bestand.
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **Offline OCR** Kopieer tekst uit een schermafbeelding of markeer een zin op een vastgemaakte afbeelding.
+
+<img src="src/assets/images/readme/icons/ai.svg" width="21" align="absmiddle" alt="" /> **Achtergronden en objecten verwijderen met AI** Verwijder ze op je eigen computer met de [offline AI-onderdelen (EN)](https://sniparc.mosuzo.com/guide/troubleshooting#offline-ai).
+
+<img src="src/assets/images/readme/icons/translate.svg" width="21" align="absmiddle" alt="" /> **Afbeeldingen vertalen** SnipArc stuurt de afbeelding naar de online vertaaldienst die je kiest.
+
+Bewaar een gebied met **Aangepaste schermopname** en verander de volgorde van de knoppen op de **werkbalk**. Voeg met de **afbeeldingseditor** tekst en **LaTeX-formules** toe aan bestaande afbeeldingen.
+
+<img src="src/assets/images/readme/icons/website.svg" width="17" align="absmiddle" alt="" /> [Ontdek meer functies op de website](https://sniparc.mosuzo.com/nl/#features) · [Bekijk de ondersteuning per platform](#downloads)
+
+## Downloads
+
+Op alle drie de platforms kun je schermafbeeldingen maken, markeren en vastmaken en offline QR- en streepjescodes lezen. Windows en macOS bieden ook offline OCR, beeldvertaling en AI om achtergronden en objecten te verwijderen.
+
+Dezelfde AppImage werkt op alle compatibele x86_64-distributies van Linux en ondersteunt **Wayland en X11**.
+
+| Kies je platform                                                                                                                                                                                                              | Eerste schermafbeelding                                                                                                  |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| <img src="src/assets/images/readme/icons/windows.svg" width="18" align="absmiddle" alt="" /> [Windows 10 / 11](https://sniparc.mosuzo.com/nl/download#windows-download)<br /><sub>x64 · Installatie of draagbare versie</sub> | Druk op <kbd>F1</kbd> en selecteer een gebied. Je kunt ook een scrollopname maken of het scherm opnemen als MP4 of GIF.  |
+| <img src="src/assets/images/readme/icons/macos.svg" width="18" align="absmiddle" alt="" /> [macOS 15+](https://sniparc.mosuzo.com/nl/download#macos)<br /><sub>Intel · Apple Silicon</sub>                                    | Sleep SnipArc naar Apps. Kies Schermafbeelding in de menubalk en geef de gevraagde toestemming.                          |
+| <img src="src/assets/images/readme/icons/linux.svg" width="19" align="absmiddle" alt="" /> [Linux](https://sniparc.mosuzo.com/nl/download#linux)<br /><sub>x86_64 · AppImage<br />Wayland · X11</sub>                         | Klik op Vastleggen in het bedieningsvenster. Onder Wayland kun je handmatig scrollen om een lange pagina vast te leggen. |
+
+<img src="src/assets/images/readme/icons/download.svg" width="17" align="absmiddle" alt="" /> **[Windows x64](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5)**　Het installatiebestand is 13,8 MB en het archief met de draagbare versie 11,6 MB. Download de offline AI-onderdelen zo nodig apart.
+
+<img src="src/assets/images/readme/icons/guide.svg" width="17" align="absmiddle" alt="" /> [Snel aan de slag](https://sniparc.mosuzo.com/nl/guide) · [Sneltoetsen](https://sniparc.mosuzo.com/nl/guide/shortcuts) · [Linux-handleiding (EN)](https://sniparc.mosuzo.com/guide#linux-appimage) · <img src="src/assets/images/readme/icons/github.svg" width="17" align="absmiddle" alt="" /> [Downloads op GitHub](https://github.com/mosuzo-studio/SnipArc/releases)
+
+## Hulp en feedback
+
+Bekijk de [hulp bij problemen](https://sniparc.mosuzo.com/nl/guide/troubleshooting), [meld een probleem](https://github.com/mosuzo-studio/SnipArc/issues) of [stuur ons een e-mail](mailto:mosuzo.studio@gmail.com). Vermeld je besturingssysteem, de versie van SnipArc en de stappen om het probleem te herhalen.
 
 ---
 
 <p align="center">
-  <a href="https://sniparc.mosuzo.com">
-    <img src="src/assets/images/readme/mosuzo-studio-logo.svg" width="24" align="middle" alt="Mosuzo Studio-logo" />
-  </a>
-  <strong>Mosuzo Studio</strong> · © 2026 Alle rechten voorbehouden<br/>
-  Gemaakt voor Windows, om schermafbeeldingen, visuele uitleg en referenties op het bureaublad sneller te maken.
-</p>
-
-<p align="center">
-  <a href="https://sniparc.mosuzo.com">Website</a> ·
-  <a href="https://sniparc.mosuzo.com/nl/versions">Versies</a> ·
-  <a href="https://sniparc.mosuzo.com/nl/changelog">Updates</a> ·
-  <a href="https://sniparc.mosuzo.com/nl/faq">FAQ</a> ·
-  <a href="https://sniparc.mosuzo.com/nl/privacy">Privacy</a> ·
-  <a href="https://github.com/mosuzo-studio/SnipArc/issues">Feedback</a>
+  <strong>Mosuzo Studio</strong> ·
+  <a href="https://sniparc.mosuzo.com/privacy">Privacy</a> ·
+  <a href="https://ko-fi.com/mosuzo">Steun SnipArc</a> ·
+  <a href="#sniparc">Terug naar boven ↑</a>
 </p>

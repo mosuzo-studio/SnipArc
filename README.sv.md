@@ -1,39 +1,17 @@
 <p align="center">
-  <img src="src/assets/favicons/favicon.svg" width="88" alt="SnipArc-logotyp" />
+  <img src="src/assets/favicons/favicon.svg" width="76" alt="SnipArcs logotyp" />
 </p>
 
 <h1 align="center">SnipArc</h1>
 
 <p align="center">
-  <strong>Fånga exakt. Förklara tydligt. Fortsätt arbeta.</strong><br/>
-  Skärmbild · Rullande skärmbild · Fäst på skrivbordet · Skärminspelning & GIF · Offline-OCR · AI-frilägg och AI-radering
-</p>
-
-<p align="center">
-  En Windows-app för skärmbilder: fånga snabbt, markera snabbt, ha den nära till hands;<br/>
-  kopiera direkt, eller anteckna på en gång.
-</p>
-
-<p align="center">
-  <a href="https://sniparc.mosuzo.com"><img src="https://img.shields.io/badge/Webbplats-sniparc.mosuzo.com-8172b3?style=for-the-badge" height="40" alt="Besök SnipArcs officiella webbplats" /></a>
-  <a href="https://sniparc.mosuzo.com/sv/faq"><img src="https://img.shields.io/badge/Vanliga%20fr%C3%A5gor-4c72b0?style=for-the-badge" height="40" alt="Läs vanliga frågor" /></a>
-  <a href="https://sniparc.mosuzo.com/sv/changelog"><img src="https://img.shields.io/badge/Uppdateringar-3F7C73?style=for-the-badge" height="40" alt="Läs SnipArcs uppdateringar" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases"><img src="https://img.shields.io/github/v/release/mosuzo-studio/SnipArc?display_name=tag&label=Release&color=4c72b0" alt="Senaste versionen" /></a>
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases"><img src="https://img.shields.io/github/downloads/mosuzo-studio/SnipArc/total?label=Nedladdningar&color=dd8452" alt="Totalt antal nedladdningar" /></a>
-  <img src="https://img.shields.io/badge/platform-Windows_10%2F11%2B-748aa0?logo=windows&logoColor=white" alt="Windows 10/11+" />
-  <img src="https://img.shields.io/badge/languages-15-55a868" alt="15 gränssnittsspråk" />
-</p>
-
-<p align="center">
+  <img src="src/assets/images/readme/icons/language.svg" width="17" align="absmiddle" alt="" />
   <a href="README.md">English</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
   <a href="README.ja.md">日本語</a> ·
-  <a href="README.pt-BR.md">Português (Brasil)</a> ·
-  <a href="README.es.md">Español</a> ·
+  <a href="README.pt-BR.md">Português&nbsp;(Brasil)</a> ·
+  <a href="README.es.md">Español</a><br />
   <a href="README.de.md">Deutsch</a> ·
   <a href="README.fr.md">Français</a> ·
   <a href="README.it.md">Italiano</a> ·
@@ -42,303 +20,162 @@
   <a href="README.ar.md">العربية</a> ·
   <a href="README.nl.md">Nederlands</a> ·
   <a href="README.pl.md">Polski</a> ·
-  <strong><a href="README.sv.md">Svenska</a></strong>
-</p>
-
-<br/>
-
-<p align="center">
-  <strong>Ladda ned SnipArc</strong> · Windows 10 / 11 (64-bit)
+  <strong>Svenska</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases" target="_self"><img src="https://img.shields.io/badge/GitHub_Releases-Fler_versioner-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" height="40" alt="Fler versioner på GitHub Releases" /></a>
+  <strong>Snabba skärmbilder, många verktyg och en liten installationsfil.</strong><br />
+  Rullande skärmbild · Fäst på skrivbordet · Skärminspelning · OCR offline · Frilägg och radera med AI
 </p>
-
-<details open>
-<summary><strong>🧭 Snabbnavigering</strong></summary>
-
-| Vad den gör | Läs mer | Kom igång |
-| --- | --- | --- |
-| [Grundfunktioner](#grundfunktioner): Skärmbild · Rullande skärmbild · Fäst på skrivbordet · Skärminspelning & GIF · Offline-OCR · AI-frilägg och AI-radering<br/>[Fler funktioner](#fler-funktioner): anteckningar och maskning · Emoji-klistermärken · Presentationsläge · mörkt läge · flera bildskärmar | [Byggd för arbetet efter varje skärmbild](#byggd-för-arbetet-efter-varje-skärmbild)<br/>[Vanliga frågor](#vanliga-frågor)<br/>[Ett fokuserat Windows-arbetsflöde](#ett-fokuserat-windows-arbetsflöde)<br/>[Integritet och kontroll](#integritet-och-kontroll)<br/>[Språk som stöds](#språk-som-stöds) | [Hämtning och utgåvor](#hämtning-och-utgåvor)<br/>[Support och feedback](#support-och-feedback)<br/>[Stöd SnipArc på Ko-fi](#stöd-sniparc-på-ko-fi) |
-
-</details>
-
-> **Tre steg för att komma igång:** ① installera → ② tryck `F1` och rama in området → ③ anteckna och kopiera, eller tryck `F3` för att fästa den på skrivbordet.
-
-<figure>
-  <img src="src/assets/images/readme/01-overview.png" alt="SnipArc-översikt" />
-  <p align="center"><strong>SnipArc i korthet.</strong> Från skärmbilder och långa bilder till fästa referenser, skärminspelning, textutvinning och AI-rensning — allt i ett och samma fönster.</p>
-</figure>
-
-<br/>
-
-## Byggd för arbetet efter varje skärmbild
-
-Det svåra är sällan själva fångsten — det är allt som kommer efteråt: att anteckna, maska, foga samman en lång sida, plocka ut text, hålla en referens framme. SnipArc samlar det arbetet i ett enda flöde, så att skärmbilden är redo i samma stund du tar den.
-
-- **Ingen andra omgång:** anteckna, maska och förstora i samma verktygsfält
-- **Allt långt i en enda bild:** långa sidor, chattar och dokument, sammanfogade automatiskt
-- **Referenser stannar i blickfånget:** tryck `F3` för att fästa en skärmbild ovanpå medan du arbetar
-
-Vanliga användningsområden: produktfeedback, felrapporter, guider och dokumentation, supportsvar, designgranskningar, demos.
-
-<br/>
-
-## Grundfunktioner
-
-### 📸 Skärmbild · Fånga med ett tryck, rama in exakt
-
-Tryck `F1`; hovra och SnipArc låser in fönstret eller knappen under muspekaren, och finjustera sedan kanterna med förstoringsglaset.
-
-- Pilar, numrering, text och mosaik, på plats direkt
-- Fast storlek, proportioner, koordinater och fördröjning för repeterbara skärmbilder
-
-<sub>**I detalj:** inlåsning mot kanter på fönster och gränssnittselement, justering på pixelnivå, sparade förval och fördröjd fångst.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/02-smart-capture.png" alt="SnipArc smart fångst och anteckningsyta" />
-  <p align="center"><strong>Smart fångst.</strong> Välj ett fönster eller element och anteckna direkt i verktygsfältet.</p>
-</figure>
-
-> **Två sätt att avsluta — byt när som helst**
->
-> **Elegant:** kopieras i samma stund du släpper; aviseringen nere till höger öppnar editorn. **Direktanteckna:** verktygsfältet visas tillsammans med markeringen, så du ritar innan du kopierar. Båda finns under Inställningar → Skärmbild.
-
-<figure>
-  <img src="src/assets/images/readme/12-two-modes.png" alt="SnipArc två sätt att avsluta: Elegant och Direktanteckna" />
-  <p align="center"><strong>Två sätt att avsluta.</strong> Vänster: Elegant; höger: Direktanteckna.</p>
-</figure>
-
-### 📜 Rullande skärmbild · En sida högre än skärmen, i en enda bild
-
-Hela sidor, långa chattar och fullständiga dokument — fångade uppifrån och ned i en enda bild.
-
-- Låt SnipArc rulla automatiskt, eller rulla själv — varje bildruta fångas
-- Intilliggande bildrutor matchas och blandas, så det finns inga synliga skarvar
-- Förhandsvisning i realtid: stoppa så fort hela sidan är med
-
-<sub>**I detalj:** byggd för långa webbsidor, chattar och hela dokument; den färdiga bilden hamnar direkt i dokument och ärenden.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/09-longshot.png" alt="SnipArc rullande skärmbild" />
-  <p align="center"><strong>Rullande skärmbild.</strong> Långa sidor och chattar, sammanfogade till en enda bild.</p>
-</figure>
-
-### 📌 Fäst på skrivbordet · Fäst referenser ovanpå och arbeta bredvid dem
-
-Tryck `F3` för att hålla en skärmbild ovanpå allt annat — jämför och arbeta vidare utan att växla fönster.
-
-- Skala, rotera, tona och musgenomsläpp
-- Dubbelklicka för att växla mellan originalstorlek och miniatyr; hämta tillbaka den senast stängda fästa bilden med ett klick
-
-<sub>**I detalj:** ändra storlek från vilken kant eller hörn som helst med låst bildförhållande; fästa bilder ligger kvar ovanpå dina fönster och blockerar aldrig klick.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/10-pin.png" alt="SnipArc fäst på skrivbordet" />
-  <p align="center"><strong>Fäst på skrivbordet.</strong> Ha referenserna ovanpå medan du arbetar.</p>
-</figure>
-
-### 🎬 Skärminspelning & GIF · Spela in i 4K, så länge du behöver
-
-Förvandla ”svårt att förklara” till ett klipp som alla kan följa.
-
-- 720p / 1080p / 2K / 4K i 30 eller 60 fps, utan tidsgräns för inspelningen
-- Markeringar av pekare och klick; exportera MP4 eller en lättviktig GIF
-
-<sub>**I detalj:** GIF-filer är små nog för dokument, ärenden och chattar, och högupplösta lägen håller måttet på HiDPI-skärmar.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/11-recording.png" alt="SnipArc skärminspelning och GIF-export" />
-  <p align="center"><strong>Skärminspelning & GIF.</strong> Visa det en gång i stället för att förklara två gånger.</p>
-</figure>
-
-### 🔍 Offline-OCR och bildöversättning · Förvandla pixlar till text igen
-
-- **Offline-OCR:** flera språk, kopiera och klistra in i ett svep
-- **Bildöversättning:** läs utländska skärmbilder på ditt eget språk
-- **QR- och streckkodsläsning:** länkar, Wi-Fi, kontakter och produktkoder
-
-<sub>**I detalj:** igenkänningen körs på din enhet, och resultatet hamnar i urklipp med ett klick.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/04-ocr-translation.png" alt="SnipArc offline-OCR och bildöversättning" />
-  <p align="center"><strong>Offline-OCR och bildöversättning.</strong> Extrahera och översätt utan att lämna fångstflödet.</p>
-</figure>
-
-### ✨ AI-frilägg och AI-radering · AI som gör klart skärmbilden åt dig
-
-- **AI-frilägg:** personer, produkter, logotyper — en genomskinlig PNG på några sekunder
-- **AI-radering:** rensa bort skräp och vattenstämplar; AI återskapar det som låg bakom dem
-
-<sub>**I detalj:** båda körs på lokala modeller — originalbilden laddas aldrig upp. Det frilagda motivet kan kopieras eller sparas som genomskinlig PNG.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/05-ai-cutout.png" alt="SnipArc AI-frilägg" />
-  <p align="center"><strong>AI-frilägg.</strong> Motiv och bakgrund, separerade i ett enda steg.</p>
-</figure>
-
-<br/>
-
-## Fler funktioner
-
-### 🖊️ Anteckningar och maskning
-
-Pilar, text, penna, överstrykningspenna, numrering, förstoringsglas; mosaik och gaussisk oskärpa för allt känsligt.
-
-<sub>**I detalj:** anteckningar kan flyttas, skalas och roteras, med ångra och gör om när du ändrar dig.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/03-annotation-redaction.png" alt="SnipArc verktyg för anteckningar och maskning" />
-  <p align="center"><strong>Anteckningar och maskning.</strong> Förklara stegen tydligt och håll känsliga delar privata.</p>
-</figure>
-
-### 😀 Emoji-klistermärken
-
-Hundratals klistermärken som kan skalas och placeras var som helst — lite kul, och betydligt mer betoning.
-
-<figure>
-  <img src="src/assets/images/readme/06-emoji-stickers.png" alt="SnipArc Emoji-klistermärken" />
-  <p align="center"><strong>Emoji-klistermärken.</strong> Rikta blicken mot precis det som är viktigt.</p>
-</figure>
-
-### 🖥️ Presentationsläge
-
-Tryck `Pause` för att rensa bort stöket inför en demo eller inspelning; efteråt sätts allt tillbaka.
-
-<figure>
-  <img src="src/assets/images/readme/07-presentation-mode.png" alt="SnipArc presentationsläge" />
-  <p align="center"><strong>Presentationsläge.</strong> Ett tryck för att rensa skrivbordet, ett tryck för att återställa.</p>
-</figure>
-
-### 🧰 Små detaljer
-
-- **Bildvisare och redigerare:** öppna skärmbilder i ett eget fönster — bläddra i mappen, zooma in och finputsa
-- **Flera bildskärmar och HiDPI:** en gemensam koordinatrymd över alla skärmar; förblir skarpt på högupplösta bildskärmar
-- **Mörkt läge:** följ systemet eller välj själv
-- **Export och anpassning:** snabbspara, autospara och filnamnsmallar; egna snabbtangenter, språk, typsnitt och autostart
-
-<br/>
-
-## Vanliga frågor
-
-**Behöver jag en internetanslutning?**
-Skärmbilder och redigering sker på din dator; offline-OCR, AI-frilägg och AI-radering körs också på din enhet.
-
-**Vilka snabbtangenter används?**
-`F1` skärmbild · `F3` fäst · `Pause` presentationsläge.
-
-**Hur fångar jag en lång sida?**
-Växla till rullande skärmbild och rulla — bildrutorna fogas automatiskt samman till en enda bild.
-
-Fler frågor besvaras i [vanliga frågor på webbplatsen](https://sniparc.mosuzo.com/sv/faq).
-
-<br/>
-
-## Ett fokuserat Windows-arbetsflöde
-
-1. Anteckna direkt (Direktanteckna), eller kopiera först och redigera senare (Elegant).
-2. Långt innehåll går till rullande skärmbild; behöver du en demo — spela in ett klipp med skärminspelning & GIF.
-3. Spara, kopiera eller dela; tryck `F3` när du vill ha bilden bredvid dig.
-
-<br/>
-
-## Integritet och kontroll
-
-Skärmbilder sparas lokalt; offline-OCR, AI-frilägg och AI-radering körs på din enhet, så att bearbetningen inte laddar upp dina skärmbilder. Läs [integritetspolicyn](https://sniparc.mosuzo.com/sv/privacy) för mer information.
-
-<br/>
-
-## Språk som stöds
-
-SnipArc levereras med **15 gränssnittsspråk**:
-
-<p>
-  <kbd>Engelska</kbd>
-  <kbd>Förenklad kinesiska</kbd>
-  <kbd>Traditionell kinesiska</kbd>
-  <kbd>Japanska</kbd>
-  <kbd>Brasiliansk portugisiska</kbd>
-  <kbd>Spanska</kbd>
-  <kbd>Tyska</kbd>
-  <kbd>Franska</kbd>
-  <kbd>Italienska</kbd>
-  <kbd>Koreanska</kbd>
-  <kbd>Ryska</kbd>
-  <kbd>Arabiska</kbd>
-  <kbd>Nederländska</kbd>
-  <kbd>Polska</kbd>
-  <kbd>Svenska</kbd>
-</p>
-
-<br/>
-
-## Nyckelord
-
-SnipArc; SnipArc AI; Mosuzo Studio; skärmbildsverktyg; rullande skärmbild; lång skärmbild; skärmbildsanteckning; fäst på skrivbordet; skärminspelning; GIF-inspelning; AI-frilägg; AI-radering; offline-OCR; bildöversättning
-
-<br/>
-
-## Hämtning och utgåvor
 
 <p align="center">
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases" target="_self">
-    <img src="src/assets/images/readme/github-releases-badge.sv.svg" height="44" alt="Fler versioner på GitHub Releases" />
-  </a>
+  I Windows, macOS och Linux kan du släppa musknappen för att kopiera det markerade området eller lägga till anteckningar först.<br />
+  Installationsfilen för Windows x64 är bara <strong>13,8&nbsp;MB</strong>.
 </p>
-
-> **Systemkrav:** Windows 10 / 11 (64-bit).
->
-> **Utgåvor:** Standard och Lite — se [jämförelsen av utgåvorna](https://sniparc.mosuzo.com/sv/versions).
-
-<br/>
-
-## Support och feedback
-
-Frågor, förslag och feedback är alltid välkomna.
 
 <p align="center">
-  <a href="https://sniparc.mosuzo.com">
-    <img src="src/assets/images/readme/official-website-badge.svg" height="40" alt="Besök SnipArcs officiella webbplats" />
-  </a>
-  <a href="https://github.com/mosuzo-studio/SnipArc/issues">
-    <img src="https://img.shields.io/badge/Feedback%20%26%20felrapporter-715A8A?style=for-the-badge&amp;logo=github&amp;logoColor=white" height="40" alt="Lämna feedback eller rapportera ett fel" />
-  </a>
-  <a href="https://sniparc.mosuzo.com/sv/changelog">
-    <img src="https://img.shields.io/badge/Uppdateringar-3F7C73?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" height="40" alt="Läs SnipArcs uppdateringar" />
-  </a>
-  <a href="mailto:mosuzo.studio@gmail.com">
-    <img src="https://img.shields.io/badge/Mejla%20oss-A75D5D?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" height="40" alt="Mejla Mosuzo Studio" />
-  </a>
+  <a href="https://sniparc.mosuzo.com/sv"><img src="src/assets/images/readme/badges/website.svg" width="217" alt="SnipArcs webbplats · sniparc.mosuzo.com" /></a>
+  <a href="https://sniparc.mosuzo.com/sv/download"><img src="src/assets/images/readme/badges/download.sv.svg" width="124" alt="Ladda ner" /></a>
+  <a href="https://sniparc.mosuzo.com/sv/faq"><img src="src/assets/images/readme/badges/faq.sv.svg" width="132" alt="Vanliga frågor" /></a>
+  <a href="https://sniparc.mosuzo.com/sv/changelog"><img src="src/assets/images/readme/badges/changelog.sv.svg" width="88" alt="Nyheter" /></a>
 </p>
-
-<br/>
-
-## Stöd SnipArc på Ko-fi
-
-Om SnipArc gör ditt arbete enklare, stöd oss på Ko-fi — där delar vi också utvecklingsnyheter.
 
 <p align="center">
-  <a href="https://ko-fi.com/mosuzo">
-    <img src="src/assets/images/readme/support_me_on_kofi_beige.png" width="180" alt="Stöd SnipArc på Ko-fi" />
-  </a>
+  <img src="src/assets/images/readme/icons/features.svg" width="17" align="absmiddle" alt="" /> <strong>Innehåll</strong> &ensp;
+  <a href="#skärmbilder">Skärmbilder</a> ·
+  <a href="#funktioner">Funktioner</a> ·
+  <a href="#nedladdningar">Nedladdningar</a> ·
+  <a href="#hjälp-och-synpunkter">Hjälp</a>
 </p>
+
+<table>
+  <tr>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#windows"><img src="src/assets/images/readme/badges/windows.svg" width="117" alt="Windows 10 / 11" /></a><br />
+      <a href="#windows"><img src="src/assets/images/real/windows-8.4.1/live-annotation.en.png" width="100%" alt="Vandringskarta i SnipArc för Windows med en pil och siffror som visar sträcka och höjdmeter" /></a><br />
+      <sub>Dela rutten</sub>
+    </td>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#macos"><img src="src/assets/images/readme/badges/macos.svg" width="95" alt="macOS 15+" /></a><br />
+      <a href="#macos"><img src="src/assets/images/real/macos/desktop.en.webp" width="100%" alt="Vårpalett fäst bredvid listan över papper och bläck på skrivbordet i macOS" /></a><br />
+      <sub>Jämför färger</sub>
+    </td>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#linux"><img src="src/assets/images/readme/badges/linux.svg" width="130" alt="Linux · Wayland och X11" /></a><br />
+      <a href="#linux"><img src="src/assets/images/real/linux/ubuntu-26.04-annotation.en.png" width="100%" alt="SnipArc visar systemversionen i inställningarna i Ubuntu 26.04 LTS med en pil och siffror" /></a><br />
+      <sub>Visa var man klickar</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  Tycker du om SnipArc? <a href="https://github.com/mosuzo-studio/SnipArc"><strong>⭐ Ge projektet en stjärna på GitHub</strong></a>. Ditt stöd betyder mycket för mig!
+</p>
+
+## Skärmbilder
+
+### Windows
+
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Hur långt ska vi gå?** Markera sträckan på 8,4 km och de 420 höjdmetrarna på kartan och dela den med gruppen.
+
+![Vandringskarta i SnipArc för Windows med en pil och siffror som visar sträcka och höjdmeter](src/assets/images/real/windows-8.4.1/live-annotation.en.png)
+
+<img src="src/assets/images/readme/icons/scroll.svg" width="21" align="absmiddle" alt="" /> **Var kan vi ta en paus?** Samla alla landmärken och rastplatser i vandringsdagboken i en enda rullande skärmbild.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="src/assets/images/real/windows-8.4.1/scrolling-capture-active.en.png" width="100%" alt="Vandringsdagbok i Windows med en förhandsvisning till höger av hur delarna fogas ihop när sidan rullas" /><br />
+      <sub>Se resultatet medan du rullar</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="src/assets/images/real/windows-8.4.1/scrolling-capture.en.png" width="100%" alt="Hela vandringsdagboken i förhandsvisningen i Windows, klar att sparas som en PNG-fil" /><br />
+      <sub>Spara hela rutten</sub>
+    </td>
+  </tr>
+</table>
+
+### macOS
+
+<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **Välj färger till vårkollektionen** Fäst färgproverna bredvid materiallistan för att se vilka bläck som passar papperet.
+
+![Vårpalett fäst bredvid listan över papper och bläck på skrivbordet i macOS](src/assets/images/real/macos/desktop.en.webp)
+
+<table>
+  <tr>
+    <td width="39.4%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="Närbild av fyra färgprover bredvid materiallistan i macOS" /><br />
+      <strong>Fäst</strong><br />
+      <sub>Jämför bläck</sub>
+    </td>
+    <td width="29.2%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="Inbjudan till en workshop i macOS med starttid och bokningsknapp markerade i rött" /><br />
+      <strong>Markera</strong><br />
+      <sub>Visa tiden</sub>
+    </td>
+    <td width="31.4%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="Mötesplats, tid och utrustning från fältanteckningar med OCR offline i macOS" /><br />
+      <strong>Kopiera text</strong><br />
+      <sub>Mötestid</sub>
+    </td>
+  </tr>
+</table>
+
+### Linux
+
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Visa var systemversionen finns** Numrera stegen i inställningarna i Ubuntu och rita en pil till versionen på sidan Om.
+
+![SnipArc visar systemversionen i inställningarna i Ubuntu 26.04 LTS med en pil och siffror](src/assets/images/real/linux/ubuntu-26.04-annotation.en.png)
+
+<p align="center"><sub>Virtuell maskin med Ubuntu 26.04 LTS · GNOME Wayland</sub></p>
+
+<img src="src/assets/images/readme/icons/qr.svg" width="21" align="absmiddle" alt="" /> **Läs en biljett på skärmen** Kopiera inträdeskoden från QR-koden på biljetten till stjärnskådningskvällen. Resultatet finns kvar i historiken under sessionen.
+
+![Biljett och resultat från QR-avläsningen offline i Linux med inträdeskoden markerad](src/assets/images/real/linux/qr-scan.en.png)
+
+## Funktioner
+
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Skärmbilder och anteckningar** Kopiera när du släpper musknappen eller lägg först till pilar, siffror och mosaik.
+
+<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **Fäst på skrivbordet** Välj **Växla miniatyrvy** för dubbelklick om du vill förminska en referensbild eller återställa den.
+
+<img src="src/assets/images/readme/icons/record.svg" width="21" align="absmiddle" alt="" /> **Skärminspelning** Spela in en handledning i MP4-format i Windows eller en kort sekvens som upprepas i en GIF.
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **OCR offline** Kopiera text från en skärmbild eller markera en mening i en fäst bild.
+
+<img src="src/assets/images/readme/icons/ai.svg" width="21" align="absmiddle" alt="" /> **Frilägg och radera med AI** Ta bort bakgrunder och föremål på datorn med [AI-komponenter för offlinebruk (EN)](https://sniparc.mosuzo.com/guide/troubleshooting#offline-ai).
+
+<img src="src/assets/images/readme/icons/translate.svg" width="21" align="absmiddle" alt="" /> **Bildöversättning** SnipArc skickar bilden till den översättningstjänst på nätet som du väljer.
+
+Spara ett område med **Anpassat skärmklipp** och ändra ordningen på knapparna i **verktygsfältet**. I **bildredigeraren** kan du lägga till text och **LaTeX-formler** i befintliga bilder.
+
+<img src="src/assets/images/readme/icons/website.svg" width="17" align="absmiddle" alt="" /> [Utforska funktionerna på webbplatsen](https://sniparc.mosuzo.com/sv/#features) · [Se stöd per plattform](#nedladdningar)
+
+## Nedladdningar
+
+På alla tre plattformar kan du ta skärmbilder, lägga till anteckningar, fästa bilder och läsa QR-koder och streckkoder offline. Windows och macOS har även OCR offline, bildöversättning och verktyg för att frilägga och radera med AI.
+
+Samma AppImage fungerar i alla kompatibla Linuxdistributioner för x86_64 och stöder både **Wayland och X11**.
+
+| Välj plattform                                                                                                                                                                                                                    | Första skärmbilden                                                                                                         |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| <img src="src/assets/images/readme/icons/windows.svg" width="18" align="absmiddle" alt="" /> [Windows 10 / 11](https://sniparc.mosuzo.com/sv/download#windows-download)<br /><sub>x64 · Installation eller portabel version</sub> | Tryck på <kbd>F1</kbd> och markera ett område. Du kan även ta rullande skärmbilder och spela in skärmen som MP4 eller GIF. |
+| <img src="src/assets/images/readme/icons/macos.svg" width="18" align="absmiddle" alt="" /> [macOS 15+](https://sniparc.mosuzo.com/sv/download#macos)<br /><sub>Intel · Apple Silicon</sub>                                        | Dra SnipArc till Program. Välj Skärmbild i menyraden och ge de behörigheter som efterfrågas.                               |
+| <img src="src/assets/images/readme/icons/linux.svg" width="19" align="absmiddle" alt="" /> [Linux](https://sniparc.mosuzo.com/sv/download#linux)<br /><sub>x86_64 · AppImage<br />Wayland · X11</sub>                             | Klicka på Skärmbild i kontrollfönstret. I Wayland kan du rulla manuellt för att få med en lång sida.                       |
+
+<img src="src/assets/images/readme/icons/download.svg" width="17" align="absmiddle" alt="" /> **[Windows x64](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5)**　Installationsfilen är 13,8 MB och det portabla arkivet är 11,6 MB. Ladda ner AI-komponenter för offlinebruk separat vid behov.
+
+<img src="src/assets/images/readme/icons/guide.svg" width="17" align="absmiddle" alt="" /> [Kom igång](https://sniparc.mosuzo.com/sv/guide) · [Kortkommandon](https://sniparc.mosuzo.com/sv/guide/shortcuts) · [Linuxguide (EN)](https://sniparc.mosuzo.com/guide#linux-appimage) · <img src="src/assets/images/readme/icons/github.svg" width="17" align="absmiddle" alt="" /> [Ladda ner från GitHub](https://github.com/mosuzo-studio/SnipArc/releases)
+
+## Hjälp och synpunkter
+
+Läs om [felsökning](https://sniparc.mosuzo.com/sv/guide/troubleshooting), [rapportera ett problem](https://github.com/mosuzo-studio/SnipArc/issues) eller [mejla oss](mailto:mosuzo.studio@gmail.com). Ange operativsystem, SnipArc-version och hur vi kan återskapa problemet.
 
 ---
 
 <p align="center">
-  <a href="https://sniparc.mosuzo.com">
-    <img src="src/assets/images/readme/mosuzo-studio-logo.svg" width="24" align="middle" alt="Mosuzo Studio-logotyp" />
-  </a>
-  <strong>Mosuzo Studio</strong> · © 2026 Alla rättigheter förbehållna<br/>
-  Byggt för Windows, för snabbare skärmbilder, visuella förklaringar och skrivbordsreferenser.
-</p>
-
-<p align="center">
-  <a href="https://sniparc.mosuzo.com">Webbplats</a> ·
-  <a href="https://sniparc.mosuzo.com/sv/versions">Versioner</a> ·
-  <a href="https://sniparc.mosuzo.com/sv/changelog">Uppdateringar</a> ·
-  <a href="https://sniparc.mosuzo.com/sv/faq">Vanliga frågor</a> ·
-  <a href="https://sniparc.mosuzo.com/sv/privacy">Integritet</a> ·
-  <a href="https://github.com/mosuzo-studio/SnipArc/issues">Feedback</a>
+  <strong>Mosuzo Studio</strong> ·
+  <a href="https://sniparc.mosuzo.com/privacy">Integritet</a> ·
+  <a href="https://ko-fi.com/mosuzo">Stöd SnipArc</a> ·
+  <a href="#sniparc">Till toppen ↑</a>
 </p>

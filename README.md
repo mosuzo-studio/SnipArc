@@ -41,127 +41,121 @@
 </p>
 
 <p align="center">
-  <a href="#windows"><img src="src/assets/images/readme/badges/windows.svg" width="117" alt="Windows 10 / 11 screenshots" /></a>
-  <a href="#macos"><img src="src/assets/images/readme/badges/macos.svg" width="95" alt="macOS 15+ screenshots" /></a>
-  <a href="#linux"><img src="src/assets/images/readme/badges/linux.svg" width="130" alt="Linux screenshots with Wayland and X11 support" /></a>
-</p>
-
-<p align="center">
   <img src="src/assets/images/readme/icons/features.svg" width="17" align="absmiddle" alt="" /> <strong>Contents</strong> &ensp;
-  <a href="#features">Features</a> ·
   <a href="#screenshots">Screenshots</a> ·
+  <a href="#features">Features</a> ·
   <a href="#downloads">Downloads</a> ·
   <a href="#help-and-feedback">Help</a>
 </p>
 
-<p align="center">
-  <a href="#windows"><img src="src/assets/images/real/windows-8.4.1/live-annotation.en.png" width="32%" alt="See annotations on Windows" /></a>
-  <a href="#macos"><img src="src/assets/images/real/macos/desktop.en.webp" width="32%" alt="See Pin to Desktop on macOS" /></a>
-  <a href="#linux"><img src="src/assets/images/real/linux/ubuntu-26.04-annotation.en.png" width="32%" alt="See annotations on Ubuntu 26.04" /></a>
-</p>
+<table>
+  <tr>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#windows"><img src="src/assets/images/readme/badges/windows.svg" width="117" alt="Windows 10 / 11" /></a><br />
+      <a href="#windows"><img src="src/assets/images/real/windows-8.4.1/live-annotation.en.png" width="100%" alt="SnipArc on Windows with an arrow and numbered markers highlighting distance and elevation gain on the North Ridge Loop map" /></a><br />
+      <sub>Share a route</sub>
+    </td>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#macos"><img src="src/assets/images/readme/badges/macos.svg" width="95" alt="macOS 15+" /></a><br />
+      <a href="#macos"><img src="src/assets/images/real/macos/desktop.en.webp" width="100%" alt="A spring palette pinned next to the paper and ink list on the macOS desktop" /></a><br />
+      <sub>Match colors</sub>
+    </td>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#linux"><img src="src/assets/images/readme/badges/linux.svg" width="130" alt="Linux · Wayland and X11" /></a><br />
+      <a href="#linux"><img src="src/assets/images/real/linux/ubuntu-26.04-annotation.en.png" width="100%" alt="SnipArc on Ubuntu 26.04 LTS with an arrow and numbered markers pointing to the OS version in Settings" /></a><br />
+      <sub>Show a setting</sub>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   If you enjoy SnipArc, please <a href="https://github.com/mosuzo-studio/SnipArc"><strong>⭐ Star this project on GitHub</strong></a>. Your support means a lot to me!
 </p>
 
-## Features
-
-<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Screenshots and annotations**　Use **Elegant** to copy on release or **Live annotate** to add arrows, numbers and blur.
-
-<img src="src/assets/images/readme/icons/scroll.svg" width="21" align="absmiddle" alt="" /> **Scrolling capture**　Save an entire guide or chat thread as one continuous image.
-
-<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **Pin to Desktop**　Keep a reference in view. Set the double-click action to **Toggle thumbnail**.
-
-<img src="src/assets/images/readme/icons/record.svg" width="21" align="absmiddle" alt="" /> **Screen recording**　On Windows, record a walkthrough as an MP4 or use GIF recording for a short loop.
-
-<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **Offline OCR**　Copy text from a screenshot or highlight a passage on a pinned image.
-
-<img src="src/assets/images/readme/icons/ai.svg" width="21" align="absmiddle" alt="" /> **AI cutout & eraser**　Remove backgrounds or objects locally with [Offline AI components](https://sniparc.mosuzo.com/guide/troubleshooting#offline-ai).
-
-<img src="src/assets/images/readme/icons/qr.svg" width="21" align="absmiddle" alt="" /> **QR & barcode scanning**　Scan screenshots and pins offline. Revisit results in your session history.
-
-<img src="src/assets/images/readme/icons/translate.svg" width="21" align="absmiddle" alt="" /> **Image translation**　SnipArc sends the image to your chosen online translation service.
-
-<details>
-<summary><strong>More tools</strong> · Custom capture, Image viewer &amp; editor, LaTeX formulas and Toolbar customization</summary>
-
-- Save a region with **Custom capture** to take the same shot again.
-- Open an existing picture in the **Image viewer & editor** to add notes or annotations.
-- Add **LaTeX formulas** to a text annotation and preview them as you type.
-- Use **Toolbar customization** to move favorite tools to the front and hide the rest.
-
-</details>
-
-<img src="src/assets/images/readme/icons/website.svg" width="17" align="absmiddle" alt="" /> [Explore features on the website](https://sniparc.mosuzo.com/#features) · [Check platform support](#downloads)
-
 ## Screenshots
 
 ### Windows
 
-**Share the route before you set off.** Use an arrow and numbered markers to flag the distance and elevation gain.
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **How far is the hike?** Highlight the 8.4 km distance and 420 m of elevation gain, then share the map.
 
-![SnipArc on Windows with a red box and arrow pointing to the 8.4 km distance on the North Ridge Loop map and the annotation toolbar below](src/assets/images/real/windows-8.4.1/live-annotation.en.png)
+![SnipArc on Windows with an arrow and numbered markers highlighting distance and elevation gain on the North Ridge Loop map](src/assets/images/real/windows-8.4.1/live-annotation.en.png)
 
-<details>
-<summary><strong>Scrolling capture</strong> · Save the whole trail guide in one image</summary>
+<img src="src/assets/images/readme/icons/scroll.svg" width="21" align="absmiddle" alt="" /> **Where can we take a break?** Use scrolling capture to save every landmark and rest stop in the trail journal.
 
-As you scroll past landmarks and rest stops, the preview on the right shows how the sections fit together.
-
-![Scrolling capture on Windows with a live preview of the stitched trail notes on the right](src/assets/images/real/windows-8.4.1/scrolling-capture-active.en.png)
-
-</details>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="src/assets/images/real/windows-8.4.1/scrolling-capture-active.en.png" width="100%" alt="Scrolling capture on Windows showing the trail journal and a live preview of the stitched sections on the right" /><br />
+      <sub>Preview as you scroll</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="src/assets/images/real/windows-8.4.1/scrolling-capture.en.png" width="100%" alt="The completed trail journal in the Windows preview, ready to save as a single PNG" /><br />
+      <sub>Save the whole route</sub>
+    </td>
+  </tr>
+</table>
 
 ### macOS
 
-**Match the inks to the paper.** Pin the palette beside your materials list to compare colors as you work.
+<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **Choose colors for the spring collection** Pin the swatches beside your list to compare paper and ink at a glance.
 
-![A spring color palette pinned beside the materials list on the macOS desktop](src/assets/images/real/macos/desktop.en.webp)
+![A spring palette pinned next to the paper and ink list on the macOS desktop](src/assets/images/real/macos/desktop.en.webp)
 
-<details>
-<summary><strong>Pin to Desktop</strong> · Compare ink colors up close</summary>
-
-![The spring palette pinned to the left of a materials checklist on macOS for comparing paper and ink colors](src/assets/images/real/macos/pinned-image.en.webp)
-
-</details>
-
-<details>
-<summary><strong>Screenshots and annotations</strong> · Highlight the time and booking button</summary>
-
-![SnipArc on macOS with the workshop opening time and reservation button marked in red and numbered](src/assets/images/real/macos/capture-annotation.en.webp)
-
-</details>
-
-<details>
-<summary><strong>Offline OCR</strong> · Copy meeting details from field notes</summary>
-
-Select the meeting time and place in the screenshot and paste them into your calendar.
-
-![Offline OCR on macOS lists the meeting place, time and supplies in a panel beside the screenshot](src/assets/images/real/macos/offline-ocr.en.webp)
-
-</details>
+<table>
+  <tr>
+    <td width="39.4%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="Close-up of a pinned palette with four swatches next to the materials list on macOS" /><br />
+      <strong>Pin</strong><br />
+      <sub>Compare inks</sub>
+    </td>
+    <td width="29.2%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="A workshop invitation on macOS with the opening time and the reservation button marked in red" /><br />
+      <strong>Annotate</strong><br />
+      <sub>Mark the time</sub>
+    </td>
+    <td width="31.4%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="Offline OCR on macOS showing the meeting place, time and supplies beside a screenshot of field notes" /><br />
+      <strong>Copy text</strong><br />
+      <sub>Meeting time</sub>
+    </td>
+  </tr>
+</table>
 
 ### Linux
 
-**Capture, annotate and pin on both Wayland and X11.** The same AppImage works across all compatible x86_64 Linux distributions.
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Show a friend where to look** Number the steps in Ubuntu Settings and point to the version on the About page.
 
-On Ubuntu, use numbered markers and an arrow to show where to find the OS version in Settings.
+![SnipArc on Ubuntu 26.04 LTS with an arrow and numbered markers pointing to the OS version in Settings](src/assets/images/real/linux/ubuntu-26.04-annotation.en.png)
 
-![SnipArc on the Ubuntu 26.04 LTS desktop with numbered steps, a red box and an arrow highlighting the OS version above the annotation toolbar](src/assets/images/real/linux/ubuntu-26.04-annotation.en.png)
+<p align="center"><sub>Ubuntu 26.04 LTS virtual machine · GNOME Wayland</sub></p>
 
-<sub>Ubuntu 26.04 LTS virtual machine · GNOME Wayland</sub>
+<img src="src/assets/images/readme/icons/qr.svg" width="21" align="absmiddle" alt="" /> **Scan a ticket on your desktop** Copy the pass ID from the QR code. It stays in your scan history for this session.
 
-<details>
-<summary><strong>QR &amp; barcode scanning</strong> · Copy the entry code from a ticket</summary>
+![A stargazing ticket beside its offline QR scan result on Linux with the pass ID selected](src/assets/images/real/linux/qr-scan.en.png)
 
-Select the QR code on the ticket to read it offline and copy the entry code.
+## Features
 
-![SnipArc for Linux showing the selected entry code beside a stargazing ticket after an offline QR scan](src/assets/images/real/linux/qr-scan.en.png)
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Screenshots and annotations** Use **Elegant** to copy on release or **Live annotate** to mark up the selection first.
 
-</details>
+<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **Pin to Desktop** Set double-click to **Toggle thumbnail** to shrink a reference or restore its size.
+
+<img src="src/assets/images/readme/icons/record.svg" width="21" align="absmiddle" alt="" /> **Screen recording** Save a Windows walkthrough as an MP4 or use GIF recording for a short loop.
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **Offline OCR** Copy text from a screenshot or highlight a phrase in a pinned image.
+
+<img src="src/assets/images/readme/icons/ai.svg" width="21" align="absmiddle" alt="" /> **AI cutout & eraser** Remove backgrounds or objects locally with [Offline AI components](https://sniparc.mosuzo.com/guide/troubleshooting#offline-ai).
+
+<img src="src/assets/images/readme/icons/translate.svg" width="21" align="absmiddle" alt="" /> **Image translation** SnipArc sends your image to the online translation service you choose.
+
+Use **Custom capture** to save a region and **Toolbar customization** to rearrange buttons. Add text and **LaTeX formulas** to existing pictures in the **Image viewer & editor**.
+
+<img src="src/assets/images/readme/icons/website.svg" width="17" align="absmiddle" alt="" /> [Explore features on the website](https://sniparc.mosuzo.com/#features) · [Check platform support](#downloads)
 
 ## Downloads
 
-All three platforms support screenshots, annotations, pinning, and offline QR and barcode scanning. Windows and macOS also support Offline OCR, Image translation, AI cutout and AI eraser.
+All three platforms support screenshots, annotations, pinning and offline QR & barcode scanning. Windows and macOS also support Offline OCR, Image translation, AI cutout and AI eraser.
+
+The same AppImage runs on all compatible x86_64 Linux distributions and supports both **Wayland and X11**.
 
 | Choose your platform                                                                                                                                                                                             | First screenshot                                                                                                     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |

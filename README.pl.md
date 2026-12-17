@@ -1,39 +1,17 @@
 <p align="center">
-  <img src="src/assets/favicons/favicon.svg" width="88" alt="Logo SnipArc" />
+  <img src="src/assets/favicons/favicon.svg" width="76" alt="Logo SnipArc" />
 </p>
 
 <h1 align="center">SnipArc</h1>
 
 <p align="center">
-  <strong>Przechwytuj precyzyjnie. Wyjaśniaj jasno. Pracuj bez przerw.</strong><br/>
-  Zrzut ekranu · Długi zrzut · Przypinanie do pulpitu · Nagrywanie & GIF · OCR offline · Wycinanie i wymazywanie AI
-</p>
-
-<p align="center">
-  Aplikacja do przechwytywania na Windows: szybko zrób zrzut, szybko go opisz, miej go pod ręką;<br/>
-  kopiuj od razu albo opisuj na miejscu.
-</p>
-
-<p align="center">
-  <a href="https://sniparc.mosuzo.com"><img src="https://img.shields.io/badge/Witryna-sniparc.mosuzo.com-8172b3?style=for-the-badge" height="40" alt="Odwiedź oficjalną witrynę SnipArc" /></a>
-  <a href="https://sniparc.mosuzo.com/pl/faq"><img src="https://img.shields.io/badge/FAQ-4c72b0?style=for-the-badge" height="40" alt="Przeczytaj FAQ" /></a>
-  <a href="https://sniparc.mosuzo.com/pl/changelog"><img src="https://img.shields.io/badge/Historia_zmian-3F7C73?style=for-the-badge" height="40" alt="Przeczytaj historię zmian SnipArc" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases"><img src="https://img.shields.io/github/v/release/mosuzo-studio/SnipArc?display_name=tag&label=Release&color=4c72b0" alt="Najnowsza wersja" /></a>
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases"><img src="https://img.shields.io/github/downloads/mosuzo-studio/SnipArc/total?label=Pobrania&color=dd8452" alt="Łączna liczba pobrań" /></a>
-  <img src="https://img.shields.io/badge/platform-Windows_10%2F11%2B-748aa0?logo=windows&logoColor=white" alt="Windows 10/11+" />
-  <img src="https://img.shields.io/badge/languages-15-55a868" alt="15 języków interfejsu" />
-</p>
-
-<p align="center">
+  <img src="src/assets/images/readme/icons/language.svg" width="17" align="absmiddle" alt="" />
   <a href="README.md">English</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
   <a href="README.ja.md">日本語</a> ·
-  <a href="README.pt-BR.md">Português (Brasil)</a> ·
-  <a href="README.es.md">Español</a> ·
+  <a href="README.pt-BR.md">Português&nbsp;(Brasil)</a> ·
+  <a href="README.es.md">Español</a><br />
   <a href="README.de.md">Deutsch</a> ·
   <a href="README.fr.md">Français</a> ·
   <a href="README.it.md">Italiano</a> ·
@@ -41,304 +19,163 @@
   <a href="README.ru.md">Русский</a> ·
   <a href="README.ar.md">العربية</a> ·
   <a href="README.nl.md">Nederlands</a> ·
-  <strong><a href="README.pl.md">Polski</a></strong> ·
+  <strong>Polski</strong> ·
   <a href="README.sv.md">Svenska</a>
 </p>
 
-<br/>
+<p align="center">
+  <strong>Szybkie zrzuty, bogaty zestaw narzędzi i lekki instalator.</strong><br />
+  Przechwytywanie przewijane · Przypinanie do pulpitu · Nagrywanie ekranu · OCR offline · Wycinanie i wymazywanie z AI
+</p>
 
 <p align="center">
-  <strong>Pobierz SnipArc</strong> · Windows 10 / 11 (64-bit)
+  W systemach Windows, macOS i Linux zaznacz obszar i zwolnij przycisk myszy, aby go skopiować. Możesz też najpierw dodać adnotacje.<br />
+  Instalator dla Windows x64 zajmuje tylko <strong>13,8&nbsp;MB</strong>.
 </p>
 
 <p align="center">
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases" target="_self"><img src="https://img.shields.io/badge/GitHub_Releases-Wi%C4%99cej_wersji-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" height="40" alt="Więcej wersji w GitHub Releases" /></a>
+  <a href="https://sniparc.mosuzo.com/pl"><img src="src/assets/images/readme/badges/website.svg" width="217" alt="Witryna SnipArc · sniparc.mosuzo.com" /></a>
+  <a href="https://sniparc.mosuzo.com/pl/download"><img src="src/assets/images/readme/badges/download.pl.svg" width="108" alt="Pobierz" /></a>
+  <a href="https://sniparc.mosuzo.com/pl/faq"><img src="src/assets/images/readme/badges/faq.pl.svg" width="84" alt="Pytania" /></a>
+  <a href="https://sniparc.mosuzo.com/pl/changelog"><img src="src/assets/images/readme/badges/changelog.pl.svg" width="112" alt="Co nowego" /></a>
 </p>
-
-<details open>
-<summary><strong>🧭 Szybka nawigacja</strong></summary>
-
-| Co robi | Więcej informacji | Pierwsze kroki |
-| --- | --- | --- |
-| [Główne możliwości](#główne-możliwości): Zrzut ekranu · Długi zrzut · Przypinanie do pulpitu · Nagrywanie & GIF · OCR offline · Wycinanie i wymazywanie AI<br/>[Więcej możliwości](#więcej-możliwości): adnotacje i ukrywanie · naklejki emoji · tryb prezentacji · tryb ciemny · wiele monitorów | [Stworzone do pracy, która zaczyna się po zrzucie](#stworzone-do-pracy-która-zaczyna-się-po-zrzucie)<br/>[FAQ](#faq)<br/>[Skupiony przepływ pracy w Windows](#skupiony-przepływ-pracy-w-windows)<br/>[Prywatność i kontrola](#prywatność-i-kontrola)<br/>[Obsługiwane języki](#obsługiwane-języki) | [Pobieranie i edycje](#pobieranie-i-edycje)<br/>[Wsparcie i opinie](#wsparcie-i-opinie)<br/>[Wesprzyj SnipArc na Ko-fi](#wesprzyj-sniparc-na-ko-fi) |
-
-</details>
-
-> **Trzy kroki na start:** ① zainstaluj → ② naciśnij `F1` i zaznacz obszar → ③ dodaj adnotacje i skopiuj albo naciśnij `F3`, aby przypiąć zrzut na pulpicie.
-
-<figure>
-  <img src="src/assets/images/readme/01-overview.png" alt="Przegląd SnipArc" />
-  <p align="center"><strong>SnipArc w skrócie.</strong> Od zrzutów i długich stron po przypinanie, nagrywanie, wydobywanie tekstu i obróbkę AI — wszystko w jednym oknie.</p>
-</figure>
-
-<br/>
-
-## Stworzone do pracy, która zaczyna się po zrzucie
-
-Trudność rzadko tkwi w samym przechwyceniu — liczy się to, co dzieje się po nim: adnotacje, ukrywanie danych, scalanie długiej strony, wydobywanie tekstu, trzymanie materiału odniesienia w zasięgu wzroku. SnipArc łączy tę pracę w jeden płynny proces, dzięki czemu zrzut jest gotowy od razu.
-
-- **Bez drugiego podejścia:** adnotacje, ukrywanie danych i powiększanie w jednym pasku narzędzi
-- **Długie treści w jednym obrazie:** długie strony, czaty i dokumenty, scalane automatycznie
-- **Materiały odniesienia pozostają w zasięgu wzroku:** naciśnij `F3`, aby przypiąć zrzut na wierzchu, gdy pracujesz
-
-Typowe zastosowania: opinie o produkcie, zgłoszenia błędów, samouczki i dokumentacja, odpowiedzi dla użytkowników, przeglądy projektów, demonstracje.
-
-<br/>
-
-## Główne możliwości
-
-### 📸 Zrzut ekranu · Jedno naciśnięcie i ramka co do piksela
-
-Naciśnij `F1`; najedź kursorem, a SnipArc przyciągnie się do okna lub przycisku pod spodem — potem dopracuj krawędzie lupą.
-
-- Strzałki, numeracja kroków, tekst i mozaika, dodawane od razu
-- Stały rozmiar, proporcje, współrzędne i opóźnienie dla powtarzalnych zrzutów
-
-<sub>**Szczegóły:** przyciąganie do krawędzi okien i elementów interfejsu, korekta co do piksela, zapisane presety i zrzut z opóźnieniem.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/02-smart-capture.png" alt="Inteligentny zrzut i adnotacje w Shoterze" />
-  <p align="center"><strong>Inteligentny zrzut.</strong> Wybierz okno lub element, a potem dodaj adnotacje prosto z paska narzędzi.</p>
-</figure>
-
-> **Dwa tryby zakończenia — przełączaj, kiedy chcesz**
->
-> **Elegancko:** kopiowane w chwili puszczenia zaznaczenia; powiadomienie w prawym dolnym rogu otwiera edytor. **Adnotacje od razu:** pasek narzędzi pojawia się razem z zaznaczeniem, więc rysujesz, zanim skopiujesz. Oba tryby znajdziesz w Ustawienia → Zrzut ekranu.
-
-<figure>
-  <img src="src/assets/images/readme/12-two-modes.png" alt="Dwa tryby zakończenia SnipArc: Elegancko i Adnotacje od razu" />
-  <p align="center"><strong>Dwa tryby zakończenia.</strong> Po lewej: Elegancko; po prawej: Adnotacje od razu.</p>
-</figure>
-
-### 📜 Długi zrzut · Strona wyższa niż ekran, na jednym zrzucie
-
-Długie strony, czaty i całe dokumenty — przechwycone od góry do dołu jako jeden obraz.
-
-- Przewijanie automatyczne albo ręczne — każde ujęcie jest przechwytywane na bieżąco
-- Sąsiednie ujęcia są dopasowywane i łączone, więc nie widać szwów
-- Podgląd scalania na żywo: zatrzymaj się, gdy całość jest gotowa
-
-<sub>**Szczegóły:** stworzony dla długich stron internetowych, wątków czatu i całych dokumentów; gotowy zrzut od razu trafia do dokumentacji i zgłoszeń.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/09-longshot.png" alt="Długi zrzut SnipArc" />
-  <p align="center"><strong>Długi zrzut.</strong> Długie strony i czaty scalone w jeden obraz.</p>
-</figure>
-
-### 📌 Przypinanie do pulpitu · Przypnij materiały na wierzchu i pracuj obok nich
-
-Naciśnij `F3`, aby zrzut pozostał ponad wszystkimi oknami — porównuj i korzystaj z odniesienia bez przełączania okien.
-
-- Skalowanie, obrót, przezroczystość i przenikanie myszy
-- Dwuklik przełącza między oryginalnym rozmiarem a miniaturą; ostatnią zamkniętą przypinkę przywrócisz jednym kliknięciem
-
-<sub>**Szczegóły:** przeciągnij dowolną krawędź lub róg, aby zmienić rozmiar z zablokowanymi proporcjami; przypinki pozostają nad oknami i nie blokują kliknięć.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/10-pin.png" alt="Przypinanie do pulpitu w Shoterze" />
-  <p align="center"><strong>Przypinanie do pulpitu.</strong> Materiały odniesienia zostają na wierzchu, gdy pracujesz.</p>
-</figure>
-
-### 🎬 Nagrywanie & GIF · Nagrywaj w 4K tak długo, jak potrzebujesz
-
-Zamień „trudne do wyjaśnienia” w nagranie, które zrozumie każdy.
-
-- 720p / 1080p / 2K / 4K przy 30 lub 60 fps, bez limitu czasu
-- Podświetlanie kursora i kliknięć; eksport do MP4 albo lekkiego GIF-a
-
-<sub>**Szczegóły:** GIF-y pozostają wystarczająco małe, by trafić do dokumentacji, zgłoszeń i czatu, a tryby wysokiej rozdzielczości dobrze wyglądają na ekranach HiDPI.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/11-recording.png" alt="Nagrywanie i eksport GIF w Shoterze" />
-  <p align="center"><strong>Nagrywanie & GIF.</strong> Pokaż raz zamiast tłumaczyć dwa razy.</p>
-</figure>
-
-### 🔍 OCR offline i tłumaczenie obrazów · Zamień piksele z powrotem w tekst
-
-- **OCR offline:** wiele języków, kopiowanie i wklejanie za jednym razem
-- **Tłumaczenie obrazów:** czytaj obcojęzyczne zrzuty we własnym języku
-- **Skanowanie kodów QR i kreskowych:** linki, Wi-Fi, kontakty i kody produktów
-
-<sub>**Szczegóły:** rozpoznawanie działa na Twoim urządzeniu, a wyniki są o jedno kliknięcie od schowka.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/04-ocr-translation.png" alt="OCR offline i tłumaczenie obrazów w Shoterze" />
-  <p align="center"><strong>OCR offline i tłumaczenie obrazów.</strong> Wydobywaj tekst i tłumacz bez wychodzenia z procesu przechwytywania.</p>
-</figure>
-
-### ✨ Wycinanie i wymazywanie AI · AI, które dokończy zrzut za Ciebie
-
-- **Wycinanie AI:** ludzie, produkty, logotypy — przezroczysty PNG w kilka sekund
-- **Wymazywanie AI:** usuń bałagan i znaki wodne; AI odtworzy to, co było pod spodem
-
-<sub>**Szczegóły:** oba narzędzia działają na lokalnych modelach — oryginalny obraz nie jest przesyłany. Gotowe wycinanki skopiujesz albo zapiszesz jako przezroczysty PNG.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/05-ai-cutout.png" alt="Wycinanie AI w Shoterze" />
-  <p align="center"><strong>Wycinanie AI.</strong> Obiekt i tło rozdzielone w jednym kroku.</p>
-</figure>
-
-<br/>
-
-## Więcej możliwości
-
-### 🖊️ Adnotacje i ukrywanie
-
-Strzałki, tekst, pędzel, zakreślacz, numeracja kroków i lupa; mozaika i rozmycie gaussowskie dla wszystkiego, co prywatne.
-
-<sub>**Szczegóły:** adnotacje można przenosić, skalować i obracać, z cofaniem i ponawianiem, gdy zmienisz zdanie.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/03-annotation-redaction.png" alt="Narzędzia adnotacji i ukrywania w Shoterze" />
-  <p align="center"><strong>Adnotacje i ukrywanie.</strong> Wyjaśniaj kroki jasno i chroń to, co wrażliwe.</p>
-</figure>
-
-### 😀 Naklejki emoji
-
-Setki naklejek, skalowanych i umieszczanych gdziekolwiek — odrobina zabawy i mocniejsze podkreślenie tego, co ważne.
-
-<figure>
-  <img src="src/assets/images/readme/06-emoji-stickers.png" alt="Naklejki emoji SnipArc" />
-  <p align="center"><strong>Naklejki emoji.</strong> Skup wzrok dokładnie na tym, co ważne.</p>
-</figure>
-
-### 🖥️ Tryb prezentacji
-
-Naciśnij `Pause`, aby posprzątać przed demonstracją albo nagraniem; po zakończeniu wszystko wróci na swoje miejsce.
-
-<figure>
-  <img src="src/assets/images/readme/07-presentation-mode.png" alt="Tryb prezentacji SnipArc" />
-  <p align="center"><strong>Tryb prezentacji.</strong> Jedno naciśnięcie porządkuje pulpit, drugie cofa zmiany.</p>
-</figure>
-
-### 🧰 Drobne szczegóły
-
-- **Przeglądarka i edytor obrazów:** otwieraj zrzuty we własnym oknie — przeglądaj katalog, powiększaj, poprawiaj
-- **Wiele monitorów i HiDPI:** jedna przestrzeń współrzędnych na wszystkich ekranach; ostrość na ekranach o wysokiej gęstości pikseli
-- **Tryb ciemny:** zgodnie z systemem albo według własnego wyboru
-- **Eksport i personalizacja:** szybki zapis, autozapis i szablony nazw plików; własne skróty klawiszowe, język, czcionki i uruchamianie
-
-<br/>
-
-## FAQ
-
-**Czy potrzebuję połączenia z internetem?**
-Zrzuty ekranu i edycja odbywają się na Twoim komputerze; OCR offline, wycinanie AI i wymazywanie AI również działają na Twoim urządzeniu.
-
-**Jakich skrótów klawiszowych używa?**
-`F1` zrzut · `F3` przypinanie · `Pause` tryb prezentacji.
-
-**Jak zrobić zrzut długiej strony?**
-Przełącz na Długi zrzut i przewijaj — ujęcia zostaną automatycznie scalone w jeden obraz.
-
-Więcej odpowiedzi znajdziesz w [FAQ na stronie internetowej](https://sniparc.mosuzo.com/pl/faq).
-
-<br/>
-
-## Skupiony przepływ pracy w Windows
-
-1. Dodawaj adnotacje od razu (tryb Adnotacje od razu) albo skopiuj najpierw, a edytuj później (tryb Elegancko).
-2. Długie treści przechwyć Długim zrzutem; gdy potrzebujesz demonstracji, włącz Nagrywanie & GIF i nagraj klip.
-3. Zapisz, skopiuj albo udostępnij; naciśnij `F3`, gdy chcesz mieć zrzut obok siebie.
-
-<br/>
-
-## Prywatność i kontrola
-
-Zrzuty ekranu są przechowywane lokalnie; OCR offline, wycinanie AI i wymazywanie AI działają na Twoim urządzeniu, więc przetwarzanie nie wysyła zrzutów. Szczegóły znajdziesz w [polityce prywatności](https://sniparc.mosuzo.com/pl/privacy).
-
-<br/>
-
-## Obsługiwane języki
-
-SnipArc jest dostępna w **15 językach interfejsu**:
-
-<p>
-  <kbd>Angielski</kbd>
-  <kbd>Chiński uproszczony</kbd>
-  <kbd>Chiński tradycyjny</kbd>
-  <kbd>Japoński</kbd>
-  <kbd>Portugalski (Brazylia)</kbd>
-  <kbd>Hiszpański</kbd>
-  <kbd>Niemiecki</kbd>
-  <kbd>Francuski</kbd>
-  <kbd>Włoski</kbd>
-  <kbd>Koreański</kbd>
-  <kbd>Rosyjski</kbd>
-  <kbd>Arabski</kbd>
-  <kbd>Niderlandzki</kbd>
-  <kbd>Polski</kbd>
-  <kbd>Szwedzki</kbd>
-</p>
-
-<br/>
-
-## Słowa kluczowe
-
-SnipArc; SnipArc AI; Mosuzo Studio; narzędzie do zrzutów ekranu; długi zrzut; zrzut długiej strony; adnotacje na zrzutach; przypinanie do pulpitu; nagrywanie ekranu; nagrywanie GIF; wycinanie AI; wymazywanie AI; OCR offline; tłumaczenie obrazów
-
-<br/>
-
-## Pobieranie i edycje
 
 <p align="center">
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases" target="_self">
-    <img src="src/assets/images/readme/github-releases-badge.pl.svg" height="44" alt="Więcej wersji w GitHub Releases" />
-  </a>
+  <img src="src/assets/images/readme/icons/features.svg" width="17" align="absmiddle" alt="" /> <strong>Spis treści</strong> &ensp;
+  <a href="#zrzuty-ekranu">Zrzuty ekranu</a> ·
+  <a href="#funkcje">Funkcje</a> ·
+  <a href="#pobieranie">Pobieranie</a> ·
+  <a href="#pomoc-i-opinie">Pomoc</a>
 </p>
 
-> **Wymagania:** Windows 10 / 11 (64-bit).
->
-> **Edycje:** Standard i Lite — zobacz [porównanie wersji](https://sniparc.mosuzo.com/pl/versions).
-
-<br/>
-
-## Wsparcie i opinie
-
-Pytania, sugestie i opinie są zawsze mile widziane.
+<table>
+  <tr>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#windows"><img src="src/assets/images/readme/badges/windows.svg" width="117" alt="Windows 10 / 11" /></a><br />
+      <a href="#windows"><img src="src/assets/images/real/windows-8.4.1/live-annotation.en.png" width="100%" alt="Mapa szlaku w SnipArc w systemie Windows ze strzałką i numerami przy dystansie i sumie podejść" /></a><br />
+      <sub>Udostępnij trasę</sub>
+    </td>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#macos"><img src="src/assets/images/readme/badges/macos.svg" width="95" alt="macOS 15+" /></a><br />
+      <a href="#macos"><img src="src/assets/images/real/macos/desktop.en.webp" width="100%" alt="Wiosenna paleta przypięta obok listy papierów i tuszów na biurku w macOS" /></a><br />
+      <sub>Porównaj kolory</sub>
+    </td>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#linux"><img src="src/assets/images/readme/badges/linux.svg" width="130" alt="Linux · Wayland i X11" /></a><br />
+      <a href="#linux"><img src="src/assets/images/real/linux/ubuntu-26.04-annotation.en.png" width="100%" alt="Wersja systemu w ustawieniach Ubuntu 26.04 LTS oznaczona w SnipArc strzałką i numerami" /></a><br />
+      <sub>Wskaż ustawienie</sub>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <a href="https://sniparc.mosuzo.com">
-    <img src="src/assets/images/readme/official-website-badge.svg" height="40" alt="Odwiedź oficjalną witrynę SnipArc" />
-  </a>
-  <a href="https://github.com/mosuzo-studio/SnipArc/issues">
-    <img src="https://img.shields.io/badge/Opinie%20i%20b%C5%82%C4%99dy-715A8A?style=for-the-badge&amp;logo=github&amp;logoColor=white" height="40" alt="Podziel się opinią lub zgłoś błąd" />
-  </a>
-  <a href="https://sniparc.mosuzo.com/pl/changelog">
-    <img src="https://img.shields.io/badge/Historia%20zmian-3F7C73?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" height="40" alt="Przeczytaj historię zmian SnipArc" />
-  </a>
-  <a href="mailto:mosuzo.studio@gmail.com">
-    <img src="https://img.shields.io/badge/Napisz%20do%20nas-A75D5D?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" height="40" alt="Napisz e-mail do Mosuzo Studio" />
-  </a>
+  Podoba Ci się SnipArc? <a href="https://github.com/mosuzo-studio/SnipArc"><strong>⭐ Daj projektowi gwiazdkę w serwisie GitHub</strong></a>. Twoje wsparcie wiele dla mnie znaczy!
 </p>
 
-<br/>
+## Zrzuty ekranu
 
-## Wesprzyj SnipArc na Ko-fi
+### Windows
 
-Jeśli SnipArc ułatwia Ci pracę, wesprzyj nas na Ko-fi — dzielimy się tam także nowościami z prac nad aplikacją.
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Jak długa jest trasa?** Zaznacz na mapie dystans 8,4 km i sumę podejść 420 m, a potem wyślij mapę znajomym.
 
-<p align="center">
-  <a href="https://ko-fi.com/mosuzo">
-    <img src="src/assets/images/readme/support_me_on_kofi_beige.png" width="180" alt="Wesprzyj SnipArc na Ko-fi" />
-  </a>
-</p>
+![Mapa szlaku w SnipArc w systemie Windows ze strzałką i numerami przy dystansie i sumie podejść](src/assets/images/real/windows-8.4.1/live-annotation.en.png)
+
+<img src="src/assets/images/readme/icons/scroll.svg" width="21" align="absmiddle" alt="" /> **Gdzie można odpocząć?** Dzięki przechwytywaniu przewijanemu zapiszesz na jednym obrazie wszystkie punkty orientacyjne i postoje z dziennika wędrówki.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="src/assets/images/real/windows-8.4.1/scrolling-capture-active.en.png" width="100%" alt="Dziennik wędrówki w systemie Windows z widocznym po prawej podglądem łączonych fragmentów" /><br />
+      <sub>Podgląd przy przewijaniu</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="src/assets/images/real/windows-8.4.1/scrolling-capture.en.png" width="100%" alt="Podgląd całego dziennika wędrówki w systemie Windows przed zapisaniem w jednym pliku PNG" /><br />
+      <sub>Zapisz całą trasę</sub>
+    </td>
+  </tr>
+</table>
+
+### macOS
+
+<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **Dobierz kolory do wiosennej kolekcji** Przypnij próbki obok listy materiałów i sprawdź, jak papier komponuje się z tuszem.
+
+![Wiosenna paleta przypięta obok listy papierów i tuszów na biurku w macOS](src/assets/images/real/macos/desktop.en.webp)
+
+<table>
+  <tr>
+    <td width="39.4%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="Cztery próbki kolorów przypięte obok listy materiałów w macOS" /><br />
+      <strong>Przypnij</strong><br />
+      <sub>Porównaj tusze</sub>
+    </td>
+    <td width="29.2%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="Zaproszenie na warsztaty w macOS z godziną rozpoczęcia i przyciskiem rezerwacji zaznaczonymi na czerwono" /><br />
+      <strong>Oznacz</strong><br />
+      <sub>Wskaż godzinę</sub>
+    </td>
+    <td width="31.4%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="Miejsce i czas zbiórki oraz lista wyposażenia odczytane z notatek terenowych przez OCR offline w macOS" /><br />
+      <strong>Kopiuj tekst</strong><br />
+      <sub>Godzina zbiórki</sub>
+    </td>
+  </tr>
+</table>
+
+### Linux
+
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Pokaż, gdzie sprawdzić wersję systemu** Ponumeruj kroki w ustawieniach Ubuntu i wskaż strzałką wersję w sekcji informacji o systemie.
+
+![Wersja systemu w ustawieniach Ubuntu 26.04 LTS oznaczona w SnipArc strzałką i numerami](src/assets/images/real/linux/ubuntu-26.04-annotation.en.png)
+
+<p align="center"><sub>Maszyna wirtualna z Ubuntu 26.04 LTS · GNOME Wayland</sub></p>
+
+<img src="src/assets/images/readme/icons/qr.svg" width="21" align="absmiddle" alt="" /> **Odczytaj bilet z ekranu** Skopiuj identyfikator wejścia z kodu QR na bilecie na noc obserwacji gwiazd. Wynik znajdziesz w historii skanowania bieżącej sesji.
+
+![Bilet i wynik odczytu kodu QR offline w systemie Linux z zaznaczonym identyfikatorem wejścia](src/assets/images/real/linux/qr-scan.en.png)
+
+## Funkcje
+
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Zrzuty ekranu i adnotacje** Kopiuj po zwolnieniu przycisku myszy lub najpierw dodaj strzałki, numery i mozaikę.
+
+<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **Przypinanie do pulpitu** Przypisz do dwukliku opcję **Przełącz widok miniatury**, aby zmniejszyć obraz lub przywrócić jego rozmiar.
+
+<img src="src/assets/images/readme/icons/record.svg" width="21" align="absmiddle" alt="" /> **Nagrywanie ekranu** W systemie Windows nagraj poradnik w MP4 lub krótką, zapętloną animację GIF.
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **OCR offline** Skopiuj tekst ze zrzutu lub wyróżnij zdanie na przypiętym obrazie.
+
+<img src="src/assets/images/readme/icons/ai.svg" width="21" align="absmiddle" alt="" /> **Wycinanie i wymazywanie z AI** Usuwaj tło i zbędne obiekty na własnym komputerze za pomocą [modułów AI offline (EN)](https://sniparc.mosuzo.com/guide/troubleshooting#offline-ai).
+
+<img src="src/assets/images/readme/icons/translate.svg" width="21" align="absmiddle" alt="" /> **Tłumaczenie obrazów** SnipArc wysyła obraz do wybranej przez Ciebie internetowej usługi tłumaczenia.
+
+Zapisz obszar za pomocą opcji **Przechwytywanie niestandardowe** i zmień kolejność przycisków na **pasku narzędzi**. W **edytorze obrazów** dodasz do swoich zdjęć tekst i **wzory LaTeX**.
+
+<img src="src/assets/images/readme/icons/website.svg" width="17" align="absmiddle" alt="" /> [Poznaj funkcje w witrynie](https://sniparc.mosuzo.com/pl/#features) · [Sprawdź obsługę platform](#pobieranie)
+
+## Pobieranie
+
+Na wszystkich trzech platformach możesz robić zrzuty, dodawać adnotacje, przypinać obrazy i odczytywać kody QR oraz kody kreskowe offline. Windows i macOS obsługują też OCR offline, tłumaczenie obrazów oraz wycinanie i wymazywanie z AI.
+
+Ten sam plik AppImage działa we wszystkich zgodnych dystrybucjach Linuksa x86_64 i obsługuje zarówno **Wayland, jak i X11**.
+
+| Wybierz platformę                                                                                                                                                                                                             | Pierwszy zrzut ekranu                                                                                                       |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| <img src="src/assets/images/readme/icons/windows.svg" width="18" align="absmiddle" alt="" /> [Windows 10 / 11](https://sniparc.mosuzo.com/pl/download#windows-download)<br /><sub>x64 · Instalator lub wersja przenośna</sub> | Naciśnij <kbd>F1</kbd> i zaznacz obszar. Możesz też przechwycić przewijaną stronę lub nagrać ekran w formacie MP4 albo GIF. |
+| <img src="src/assets/images/readme/icons/macos.svg" width="18" align="absmiddle" alt="" /> [macOS 15+](https://sniparc.mosuzo.com/pl/download#macos)<br /><sub>Intel · Apple Silicon</sub>                                    | Przeciągnij SnipArc do folderu Aplikacje. Na pasku menu wybierz Zrzut ekranu i przyznaj wymagane uprawnienia.               |
+| <img src="src/assets/images/readme/icons/linux.svg" width="19" align="absmiddle" alt="" /> [Linux](https://sniparc.mosuzo.com/pl/download#linux)<br /><sub>x86_64 · AppImage<br />Wayland · X11</sub>                         | Kliknij Przechwytywanie w oknie sterowania. W sesji Wayland możesz ręcznie przewijać długą stronę podczas przechwytywania.  |
+
+<img src="src/assets/images/readme/icons/download.svg" width="17" align="absmiddle" alt="" /> **[Windows x64](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5)**　Instalator zajmuje 13,8 MB, a archiwum wersji przenośnej 11,6 MB. W razie potrzeby pobierz osobno moduły AI offline.
+
+<img src="src/assets/images/readme/icons/guide.svg" width="17" align="absmiddle" alt="" /> [Szybki start](https://sniparc.mosuzo.com/pl/guide) · [Skróty klawiszowe](https://sniparc.mosuzo.com/pl/guide/shortcuts) · [Poradnik dla Linuksa (EN)](https://sniparc.mosuzo.com/guide#linux-appimage) · <img src="src/assets/images/readme/icons/github.svg" width="17" align="absmiddle" alt="" /> [Pliki na GitHubie](https://github.com/mosuzo-studio/SnipArc/releases)
+
+## Pomoc i opinie
+
+Zajrzyj do sekcji [rozwiązywania problemów](https://sniparc.mosuzo.com/pl/guide/troubleshooting), [zgłoś problem](https://github.com/mosuzo-studio/SnipArc/issues) lub [napisz do nas](mailto:mosuzo.studio@gmail.com). Podaj system operacyjny, wersję SnipArc i kroki pozwalające odtworzyć problem.
 
 ---
 
 <p align="center">
-  <a href="https://sniparc.mosuzo.com">
-    <img src="src/assets/images/readme/mosuzo-studio-logo.svg" width="24" align="middle" alt="Logo Mosuzo Studio" />
-  </a>
-  <strong>Mosuzo Studio</strong> · © 2026 Wszelkie prawa zastrzeżone<br/>
-  Stworzone dla Windows, aby zrzuty ekranu, wyjaśnienia wizualne i materiały odniesienia na pulpicie powstawały szybciej.
-</p>
-
-<p align="center">
-  <a href="https://sniparc.mosuzo.com">Witryna</a> ·
-  <a href="https://sniparc.mosuzo.com/pl/versions">Wersje</a> ·
-  <a href="https://sniparc.mosuzo.com/pl/changelog">Historia zmian</a> ·
-  <a href="https://sniparc.mosuzo.com/pl/faq">FAQ</a> ·
-  <a href="https://sniparc.mosuzo.com/pl/privacy">Prywatność</a> ·
-  <a href="https://github.com/mosuzo-studio/SnipArc/issues">Opinie</a>
+  <strong>Mosuzo Studio</strong> ·
+  <a href="https://sniparc.mosuzo.com/privacy">Prywatność</a> ·
+  <a href="https://ko-fi.com/mosuzo">Wesprzyj SnipArc</a> ·
+  <a href="#sniparc">Wróć na górę ↑</a>
 </p>

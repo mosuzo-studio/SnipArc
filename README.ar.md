@@ -1,344 +1,181 @@
-<p align="center">
-  <img src="src/assets/favicons/favicon.svg" width="88" alt="شعار SnipArc" />
+<p align="center" dir="rtl">
+  <img src="src/assets/favicons/favicon.svg" width="76" alt="شعار SnipArc" />
 </p>
 
 <h1 align="center">SnipArc</h1>
 
-<p align="center">
-  <strong>التقط بدقة. اشرح بوضوح. واصل العمل.</strong><br/>
-  لقطة شاشة · لقطة طويلة · تثبيت على سطح المكتب · تسجيل الشاشة وGIF · OCR دون اتصال · إزالة الخلفية والمحو بالذكاء الاصطناعي
-</p>
-
-<p align="center">
-  تطبيق التقاط على Windows: التقط بسرعة، وعلّق بسرعة، وأبقِ اللقطة قريبة؛<br/>
-  انسخ فورًا، أو علّق في الحال.
-</p>
-
-<p align="center">
-  <a href="https://sniparc.mosuzo.com"><img src="https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9_%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-sniparc.mosuzo.com-8172b3?style=for-the-badge" height="40" alt="زيارة موقع SnipArc الرسمي" /></a>
-  <a href="https://sniparc.mosuzo.com/ar/faq"><img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%A3%D8%B3%D8%A6%D9%84%D8%A9_%D8%A7%D9%84%D8%B4%D8%A7%D8%A6%D8%B9%D8%A9-4c72b0?style=for-the-badge" height="40" alt="اقرأ الأسئلة الشائعة" /></a>
-  <a href="https://sniparc.mosuzo.com/ar/changelog"><img src="https://img.shields.io/badge/%D8%B3%D8%AC%D9%84_%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%D8%A7%D8%AA-3F7C73?style=for-the-badge" height="40" alt="اقرأ سجل تحديثات SnipArc" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases"><img src="https://img.shields.io/github/v/release/mosuzo-studio/SnipArc?display_name=tag&label=Release&color=4c72b0" alt="أحدث إصدار" /></a>
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases"><img src="https://img.shields.io/github/downloads/mosuzo-studio/SnipArc/total?label=%D8%A7%D9%84%D8%AA%D9%86%D8%B2%D9%8A%D9%84%D8%A7%D8%AA&color=dd8452" alt="إجمالي التنزيلات" /></a>
-  <img src="https://img.shields.io/badge/platform-Windows_10%2F11%2B-748aa0?logo=windows&logoColor=white" alt="Windows 10/11+" />
-  <img src="https://img.shields.io/badge/languages-15-55a868" alt="15 لغة واجهة" />
-</p>
-
-<p align="center">
+<p align="center" dir="ltr">
+  <img src="src/assets/images/readme/icons/language.svg" width="17" align="absmiddle" alt="" />
   <a href="README.md">English</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
   <a href="README.ja.md">日本語</a> ·
-  <a href="README.pt-BR.md">Português (Brasil)</a> ·
-  <a href="README.es.md">Español</a> ·
+  <a href="README.pt-BR.md">Português&nbsp;(Brasil)</a> ·
+  <a href="README.es.md">Español</a><br />
   <a href="README.de.md">Deutsch</a> ·
   <a href="README.fr.md">Français</a> ·
   <a href="README.it.md">Italiano</a> ·
   <a href="README.ko.md">한국어</a> ·
   <a href="README.ru.md">Русский</a> ·
-  <strong><a href="README.ar.md">العربية</a></strong> ·
+  <strong>العربية</strong> ·
   <a href="README.nl.md">Nederlands</a> ·
   <a href="README.pl.md">Polski</a> ·
   <a href="README.sv.md">Svenska</a>
 </p>
 
-<br/>
-
-<p align="center">
-  <strong>تنزيل SnipArc</strong> · Windows 10 / 11 (64 بت)
+<p align="center" dir="rtl">
+  <strong>لقطات سريعة وأدوات متكاملة وملف تثبيت صغير.</strong><br />
+  التقاط بالتمرير · تثبيت على سطح المكتب · تسجيل الشاشة · استخراج النص دون اتصال · إزالة الخلفية والعناصر بالذكاء الاصطناعي
 </p>
 
-<p align="center">
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases" target="_self"><img src="https://img.shields.io/badge/GitHub_Releases-%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA_%D8%A3%D8%AE%D8%B1%D9%89-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" height="40" alt="المزيد من الإصدارات على GitHub Releases" /></a>
+<p align="center" dir="rtl">
+  حدّد منطقة على Windows أو macOS أو Linux ثم أفلت زر الفأرة لنسخها، أو أضف ملاحظاتك قبل النسخ.<br />
+  حجم ملف التثبيت لنظام Windows x64 هو <strong>13.8&nbsp;MB</strong> فقط.
 </p>
 
-<details open>
-<summary><strong>🧭 تنقل سريع</strong></summary>
-
-| ما الذي يفعله | اعرف المزيد | ابدأ الآن |
-| --- | --- | --- |
-| [القدرات الأساسية](#القدرات-الأساسية): لقطة شاشة · لقطة طويلة · تثبيت على سطح المكتب · تسجيل الشاشة وGIF · OCR دون اتصال · إزالة الخلفية والمحو بالذكاء الاصطناعي<br/>[قدرات إضافية](#قدرات-إضافية): التعليق والإخفاء · ملصقات إيموجي · وضع العرض · الوضع الداكن · شاشات متعددة | [مصمم للعمل الذي يلي كل لقطة شاشة](#مصمم-للعمل-الذي-يلي-كل-لقطة-شاشة)<br/>[الأسئلة الشائعة](#الأسئلة-الشائعة)<br/>[سير عمل مركز على Windows](#سير-عمل-مركز-على-windows)<br/>[الخصوصية والتحكم](#الخصوصية-والتحكم)<br/>[اللغات المدعومة](#اللغات-المدعومة) | [التنزيل والإصدارات](#التنزيل-والإصدارات)<br/>[الدعم والملاحظات](#الدعم-والملاحظات)<br/>[ادعم SnipArc على Ko-fi](#ادعم-sniparc-على-ko-fi) |
-
-</details>
-
-> **ثلاث خطوات للبدء:** ① ثبّت → ② اضغط `F1` وحدّد المنطقة → ③ علّق وانسخ، أو اضغط `F3` لتثبيت اللقطة على سطح المكتب.
-
-<figure>
-  <img src="src/assets/images/readme/01-overview.png" alt="نظرة عامة على SnipArc" />
-  <p align="center"><strong>SnipArc في لمحة.</strong> من اللقطات واللقطات الطويلة إلى التثبيت والتسجيل واستخراج النص وتنظيف الذكاء الاصطناعي — كل ذلك في نافذة واحدة.</p>
-</figure>
-
-<br/>
-
-## مصمم للعمل الذي يلي كل لقطة شاشة
-
-الجزء الصعب نادرًا ما يكون الالتقاط نفسه — بل كل ما يأتي بعده: التعليق، والإخفاء، ودمج صفحة طويلة، واستخراج النص، وإبقاء مرجع أمام عينيك. يجمع SnipArc هذا العمل في مسار واحد، فتكون اللقطة جاهزة لحظة التقاطها.
-
-- **بلا مرحلة ثانية:** علّق وأخفِ وكبّر من شريط الأدوات نفسه
-- **كل الطويل في صورة واحدة:** صفحات ومحادثات ومستندات طويلة، تُدمج تلقائيًا
-- **المراجع تبقى أمام عينيك:** اضغط `F3` لتثبيت اللقطة في الأعلى أثناء عملك
-
-استخدامات شائعة: ملاحظات المنتج، وتقارير الأخطاء، والدروس والتوثيق، وردود الدعم، ومراجعات التصميم، والعروض التوضيحية.
-
-<br/>
-
-## القدرات الأساسية
-
-### 📸 لقطة شاشة · التقط بضغطة واحدة وحدّد الإطار بدقة
-
-اضغط `F1`؛ مرّر المؤشر فيلتصق SnipArc بالنافذة أو الزر الذي تحتها، ثم اضبط الحدود بدقة عبر المكبّر.
-
-- أسهم وأرقام خطوات ونصوص وفسيفساء، تُضاف في الحال
-- حجم ثابت ونسبة وإحداثيات وتأخير للقطات المتكررة
-
-<sub>**بالتفصيل:** الالتصاق بحدود النوافذ وعناصر الواجهة، وتعديلات على مستوى البكسل، وإعدادات محفوظة والتقاط مؤجل.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/02-smart-capture.png" alt="مساحة الالتقاط الذكي والتعليق في SnipArc" />
-  <p align="center"><strong>التقاط ذكي.</strong> اختر نافذة أو عنصر واجهة، ثم علّق مباشرة من شريط الأدوات.</p>
-</figure>
-
-> **طريقتان للإنهاء — بدّل بينهما في أي وقت**
->
-> **أنيق:** يُنسخ فورًا، وإشعار أسفل اليمين يفتح المحرر. **تعليق فوري:** يظهر شريط الأدوات مع التحديد، فترسم قبل النسخ. كلتاهما في الإعدادات ← الالتقاط.
-
-<figure>
-  <img src="src/assets/images/readme/12-two-modes.png" alt="طريقتان للإنهاء في SnipArc: أنيق وتعليق فوري" />
-  <p align="center"><strong>طريقتان للإنهاء.</strong> يسارًا: أنيق؛ يمينًا: تعليق فوري.</p>
-</figure>
-
-### 📜 لقطة طويلة · صفحة أطول من الشاشة، في لقطة واحدة
-
-صفحات طويلة ومحادثات ممتدة ومستندات كاملة، تُلتقط من الأعلى إلى الأسفل في صورة واحدة.
-
-- تمرير تلقائي أو يدوي — يُلتقط كل إطار أولًا بأول
-- تُطابق الإطارات المتجاورة وتُدمج، فلا تظهر فواصل مرئية
-- معاينة دمج حية: توقّف لحظة اكتمال اللقطة
-
-<sub>**بالتفصيل:** مصممة لصفحات الويب الطويلة وسلاسل المحادثات والمستندات الكاملة؛ واللقطة الجاهزة تنتقل مباشرة إلى المستندات وتذاكر المهام.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/09-longshot.png" alt="لقطة الشاشة الطويلة في SnipArc" />
-  <p align="center"><strong>لقطة طويلة.</strong> صفحات ومحادثات طويلة، تُدمج في صورة واحدة.</p>
-</figure>
-
-### 📌 تثبيت على سطح المكتب · ثبّت المراجع في الأعلى واعمل بجانبها
-
-اضغط `F3` لتبقى اللقطة فوق كل شيء — قارن وارجع إليها دون تبديل النوافذ.
-
-- تكبير وتدوير وشفافية ونفاذ الفأرة
-- النقر المزدوج يبدّل بين الحجم الأصلي والصورة المصغرة؛ واستعادة آخر لقطة مثبتة بنقرة واحدة
-
-<sub>**بالتفصيل:** اسحب أي حافة أو زاوية لتغيير الحجم مع قفل نسبة العرض إلى الارتفاع؛ وتبقى اللقطات المثبتة فوق نوافذك ولا تحجب النقرات.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/10-pin.png" alt="تثبيت SnipArc على سطح المكتب" />
-  <p align="center"><strong>تثبيت على سطح المكتب.</strong> أبقِ المراجع في الأعلى أثناء عملك.</p>
-</figure>
-
-### 🎬 تسجيل الشاشة وGIF · سجّل بدقة 4K مهما طال التسجيل
-
-حوّل ما «يصعب شرحه» إلى مقطع يتابعه أي شخص.
-
-- 720p / 1080p / 2K / 4K بمعدل 30 أو 60 إطارًا في الثانية، دون حد زمني
-- إبراز المؤشر والنقرات؛ والتصدير إلى MP4 أو GIF خفيف
-
-<sub>**بالتفصيل:** تبقى ملفات GIF صغيرة بما يكفي للمستندات وتذاكر المهام والمحادثات، وتحافظ الأوضاع عالية الدقة على وضوحها على شاشات HiDPI.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/11-recording.png" alt="تسجيل الشاشة وتصدير GIF في SnipArc" />
-  <p align="center"><strong>تسجيل الشاشة وGIF.</strong> اعرضها مرة واحدة بدل شرحها مرتين.</p>
-</figure>
-
-### 🔍 OCR دون اتصال وترجمة الصور · أعد البكسلات إلى نص
-
-- **OCR دون اتصال:** لغات متعددة، ونسخ ولصق في خطوة واحدة
-- **ترجمة الصور:** اقرأ اللقطات الأجنبية بلغتك
-- **قراءة رمز QR والباركود:** روابط وWi-Fi وجهات اتصال وأكواد المنتجات
-
-<sub>**بالتفصيل:** يجري التعرّف على جهازك، والنتائج على بعد نقرة واحدة من الحافظة.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/04-ocr-translation.png" alt="OCR دون اتصال وترجمة الصور في SnipArc" />
-  <p align="center"><strong>OCR دون اتصال وترجمة الصور.</strong> استخرج النص وترجم دون مغادرة مسار الالتقاط.</p>
-</figure>
-
-### ✨ إزالة الخلفية والمحو بالذكاء الاصطناعي · ذكاء اصطناعي يُكمل اللقطة عنك
-
-- **إزالة الخلفية:** أشخاص ومنتجات وشعارات — ملف PNG شفاف في ثوانٍ
-- **المحو:** أزل الفوضى والعلامات المائية؛ ويعيد الذكاء الاصطناعي بناء ما كان خلفها
-
-<sub>**بالتفصيل:** كلاهما يعمل بنماذج محلية — ولا تُرفع الصورة الأصلية أبدًا. ويمكن نسخ النتائج أو حفظها كملفات PNG شفافة.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/05-ai-cutout.png" alt="إزالة الخلفية بالذكاء الاصطناعي في SnipArc" />
-  <p align="center"><strong>إزالة الخلفية.</strong> العنصر والخلفية، يفترقان في خطوة واحدة.</p>
-</figure>
-
-<br/>
-
-## قدرات إضافية
-
-### 🖊️ التعليق والإخفاء
-
-أسهم ونص وقلم وقلم تحديد وترقيم خطوات ومكبّر؛ وفسيفساء وتمويه غاوسي لكل ما هو خاص.
-
-<sub>**بالتفصيل:** تتحرك التعليقات وتتغير أحجامها وتدور، مع تراجع وإعادة متى غيّرت رأيك.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/03-annotation-redaction.png" alt="أدوات التعليق والإخفاء في SnipArc" />
-  <p align="center"><strong>التعليق والإخفاء.</strong> وضّح الخطوات بوضوح، وأبقِ الأجزاء الحساسة بعيدة عن الأنظار.</p>
-</figure>
-
-### 😀 ملصقات إيموجي
-
-مئات الملصقات، تُكبّر وتوضع في أي مكان — لمسة من المرح، وقدر أكبر من الإبراز.
-
-<figure>
-  <img src="src/assets/images/readme/06-emoji-stickers.png" alt="ملصقات إيموجي في SnipArc" />
-  <p align="center"><strong>ملصقات إيموجي.</strong> وجّه الأنظار إلى ما يهم بالضبط.</p>
-</figure>
-
-### 🖥️ وضع العرض
-
-اضغط `Pause` لترتيب سطح المكتب قبل عرض أو تسجيل؛ ويعود كل شيء كما كان بعده.
-
-<figure>
-  <img src="src/assets/images/readme/07-presentation-mode.png" alt="وضع العرض في SnipArc" />
-  <p align="center"><strong>وضع العرض.</strong> ضغطة واحدة لترتيب سطح المكتب، وضغطة واحدة للتراجع.</p>
-</figure>
-
-### 🧰 تفاصيل صغيرة
-
-- **عارض الصور ومحررها:** افتح اللقطات في نافذة مستقلة — تنقّل بين ملفات المجلد، وكبّر الصورة، وأجرِ لمسات التعديل
-- **شاشات متعددة وHiDPI:** فضاء إحداثيات واحد على كل الشاشات؛ ويبقى العرض حادًا على شاشات الدقة العالية
-- **الوضع الداكن:** اتبع النظام أو اختر ما يناسبك
-- **التصدير والتخصيص:** حفظ سريع وحفظ تلقائي وقالب لأسماء الملفات؛ واختصارات ولغة وخطوط وبدء تشغيل قابلة للتخصيص
-
-<br/>
-
-## الأسئلة الشائعة
-
-**هل أحتاج إلى اتصال بالإنترنت؟**
-تجري لقطات الشاشة والتحرير على جهازك؛ كما يعمل OCR دون اتصال وإزالة الخلفية والمحو بالذكاء الاصطناعي على جهازك أيضًا.
-
-**ما الاختصارات التي يستخدمها؟**
-`F1` التقاط · `F3` تثبيت · `Pause` وضع العرض.
-
-**كيف ألتقط صفحة طويلة؟**
-بدّل إلى لقطة طويلة ومرّر الصفحة — تُدمج الإطارات تلقائيًا في صورة واحدة.
-
-لمزيد من الأجوبة، راجع [الأسئلة الشائعة على الموقع](https://sniparc.mosuzo.com/ar/faq).
-
-<br/>
-
-## سير عمل مركز على Windows
-
-1. علّق في الحال (تعليق فوري)، أو انسخ أولًا وحرّر لاحقًا (أنيق).
-2. المحتوى الطويل إلى لقطة طويلة؛ وتحتاج إلى عرض توضيحي — سجّل مقطعًا بواسطة تسجيل الشاشة وGIF.
-3. احفظ أو انسخ أو شارك؛ واضغط `F3` عندما تريد اللقطة بجانبك.
-
-<br/>
-
-## الخصوصية والتحكم
-
-تُحفظ اللقطات محليًا؛ ويعمل OCR دون اتصال وإزالة الخلفية والمحو بالذكاء الاصطناعي على جهازك، فلا تُرفع لقطاتك أثناء المعالجة. اقرأ [سياسة الخصوصية](https://sniparc.mosuzo.com/ar/privacy) للتفاصيل.
-
-<br/>
-
-## اللغات المدعومة
-
-يأتي SnipArc بـ **15 لغة واجهة**:
-
-<p>
-  <kbd>الإنجليزية</kbd>
-  <kbd>الصينية المبسطة</kbd>
-  <kbd>الصينية التقليدية</kbd>
-  <kbd>اليابانية</kbd>
-  <kbd>البرتغالية (البرازيل)</kbd>
-  <kbd>الإسبانية</kbd>
-  <kbd>الألمانية</kbd>
-  <kbd>الفرنسية</kbd>
-  <kbd>الإيطالية</kbd>
-  <kbd>الكورية</kbd>
-  <kbd>الروسية</kbd>
-  <kbd>العربية</kbd>
-  <kbd>الهولندية</kbd>
-  <kbd>البولندية</kbd>
-  <kbd>السويدية</kbd>
+<p align="center" dir="rtl">
+  <a href="https://sniparc.mosuzo.com/ar"><img src="src/assets/images/readme/badges/website.svg" width="217" alt="موقع SnipArc · sniparc.mosuzo.com" /></a>
+  <a href="https://sniparc.mosuzo.com/ar/download"><img src="src/assets/images/readme/badges/download.ar.svg" width="86" alt="تنزيل" /></a>
+  <a href="https://sniparc.mosuzo.com/ar/faq"><img src="src/assets/images/readme/badges/faq.ar.svg" width="106" alt="أسئلة شائعة" /></a>
+  <a href="https://sniparc.mosuzo.com/ar/changelog"><img src="src/assets/images/readme/badges/changelog.ar.svg" width="86" alt="ما الجديد" /></a>
 </p>
 
-<br/>
-
-## الكلمات المفتاحية
-
-SnipArc؛ SnipArc AI؛ Mosuzo Studio؛ أداة لقطات الشاشة؛ التقاط بالتمرير؛ لقطة طويلة؛ التعليق على اللقطات؛ تثبيت على سطح المكتب؛ تسجيل الشاشة؛ تسجيل GIF؛ إزالة الخلفية بالذكاء الاصطناعي؛ المحو بالذكاء الاصطناعي؛ OCR دون اتصال؛ ترجمة الصور
-
-<br/>
-
-## التنزيل والإصدارات
-
-<p align="center">
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases" target="_self">
-    <img src="src/assets/images/readme/github-releases-badge.ar.svg" height="44" alt="المزيد من الإصدارات على GitHub Releases" />
-  </a>
+<p align="center" dir="rtl">
+  <img src="src/assets/images/readme/icons/features.svg" width="17" align="absmiddle" alt="" /> <strong>الفهرس</strong> &ensp;
+  <a href="#لقطات-الشاشة">لقطات الشاشة</a> ·
+  <a href="#المزايا">المزايا</a> ·
+  <a href="#التنزيلات">التنزيلات</a> ·
+  <a href="#المساعدة-والملاحظات">المساعدة</a>
 </p>
 
-> **المتطلبات:** Windows 10 / 11 (64 بت).
->
-> **الإصدارات:** النسخة القياسية ونسخة Lite — راجع [مقارنة الإصدارات](https://sniparc.mosuzo.com/ar/versions).
+<table dir="rtl">
+  <tr>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#windows"><img src="src/assets/images/readme/badges/windows.svg" width="117" alt="Windows 10 / 11" /></a><br />
+      <a href="#windows"><img src="src/assets/images/real/windows-8.4.1/live-annotation.en.png" width="100%" alt="خريطة المسار في SnipArc على Windows مع سهم وأرقام تشير إلى المسافة ومجموع الصعود" /></a><br />
+      <sub>شارك المسار</sub>
+    </td>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#macos"><img src="src/assets/images/readme/badges/macos.svg" width="95" alt="macOS 15+" /></a><br />
+      <a href="#macos"><img src="src/assets/images/real/macos/desktop.en.webp" width="100%" alt="لوحة ألوان الربيع مثبّتة بجانب قائمة الورق والحبر على سطح مكتب macOS" /></a><br />
+      <sub>قارن الألوان</sub>
+    </td>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#linux"><img src="src/assets/images/readme/badges/linux.svg" width="130" alt="Linux · Wayland وX11" /></a><br />
+      <a href="#linux"><img src="src/assets/images/real/linux/ubuntu-26.04-annotation.en.png" width="100%" alt="سهم وأرقام من SnipArc تشير إلى إصدار النظام في إعدادات Ubuntu 26.04 LTS" /></a><br />
+      <sub>حدّد الإعداد</sub>
+    </td>
+  </tr>
+</table>
 
-<br/>
-
-## الدعم والملاحظات
-
-الأسئلة والاقتراحات والملاحظات موضع ترحيب دائمًا.
-
-<p align="center">
-  <a href="https://sniparc.mosuzo.com">
-    <img src="src/assets/images/readme/official-website-badge.svg" height="40" alt="زيارة موقع SnipArc الرسمي" />
-  </a>
-  <a href="https://github.com/mosuzo-studio/SnipArc/issues">
-    <img src="https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA_%D9%88%D8%A7%D9%84%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1-715A8A?style=for-the-badge&amp;logo=github&amp;logoColor=white" height="40" alt="شارك ملاحظاتك أو أبلغ عن خطأ" />
-  </a>
-  <a href="https://sniparc.mosuzo.com/ar/changelog">
-    <img src="https://img.shields.io/badge/%D8%B3%D8%AC%D9%84_%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%D8%A7%D8%AA-3F7C73?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" height="40" alt="اقرأ سجل تحديثات SnipArc" />
-  </a>
-  <a href="mailto:mosuzo.studio@gmail.com">
-    <img src="https://img.shields.io/badge/%D8%B1%D8%A7%D8%B3%D9%84%D9%86%D8%A7-A75D5D?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" height="40" alt="راسل Mosuzo Studio" />
-  </a>
+<p align="center" dir="rtl">
+  إذا أعجبك SnipArc، <a href="https://github.com/mosuzo-studio/SnipArc"><strong>⭐ امنح المشروع نجمة على GitHub</strong></a>. دعمك يعني لي الكثير!
 </p>
 
-<br/>
+## لقطات الشاشة
 
-## ادعم SnipArc على Ko-fi
+### Windows
 
-إذا جعل SnipArc عملك أسهل، فادعمنا على Ko-fi — ونشارك تحديثات التطوير هناك أيضًا.
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **ما طول مسار المشي؟** أبرز المسافة البالغة 8.4 كم ومجموع الصعود البالغ 420 مترًا، ثم شارك الخريطة مع أصدقائك.
 
-<p align="center">
-  <a href="https://ko-fi.com/mosuzo">
-    <img src="src/assets/images/readme/support_me_on_kofi_beige.png" width="180" alt="ادعم SnipArc على Ko-fi" />
-  </a>
-</p>
+![خريطة المسار في SnipArc على Windows مع سهم وأرقام تشير إلى المسافة ومجموع الصعود](src/assets/images/real/windows-8.4.1/live-annotation.en.png)
+
+<img src="src/assets/images/readme/icons/scroll.svg" width="21" align="absmiddle" alt="" /> **أين يمكننا الاستراحة؟** استخدم الالتقاط بالتمرير لجمع المعالم ومحطات الاستراحة الواردة في يوميات الرحلة في صورة واحدة.
+
+<table dir="rtl">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="src/assets/images/real/windows-8.4.1/scrolling-capture-active.en.png" width="100%" alt="يوميات الرحلة على Windows ومعاينة على اليمين توضّح دمج المقاطع أثناء التمرير" /><br />
+      <sub>عاين أثناء التمرير</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="src/assets/images/real/windows-8.4.1/scrolling-capture.en.png" width="100%" alt="معاينة يوميات الرحلة كاملة على Windows قبل حفظها في ملف PNG واحد" /><br />
+      <sub>احفظ المسار كاملًا</sub>
+    </td>
+  </tr>
+</table>
+
+### macOS
+
+<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **اختر ألوان مجموعة الربيع** ثبّت لوحة الألوان بجوار قائمة المواد لترى كيف تتناسق ألوان الحبر مع الورق.
+
+![لوحة ألوان الربيع مثبّتة بجانب قائمة الورق والحبر على سطح مكتب macOS](src/assets/images/real/macos/desktop.en.webp)
+
+<table dir="rtl">
+  <tr>
+    <td width="39.4%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="أربع عينات ألوان مثبّتة بجانب قائمة المواد على macOS" /><br />
+      <strong>تثبيت</strong><br />
+      <sub>قارن الأحبار</sub>
+    </td>
+    <td width="29.2%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="دعوة إلى ورشة عمل على macOS مع تحديد وقت البدء وزر الحجز باللون الأحمر" /><br />
+      <strong>تعليق</strong><br />
+      <sub>حدّد الوقت</sub>
+    </td>
+    <td width="31.4%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="نتيجة استخراج مكان اللقاء وموعده والمستلزمات من الملاحظات الميدانية دون اتصال على macOS" /><br />
+      <strong>نسخ النص</strong><br />
+      <sub>موعد اللقاء</sub>
+    </td>
+  </tr>
+</table>
+
+### Linux
+
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **وضّح كيفية العثور على إصدار النظام** رقّم الخطوات في إعدادات Ubuntu وأشر بسهم إلى رقم الإصدار في صفحة «حول».
+
+![سهم وأرقام من SnipArc تشير إلى إصدار النظام في إعدادات Ubuntu 26.04 LTS](src/assets/images/real/linux/ubuntu-26.04-annotation.en.png)
+
+<p align="center" dir="rtl"><sub>آلة افتراضية تعمل بنظام Ubuntu 26.04 LTS · GNOME Wayland</sub></p>
+
+<img src="src/assets/images/readme/icons/qr.svg" width="21" align="absmiddle" alt="" /> **اقرأ تذكرة على الشاشة** انسخ معرّف الدخول من رمز QR على تذكرة أمسية رصد النجوم. يبقى المعرّف متاحًا في سجلّ المسح خلال الجلسة.
+
+![تذكرة أمسية رصد النجوم ونتيجة قراءة رمز QR دون اتصال على Linux مع تحديد معرّف الدخول](src/assets/images/real/linux/qr-scan.en.png)
+
+## المزايا
+
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **لقطات الشاشة والتعليقات** انسخ اللقطة فور إفلات زر الفأرة أو أضف إليها أسهمًا وأرقامًا وموّه الأجزاء الحساسة قبل نسخها.
+
+<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **تثبيت على سطح المكتب** اختر **تبديل عرض الصورة المصغرة** للنقر المزدوج لتصغير صورة مرجعية أو استعادة حجمها.
+
+<img src="src/assets/images/readme/icons/record.svg" width="21" align="absmiddle" alt="" /> **تسجيل الشاشة** سجّل شرحًا بصيغة MP4 على Windows أو أنشئ مقطعًا قصيرًا يتكرر بصيغة GIF.
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **استخراج النص دون اتصال** انسخ نصًا من لقطة شاشة أو ظلّل عبارة في صورة مثبّتة باستخدام أداة التمييز.
+
+<img src="src/assets/images/readme/icons/ai.svg" width="21" align="absmiddle" alt="" /> **إزالة الخلفية والعناصر بالذكاء الاصطناعي** استخدم [مكوّنات الذكاء الاصطناعي دون اتصال (EN)](https://sniparc.mosuzo.com/guide/troubleshooting#offline-ai) لإزالة الخلفية أو العناصر غير المرغوب فيها على جهازك.
+
+<img src="src/assets/images/readme/icons/translate.svg" width="21" align="absmiddle" alt="" /> **ترجمة الصور** يرسل SnipArc الصورة إلى خدمة الترجمة عبر الإنترنت التي تختارها.
+
+احفظ منطقة عبر **التقاط مخصص** ورتّب أزرار **شريط الأدوات** كما تفضّل. يتيح **محرّر الصور** إضافة نصوص و**معادلات LaTeX** إلى صورك.
+
+<img src="src/assets/images/readme/icons/website.svg" width="17" align="absmiddle" alt="" /> [استكشف المزايا على الموقع](https://sniparc.mosuzo.com/ar/#features) · [تعرّف على دعم المنصات](#التنزيلات)
+
+## التنزيلات
+
+تدعم المنصات الثلاث التقاط الشاشة وإضافة التعليقات وتثبيت الصور وقراءة رموز QR والرموز الشريطية دون اتصال. ويدعم Windows وmacOS أيضًا استخراج النص دون اتصال وترجمة الصور وإزالة الخلفية والعناصر بالذكاء الاصطناعي.
+
+يعمل ملف AppImage نفسه على جميع توزيعات Linux المتوافقة بمعمارية x86_64 ويدعم **Wayland وX11**.
+
+| اختر المنصة                                                                                                                                                                                                            | لقطتك الأولى                                                                                       |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| <img src="src/assets/images/readme/icons/windows.svg" width="18" align="absmiddle" alt="" /> [Windows 10 / 11](https://sniparc.mosuzo.com/ar/download#windows-download)<br /><sub>x64 · ملف تثبيت أو نسخة محمولة</sub> | اضغط على <kbd>F1</kbd> وحدّد منطقة. يتوفّر أيضًا الالتقاط بالتمرير وتسجيل الشاشة بصيغتَي MP4 وGIF. |
+| <img src="src/assets/images/readme/icons/macos.svg" width="18" align="absmiddle" alt="" /> [macOS 15+](https://sniparc.mosuzo.com/ar/download#macos)<br /><sub>Intel · Apple Silicon</sub>                             | اسحب SnipArc إلى «التطبيقات». اختر «لقطة شاشة» من شريط القوائم وامنح الأذونات المطلوبة.            |
+| <img src="src/assets/images/readme/icons/linux.svg" width="19" align="absmiddle" alt="" /> [Linux](https://sniparc.mosuzo.com/ar/download#linux)<br /><sub>x86_64 · AppImage<br />Wayland · X11</sub>                  | انقر على «الالتقاط» في نافذة التحكم. في Wayland يمكنك التمرير يدويًا لالتقاط صفحة طويلة.           |
+
+<img src="src/assets/images/readme/icons/download.svg" width="17" align="absmiddle" alt="" /> **[Windows x64](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5)**　حجم ملف التثبيت 13.8 ميغابايت والأرشيف المحمول 11.6 ميغابايت. يمكنك تنزيل مكوّنات الذكاء الاصطناعي دون اتصال بشكل منفصل عند الحاجة.
+
+<img src="src/assets/images/readme/icons/guide.svg" width="17" align="absmiddle" alt="" /> [البدء السريع](https://sniparc.mosuzo.com/ar/guide) · [اختصارات لوحة المفاتيح](https://sniparc.mosuzo.com/ar/guide/shortcuts) · [دليل Linux (EN)](https://sniparc.mosuzo.com/guide#linux-appimage) · <img src="src/assets/images/readme/icons/github.svg" width="17" align="absmiddle" alt="" /> [التنزيلات على GitHub](https://github.com/mosuzo-studio/SnipArc/releases)
+
+## المساعدة والملاحظات
+
+راجع [دليل استكشاف المشكلات وإصلاحها](https://sniparc.mosuzo.com/ar/guide/troubleshooting) أو [أبلغ عن مشكلة](https://github.com/mosuzo-studio/SnipArc/issues) أو [راسلنا عبر البريد الإلكتروني](mailto:mosuzo.studio@gmail.com). اذكر نظام التشغيل وإصدار SnipArc وخطوات تكرار المشكلة.
 
 ---
 
-<p align="center">
-  <a href="https://sniparc.mosuzo.com">
-    <img src="src/assets/images/readme/mosuzo-studio-logo.svg" width="24" align="middle" alt="شعار Mosuzo Studio" />
-  </a>
-  <strong>Mosuzo Studio</strong> · © 2026 جميع الحقوق محفوظة<br/>
-  مصنوع من أجل Windows، ليجعل لقطات الشاشة والشروحات المرئية والمراجع على سطح المكتب أسرع.
-</p>
-
-<p align="center">
-  <a href="https://sniparc.mosuzo.com">الموقع الرسمي</a> ·
-  <a href="https://sniparc.mosuzo.com/ar/versions">الإصدارات</a> ·
-  <a href="https://sniparc.mosuzo.com/ar/changelog">سجل التحديثات</a> ·
-  <a href="https://sniparc.mosuzo.com/ar/faq">الأسئلة الشائعة</a> ·
-  <a href="https://sniparc.mosuzo.com/ar/privacy">الخصوصية</a> ·
-  <a href="https://github.com/mosuzo-studio/SnipArc/issues">الملاحظات</a>
+<p align="center" dir="rtl">
+  <strong>Mosuzo Studio</strong> ·
+  <a href="https://sniparc.mosuzo.com/privacy">الخصوصية</a> ·
+  <a href="https://ko-fi.com/mosuzo">ادعم SnipArc</a> ·
+  <a href="#sniparc">العودة إلى الأعلى ↑</a>
 </p>

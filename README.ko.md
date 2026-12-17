@@ -1,43 +1,21 @@
 <p align="center">
-  <img src="src/assets/favicons/favicon.svg" width="88" alt="SnipArc 로고" />
+  <img src="src/assets/favicons/favicon.svg" width="76" alt="SnipArc 로고" />
 </p>
 
 <h1 align="center">SnipArc</h1>
 
 <p align="center">
-  <strong>정확하게 캡처하고, 명확하게 설명하며, 작업을 계속 이어가세요.</strong><br/>
-  스크린샷 · 스크롤 캡처 · 바탕 화면에 고정 · 화면 녹화 & GIF · 오프라인 OCR · AI 배경 제거 & AI 지우기
-</p>
-
-<p align="center">
-  Windows 캡처 앱: 빠르게 담고, 빠르게 주석 달고, 곁에 두세요;<br/>
-  한 번에 복사하거나, 그 자리에서 바로 편집하세요.
-</p>
-
-<p align="center">
-  <a href="https://sniparc.mosuzo.com"><img src="https://img.shields.io/badge/%EA%B3%B5%EC%8B%9D_%EC%82%AC%EC%9D%B4%ED%8A%B8-sniparc.mosuzo.com-8172b3?style=for-the-badge" height="40" alt="SnipArc 공식 사이트 방문" /></a>
-  <a href="https://sniparc.mosuzo.com/ko/faq"><img src="https://img.shields.io/badge/FAQ-4c72b0?style=for-the-badge" height="40" alt="FAQ 보기" /></a>
-  <a href="https://sniparc.mosuzo.com/ko/changelog"><img src="https://img.shields.io/badge/%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-3F7C73?style=for-the-badge" height="40" alt="SnipArc 업데이트 보기" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases"><img src="https://img.shields.io/github/v/release/mosuzo-studio/SnipArc?display_name=tag&label=Release&color=4c72b0" alt="최신 릴리스" /></a>
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases"><img src="https://img.shields.io/github/downloads/mosuzo-studio/SnipArc/total?label=%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C&color=dd8452" alt="누적 다운로드" /></a>
-  <img src="https://img.shields.io/badge/platform-Windows_10%2F11%2B-748aa0?logo=windows&logoColor=white" alt="Windows 10/11+" />
-  <img src="https://img.shields.io/badge/languages-15-55a868" alt="15개 인터페이스 언어" />
-</p>
-
-<p align="center">
+  <img src="src/assets/images/readme/icons/language.svg" width="17" align="absmiddle" alt="" />
   <a href="README.md">English</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
   <a href="README.ja.md">日本語</a> ·
-  <a href="README.pt-BR.md">Português (Brasil)</a> ·
-  <a href="README.es.md">Español</a> ·
+  <a href="README.pt-BR.md">Português&nbsp;(Brasil)</a> ·
+  <a href="README.es.md">Español</a><br />
   <a href="README.de.md">Deutsch</a> ·
   <a href="README.fr.md">Français</a> ·
   <a href="README.it.md">Italiano</a> ·
-  <strong><a href="README.ko.md">한국어</a></strong> ·
+  <strong>한국어</strong> ·
   <a href="README.ru.md">Русский</a> ·
   <a href="README.ar.md">العربية</a> ·
   <a href="README.nl.md">Nederlands</a> ·
@@ -45,300 +23,159 @@
   <a href="README.sv.md">Svenska</a>
 </p>
 
-<br/>
+<p align="center">
+  <strong>빠른 캡처, 풍부한 기능, 가벼운 설치 파일.</strong><br />
+  스크롤 캡처 · 바탕 화면에 고정 · 화면 녹화 · 오프라인 OCR · AI 누끼와 AI 지우기
+</p>
 
 <p align="center">
-  <strong>SnipArc 다운로드</strong> · Windows 10 / 11 (64비트)
+  Windows, macOS, Linux에서 영역을 선택하고 마우스를 놓으면 바로 복사됩니다. 복사하기 전에 주석을 달 수도 있습니다.<br />
+  Windows x64 설치 파일 크기는 <strong>13.8&nbsp;MB</strong>에 불과합니다.
 </p>
 
 <p align="center">
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases" target="_self"><img src="https://img.shields.io/badge/GitHub_Releases-%EB%8B%A4%EB%A5%B8_%EB%B2%84%EC%A0%84-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" height="40" alt="GitHub Releases에서 다른 버전 다운로드" /></a>
+  <a href="https://sniparc.mosuzo.com/ko"><img src="src/assets/images/readme/badges/website.svg" width="217" alt="SnipArc 공식 사이트 · sniparc.mosuzo.com" /></a>
+  <a href="https://sniparc.mosuzo.com/ko/download"><img src="src/assets/images/readme/badges/download.ko.svg" width="114" alt="다운로드" /></a>
+  <a href="https://sniparc.mosuzo.com/ko/faq"><img src="src/assets/images/readme/badges/faq.ko.svg" width="128" alt="자주 묻는 질문" /></a>
+  <a href="https://sniparc.mosuzo.com/ko/changelog"><img src="src/assets/images/readme/badges/changelog.ko.svg" width="124" alt="업데이트 내역" /></a>
 </p>
-
-<details open>
-<summary><strong>🧭 빠른 탐색</strong></summary>
-
-| 주요 기능 | 더 알아보기 | 시작하기 |
-| --- | --- | --- |
-| [핵심 기능](#핵심-기능): 스크린샷 · 스크롤 캡처 · 바탕 화면에 고정 · 화면 녹화 & GIF · 오프라인 OCR · AI 배경 제거 & AI 지우기<br/>[추가 기능](#추가-기능): 주석과 가림 · 이모지 스티커 · 프레젠테이션 모드 · 다크 모드 · 다중 모니터 | [캡처 이후의 작업을 위해](#캡처-이후의-작업을-위해)<br/>[FAQ](#faq)<br/>[Windows 작업 흐름](#집중된-windows-작업-흐름)<br/>[개인정보 보호와 제어](#개인정보-보호와-제어)<br/>[지원 언어](#지원-언어) | [다운로드와 에디션](#다운로드와-에디션)<br/>[지원과 피드백](#지원과-피드백)<br/>[Ko-fi에서 SnipArc 후원하기](#ko-fi에서-sniparc-후원하기) |
-
-</details>
-
-> **3단계로 시작하기:** ① 설치 → ② `F1`을 눌러 영역 지정 → ③ 주석을 달고 복사하거나, `F3`을 눌러 바탕 화면에 고정하세요.
-
-<figure>
-  <img src="src/assets/images/readme/01-overview.png" alt="SnipArc 개요" />
-  <p align="center"><strong>한눈에 보는 SnipArc.</strong> 스크린샷과 스크롤 캡처부터 고정, 녹화, 텍스트 추출과 AI 정리까지 — 하나의 창에서 모두 해결합니다.</p>
-</figure>
-
-<br/>
-
-## 캡처 이후의 작업을 위해
-
-어려운 건 대개 캡처 자체가 아니라 그 이후입니다. 주석 달기, 가림 처리, 긴 페이지 이어 붙이기, 텍스트 추출, 참고 자료 띄워 두기까지. SnipArc는 이 모든 작업을 하나의 흐름으로 묶어, 캡처하는 순간 바로 쓸 수 있게 합니다.
-
-- **두 번 거치지 않습니다:** 주석, 가림, 확대를 같은 도구 모음에서 한 번에
-- **아무리 긴 내용도 한 장에:** 긴 페이지, 긴 대화, 문서 전체를 자동으로 이어 붙입니다
-- **참고 자료는 계속 눈앞에:** `F3`을 눌러 캡처를 맨 위에 고정한 채로 작업하세요
-
-자주 쓰이는 곳: 제품 피드백, 버그 리포트, 튜토리얼과 문서, 지원 답변, 디자인 리뷰, 데모.
-
-<br/>
-
-## 핵심 기능
-
-### 📸 스크린샷 · 한 번의 키로, 정확한 경계까지
-
-`F1`을 누르세요. 마우스를 올리면 아래에 있는 창이나 버튼에 SnipArc가 자동으로 붙고, 돋보기로 경계를 미세 조정할 수 있습니다.
-
-- 화살표, 번호, 텍스트, 모자이크를 바로 추가합니다
-- 고정 크기, 비율, 좌표, 지연 촬영을 지원해 반복 캡처에 편리합니다
-
-<sub>**자세히:** 창과 UI 요소 경계에 자동으로 붙고, 픽셀 단위 미세 조정과 저장된 프리셋, 지연 캡처를 지원합니다.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/02-smart-capture.png" alt="SnipArc 스마트 캡처와 주석 작업 공간" />
-  <p align="center"><strong>스마트 캡처.</strong> 창이나 컨트롤을 고르고, 도구 모음에서 바로 주석을 달 수 있습니다.</p>
-</figure>
-
-> **두 가지 완료 모드 — 언제든 전환**
->
-> **우아하고 간결:** 놓는 순간 복사되고, 오른쪽 아래 알림을 누르면 편집기에서 이어집니다. **바로 주석 달기:** 선택과 동시에 도구 모음이 열려, 복사 전에 바로 그릴 수 있습니다. 두 모드 모두 설정 → 캡처에서 바꿀 수 있습니다.
-
-<figure>
-  <img src="src/assets/images/readme/12-two-modes.png" alt="SnipArc 두 가지 완료 모드: 우아하고 간결과 바로 주석 달기" />
-  <p align="center"><strong>두 가지 완료 모드.</strong> 왼쪽: 우아하고 간결, 오른쪽: 바로 주석 달기.</p>
-</figure>
-
-### 📜 스크롤 캡처 · 화면보다 긴 페이지도 한 장으로
-
-긴 페이지, 긴 대화 기록, 문서 전체를 위에서 아래까지 한 장의 이미지로 담습니다.
-
-- 자동 스크롤, 또는 직접 스크롤 — 진행되는 동안 모든 프레임이 캡처됩니다
-- 인접한 프레임을 맞춰 이어 붙여서 이음매가 남지 않습니다
-- 이어 붙이는 과정을 실시간으로 보여 주며, 전체가 담긴 순간 바로 멈출 수 있습니다
-
-<sub>**자세히:** 긴 웹 페이지, 긴 대화 스레드, 문서 전체에 어울리고, 완성된 캡처는 문서와 이슈에 바로 넣을 수 있습니다.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/09-longshot.png" alt="SnipArc 스크롤 캡처" />
-  <p align="center"><strong>스크롤 캡처.</strong> 긴 페이지와 긴 대화도 한 장의 이미지로.</p>
-</figure>
-
-### 📌 바탕 화면에 고정 · 참고 자료는 위에, 작업은 나란히
-
-`F3`을 누르면 캡처가 항상 맨 위에 남아, 창을 전환하지 않고 비교하고 참고할 수 있습니다.
-
-- 크기 조절, 회전, 투명도, 마우스 통과
-- 더블 클릭으로 원본 크기와 썸네일을 전환하고, 마지막으로 닫은 고정은 한 번에 복원할 수 있습니다
-
-<sub>**자세히:** 가장자리나 모서리를 끌어 비율을 유지한 채 크기를 조절합니다. 고정한 이미지는 창 위에 떠 있으면서 클릭을 가로막지 않습니다.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/10-pin.png" alt="SnipArc 바탕 화면에 고정" />
-  <p align="center"><strong>바탕 화면에 고정.</strong> 작업하는 동안 참고 자료를 맨 위에 두세요.</p>
-</figure>
-
-### 🎬 화면 녹화 & GIF · 4K 녹화, 필요한 만큼 오래
-
-“설명하기 어려운” 내용을 누구나 따라 볼 수 있는 클립으로 바꿔 줍니다.
-
-- 720p / 1080p / 2K / 4K, 30 / 60 프레임, 녹화 시간 제한 없음
-- 커서와 클릭 강조 표시, MP4 또는 가벼운 GIF로 내보내기
-
-<sub>**자세히:** GIF는 문서, 이슈, 채팅에 붙이기 좋을 만큼 가볍고, 고해상도 녹화 모드는 HiDPI 화면에서도 선명합니다.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/11-recording.png" alt="SnipArc 화면 녹화와 GIF 내보내기" />
-  <p align="center"><strong>화면 녹화 & GIF.</strong> 두 번 설명하는 대신 한 번 보여 주세요.</p>
-</figure>
-
-### 🔍 오프라인 OCR & 이미지 번역 · 픽셀을 다시 텍스트로
-
-- **오프라인 OCR:** 여러 언어를 한 번에 복사해 붙여넣기
-- **이미지 번역:** 외국어 스크린샷도 내 언어로 바로 읽기
-- **QR & 바코드 스캔:** 링크, Wi-Fi, 연락처, 제품 코드
-
-<sub>**자세히:** 인식은 기기에서 실행되고, 결과는 클릭 한 번으로 클립보드에 복사됩니다.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/04-ocr-translation.png" alt="SnipArc 오프라인 OCR과 이미지 번역" />
-  <p align="center"><strong>오프라인 OCR & 이미지 번역.</strong> 캡처 흐름을 벗어나지 않고 텍스트 추출과 번역까지.</p>
-</figure>
-
-### ✨ AI 배경 제거 & AI 지우기 · 스크린샷 마무리는 AI가 맡습니다
-
-- **AI 배경 제거:** 인물, 제품, 로고를 몇 초 만에 투명 PNG로
-- **AI 지우기:** 불필요한 요소와 워터마크를 지우면 AI가 뒤에 있던 배경을 복원합니다
-
-<sub>**자세히:** 두 기능 모두 로컬 모델에서 실행되며 원본 이미지는 업로드되지 않습니다. 결과는 복사하거나 투명 PNG로 저장할 수 있습니다.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/05-ai-cutout.png" alt="SnipArc AI 배경 제거" />
-  <p align="center"><strong>AI 배경 제거.</strong> 피사체와 배경을 한 단계로 분리합니다.</p>
-</figure>
-
-<br/>
-
-## 추가 기능
-
-### 🖊️ 주석과 가림
-
-화살표, 텍스트, 펜, 형광펜, 번호, 돋보기; 개인정보를 위한 모자이크와 가우시안 블러.
-
-<sub>**자세히:** 주석은 이동, 크기 조절, 회전이 가능하며, 마음이 바뀔 때마다 실행 취소와 다시 실행을 쓸 수 있습니다.</sub>
-
-<figure>
-  <img src="src/assets/images/readme/03-annotation-redaction.png" alt="SnipArc 주석과 가림 도구" />
-  <p align="center"><strong>주석과 가림.</strong> 단계는 더 명확하게, 민감한 부분은 안전하게.</p>
-</figure>
-
-### 😀 이모지 스티커
-
-수백 가지 스티커를 원하는 크기로, 원하는 위치에 — 재미는 더하고 강조는 더 확실하게.
-
-<figure>
-  <img src="src/assets/images/readme/06-emoji-stickers.png" alt="SnipArc 이모지 스티커" />
-  <p align="center"><strong>이모지 스티커.</strong> 정말 중요한 부분으로 시선을 모아 줍니다.</p>
-</figure>
-
-### 🖥️ 프레젠테이션 모드
-
-`Pause`를 누르면 데모나 녹화 전에 어수선한 화면을 정리하고, 끝나면 원래대로 되돌립니다.
-
-<figure>
-  <img src="src/assets/images/readme/07-presentation-mode.png" alt="SnipArc 프레젠테이션 모드" />
-  <p align="center"><strong>프레젠테이션 모드.</strong> 정리도 한 번, 되돌리기도 한 번.</p>
-</figure>
-
-### 🧰 작은 디테일
-
-- **이미지 뷰어와 편집기:** 캡처를 별도 창에서 열어 같은 폴더를 넘겨 보고, 확대하고, 다듬을 수 있습니다
-- **다중 모니터와 HiDPI:** 여러 화면을 하나의 좌표 공간으로 사용하고, 고해상도 디스플레이에서도 선명합니다
-- **다크 모드:** 시스템 설정을 따르거나 직접 고릅니다
-- **내보내기와 개인 설정:** 빠른 저장, 자동 저장, 파일 이름 템플릿; 단축키, 언어, 글꼴, 시작 방식을 사용자 지정할 수 있습니다
-
-<br/>
-
-## FAQ
-
-**인터넷 연결이 필요한가요?**
-스크린샷과 편집은 내 PC에서 처리되고, 오프라인 OCR, AI 배경 제거, AI 지우기도 기기에서 실행됩니다.
-
-**어떤 단축키를 사용하나요?**
-`F1` 캡처 · `F3` 고정 · `Pause` 프레젠테이션 모드.
-
-**긴 페이지는 어떻게 캡처하나요?**
-스크롤 캡처로 전환한 뒤 스크롤하면 프레임이 자동으로 이어 붙어 한 장의 이미지가 됩니다.
-
-더 궁금한 점은 [웹사이트 FAQ](https://sniparc.mosuzo.com/ko/faq)에서 확인할 수 있습니다.
-
-<br/>
-
-## 집중된 Windows 작업 흐름
-
-1. 바로 주석을 달거나(바로 주석 달기), 먼저 복사하고 나중에 편집하세요(우아하고 간결).
-2. 긴 내용은 스크롤 캡처로, 데모가 필요하면 화면 녹화 & GIF로 클립을 녹화하세요.
-3. 저장하거나 복사, 공유하세요; 캡처를 곁에 두고 싶다면 `F3`을 누르세요.
-
-<br/>
-
-## 개인정보 보호와 제어
-
-스크린샷은 로컬에 저장됩니다. 오프라인 OCR, AI 배경 제거, AI 지우기는 기기에서 실행되므로 해당 처리 과정에서 스크린샷이 업로드되지 않습니다. 자세한 내용은 [개인정보 처리방침](https://sniparc.mosuzo.com/ko/privacy)에서 확인하세요.
-
-<br/>
-
-## 지원 언어
-
-SnipArc는 **15개 인터페이스 언어**를 지원합니다:
-
-<p>
-  <kbd>영어</kbd>
-  <kbd>중국어 간체</kbd>
-  <kbd>중국어 번체</kbd>
-  <kbd>일본어</kbd>
-  <kbd>브라질 포르투갈어</kbd>
-  <kbd>스페인어</kbd>
-  <kbd>독일어</kbd>
-  <kbd>프랑스어</kbd>
-  <kbd>이탈리아어</kbd>
-  <kbd>한국어</kbd>
-  <kbd>러시아어</kbd>
-  <kbd>아랍어</kbd>
-  <kbd>네덜란드어</kbd>
-  <kbd>폴란드어</kbd>
-  <kbd>스웨덴어</kbd>
-</p>
-
-<br/>
-
-## 키워드
-
-SnipArc; SnipArc AI; Mosuzo Studio; 스크린샷 도구; 스크롤 캡처; 긴 스크린샷; 스크린샷 주석; 바탕 화면 고정; 화면 녹화; GIF 녹화; AI 배경 제거; AI 지우기; 오프라인 OCR; 이미지 번역
-
-<br/>
-
-## 다운로드와 에디션
 
 <p align="center">
-  <a href="https://github.com/mosuzo-studio/SnipArc/releases" target="_self">
-    <img src="src/assets/images/readme/github-releases-badge.ko.svg" height="44" alt="GitHub Releases에서 다른 버전 다운로드" />
-  </a>
+  <img src="src/assets/images/readme/icons/features.svg" width="17" align="absmiddle" alt="" /> <strong>목차</strong> &ensp;
+  <a href="#사용-화면">사용 화면</a> ·
+  <a href="#주요-기능">주요 기능</a> ·
+  <a href="#다운로드">다운로드</a> ·
+  <a href="#도움말-및-의견-보내기">도움말</a>
 </p>
 
-> **시스템 요구 사항:** Windows 10 / 11 (64비트).
->
-> **에디션:** Standard 버전과 Lite 버전 — [버전 비교](https://sniparc.mosuzo.com/ko/versions)에서 차이를 확인하세요.
-
-<br/>
-
-## 지원과 피드백
-
-질문, 제안, 피드백을 언제든 환영합니다.
+<table>
+  <tr>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#windows"><img src="src/assets/images/readme/badges/windows.svg" width="117" alt="Windows 10 / 11" /></a><br />
+      <a href="#windows"><img src="src/assets/images/real/windows-8.4.1/live-annotation.en.png" width="100%" alt="Windows용 SnipArc에서 등산 지도의 거리와 누적 상승 고도를 화살표와 번호로 표시한 화면" /></a><br />
+      <sub>경로 공유</sub>
+    </td>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#macos"><img src="src/assets/images/readme/badges/macos.svg" width="95" alt="macOS 15+" /></a><br />
+      <a href="#macos"><img src="src/assets/images/real/macos/desktop.en.webp" width="100%" alt="macOS 데스크탑에서 종이와 잉크 목록 옆에 고정한 봄 색상표" /></a><br />
+      <sub>색상 비교</sub>
+    </td>
+    <td width="33.33%" align="center" valign="top">
+      <a href="#linux"><img src="src/assets/images/readme/badges/linux.svg" width="130" alt="Linux · Wayland 및 X11" /></a><br />
+      <a href="#linux"><img src="src/assets/images/real/linux/ubuntu-26.04-annotation.en.png" width="100%" alt="Ubuntu 26.04 LTS 설정에서 SnipArc로 시스템 버전에 화살표와 번호를 표시한 화면" /></a><br />
+      <sub>설정 안내</sub>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <a href="https://sniparc.mosuzo.com">
-    <img src="src/assets/images/readme/official-website-badge.svg" height="40" alt="SnipArc 공식 사이트 방문" />
-  </a>
-  <a href="https://github.com/mosuzo-studio/SnipArc/issues">
-    <img src="https://img.shields.io/badge/%ED%94%BC%EB%93%9C%EB%B0%B1%20%26%20%EB%B2%84%EA%B7%B8-715A8A?style=for-the-badge&amp;logo=github&amp;logoColor=white" height="40" alt="피드백 보내기 또는 버그 신고" />
-  </a>
-  <a href="https://sniparc.mosuzo.com/ko/changelog">
-    <img src="https://img.shields.io/badge/%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-3F7C73?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" height="40" alt="SnipArc 업데이트 보기" />
-  </a>
-  <a href="mailto:mosuzo.studio@gmail.com">
-    <img src="https://img.shields.io/badge/%EC%9D%B4%EB%A9%94%EC%9D%BC-A75D5D?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" height="40" alt="Mosuzo Studio에 이메일 보내기" />
-  </a>
+  SnipArc가 마음에 드셨다면 <a href="https://github.com/mosuzo-studio/SnipArc"><strong>⭐ GitHub에서 이 프로젝트에 별을 눌러 주세요</strong></a>. 개발을 이어 가는 데 큰 힘이 됩니다!
 </p>
 
-<br/>
+## 사용 화면
 
-## Ko-fi에서 SnipArc 후원하기
+### Windows
 
-SnipArc가 업무를 더 쉽게 만들어 준다면 Ko-fi에서 후원해 주세요. 최근 개발 소식도 Ko-fi에서 함께 전합니다.
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **얼마나 걸어야 할까요?**　지도에 총거리 8.4km와 누적 상승 고도 420m를 표시하고 일행에게 공유하세요.
 
-<p align="center">
-  <a href="https://ko-fi.com/mosuzo">
-    <img src="src/assets/images/readme/support_me_on_kofi_beige.png" width="180" alt="Ko-fi에서 SnipArc 후원하기" />
-  </a>
-</p>
+![Windows용 SnipArc에서 등산 지도의 거리와 누적 상승 고도를 화살표와 번호로 표시한 화면](src/assets/images/real/windows-8.4.1/live-annotation.en.png)
+
+<img src="src/assets/images/readme/icons/scroll.svg" width="21" align="absmiddle" alt="" /> **어디서 쉬면 좋을까요?**　스크롤 캡처로 산행 일지에 나온 주요 지점과 쉼터를 한 장에 담으세요.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="src/assets/images/real/windows-8.4.1/scrolling-capture-active.en.png" width="100%" alt="Windows에서 산행 일지를 스크롤하면서 오른쪽에 이어 붙인 결과를 미리 보는 화면" /><br />
+      <sub>스크롤하며 미리 보기</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="src/assets/images/real/windows-8.4.1/scrolling-capture.en.png" width="100%" alt="Windows 미리 보기 창에서 산행 일지 전체를 PNG 파일 하나로 저장할 수 있는 화면" /><br />
+      <sub>경로 전체 저장</sub>
+    </td>
+  </tr>
+</table>
+
+### macOS
+
+<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **봄 컬렉션의 색상 고르기**　재료 목록 옆에 색상표를 고정하고 종이와 잉크가 잘 어울리는지 비교하세요.
+
+![macOS 데스크탑에서 종이와 잉크 목록 옆에 고정한 봄 색상표](src/assets/images/real/macos/desktop.en.webp)
+
+<table>
+  <tr>
+    <td width="39.4%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="macOS에서 재료 목록 옆에 고정한 네 가지 색상 견본의 확대 화면" /><br />
+      <strong>고정</strong><br />
+      <sub>잉크 비교</sub>
+    </td>
+    <td width="29.2%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="macOS에서 워크숍 초대장의 시작 시간과 예약 버튼을 빨간색으로 표시한 화면" /><br />
+      <strong>주석</strong><br />
+      <sub>시간 표시</sub>
+    </td>
+    <td width="31.4%" align="center" valign="top">
+      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="macOS의 오프라인 OCR로 현장 메모에서 모임 장소와 시간, 준비물을 추출한 결과" /><br />
+      <strong>텍스트 복사</strong><br />
+      <sub>모임 시간</sub>
+    </td>
+  </tr>
+</table>
+
+### Linux
+
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **시스템 버전을 찾는 방법 알려 주기**　Ubuntu 설정에서 순서대로 번호를 매기고 정보 페이지의 버전을 화살표로 가리키세요.
+
+![Ubuntu 26.04 LTS 설정에서 SnipArc로 시스템 버전에 화살표와 번호를 표시한 화면](src/assets/images/real/linux/ubuntu-26.04-annotation.en.png)
+
+<p align="center"><sub>Ubuntu 26.04 LTS 가상 머신 · GNOME Wayland</sub></p>
+
+<img src="src/assets/images/readme/icons/qr.svg" width="21" align="absmiddle" alt="" /> **화면에서 입장권 읽기**　별 관측 행사 입장권의 QR 코드에서 입장 번호를 복사하세요. 현재 세션의 스캔 기록에서 다시 확인할 수 있습니다.
+
+![Linux에서 별 관측 행사 입장권 옆에 표시된 오프라인 QR 코드 인식 결과와 선택된 입장 번호](src/assets/images/real/linux/qr-scan.en.png)
+
+## 주요 기능
+
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **스크린샷과 주석**　마우스를 놓자마자 복사하거나 먼저 화살표, 번호, 모자이크를 추가할 수 있습니다.
+
+<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **바탕 화면에 고정**　두 번 클릭 동작을 **썸네일 보기 전환**으로 설정하면 참고 이미지를 줄이거나 원래 크기로 되돌릴 수 있습니다.
+
+<img src="src/assets/images/readme/icons/record.svg" width="21" align="absmiddle" alt="" /> **화면 녹화**　Windows에서 사용법을 MP4로 녹화하거나 짧은 동작을 반복 재생하는 GIF를 만들 수 있습니다.
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **오프라인 OCR**　스크린샷의 텍스트를 복사하거나 고정한 이미지에서 중요한 문장을 형광펜으로 표시하세요.
+
+<img src="src/assets/images/readme/icons/ai.svg" width="21" align="absmiddle" alt="" /> **AI 누끼와 AI 지우기**　[오프라인 AI 구성 요소 (EN)](https://sniparc.mosuzo.com/guide/troubleshooting#offline-ai)를 설치하면 내 컴퓨터에서 배경이나 불필요한 사물을 지울 수 있습니다.
+
+<img src="src/assets/images/readme/icons/translate.svg" width="21" align="absmiddle" alt="" /> **이미지 번역**　SnipArc는 사용자가 선택한 온라인 번역 서비스로 이미지를 전송합니다.
+
+**사용자 지정 캡처**로 자주 쓰는 영역을 저장하고 **도구 모음**의 버튼 순서를 바꾸세요. **이미지 편집기**에서 기존 이미지에 텍스트와 **LaTeX 수식**도 추가할 수 있습니다.
+
+<img src="src/assets/images/readme/icons/website.svg" width="17" align="absmiddle" alt="" /> [공식 사이트에서 기능 살펴보기](https://sniparc.mosuzo.com/ko/#features) · [플랫폼별 지원 기능 확인](#다운로드)
+
+## 다운로드
+
+세 플랫폼 모두 스크린샷, 주석, 이미지 고정과 오프라인 QR 코드 및 바코드 인식을 지원합니다. Windows와 macOS에서는 오프라인 OCR, 이미지 번역, AI 누끼와 AI 지우기도 쓸 수 있습니다.
+
+호환되는 모든 x86_64 Linux 배포판에서 같은 AppImage를 사용하며 **Wayland와 X11**을 모두 지원합니다.
+
+| 플랫폼 선택                                                                                                                                                                                                      | 첫 스크린샷                                                                                                   |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| <img src="src/assets/images/readme/icons/windows.svg" width="18" align="absmiddle" alt="" /> [Windows 10 / 11](https://sniparc.mosuzo.com/ko/download#windows-download)<br /><sub>x64 · 설치형 또는 포터블</sub> | <kbd>F1</kbd>을 누르고 영역을 선택하세요. 스크롤 캡처, 화면 녹화, GIF 녹화도 지원합니다.                      |
+| <img src="src/assets/images/readme/icons/macos.svg" width="18" align="absmiddle" alt="" /> [macOS 15+](https://sniparc.mosuzo.com/ko/download#macos)<br /><sub>Intel · Apple Silicon</sub>                       | SnipArc를 응용 프로그램 폴더로 드래그하세요. 메뉴 막대에서 스크린샷을 선택하고 안내에 따라 권한을 허용하세요. |
+| <img src="src/assets/images/readme/icons/linux.svg" width="19" align="absmiddle" alt="" /> [Linux](https://sniparc.mosuzo.com/ko/download#linux)<br /><sub>x86_64 · AppImage<br />Wayland · X11</sub>            | 제어 창에서 캡처를 클릭하세요. Wayland에서는 직접 스크롤해 긴 페이지를 캡처할 수 있습니다.                    |
+
+<img src="src/assets/images/readme/icons/download.svg" width="17" align="absmiddle" alt="" /> **[Windows x64](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5)**　설치 파일은 13.8MB, 포터블 압축 파일은 11.6MB입니다. 오프라인 AI 구성 요소는 필요할 때 따로 다운로드하세요.
+
+<img src="src/assets/images/readme/icons/guide.svg" width="17" align="absmiddle" alt="" /> [빠른 시작](https://sniparc.mosuzo.com/ko/guide) · [키보드 단축키](https://sniparc.mosuzo.com/ko/guide/shortcuts) · [Linux 가이드 (EN)](https://sniparc.mosuzo.com/guide#linux-appimage) · <img src="src/assets/images/readme/icons/github.svg" width="17" align="absmiddle" alt="" /> [GitHub에서 다운로드](https://github.com/mosuzo-studio/SnipArc/releases)
+
+## 도움말 및 의견 보내기
+
+[문제 해결 가이드](https://sniparc.mosuzo.com/ko/guide/troubleshooting)를 확인하거나 [이슈를 등록](https://github.com/mosuzo-studio/SnipArc/issues)하거나 [이메일을 보내 주세요](mailto:mosuzo.studio@gmail.com). 운영 체제와 SnipArc 버전, 문제가 발생하는 순서를 알려 주시면 도움이 됩니다.
 
 ---
 
 <p align="center">
-  <a href="https://sniparc.mosuzo.com">
-    <img src="src/assets/images/readme/mosuzo-studio-logo.svg" width="24" align="middle" alt="Mosuzo Studio 로고" />
-  </a>
-  <strong>Mosuzo Studio</strong> · © 2026 모든 권리 보유<br/>
-  SnipArc는 스크린샷과 시각적 설명, 데스크톱 참고 자료를 더 빠르게 만드는 Windows용 앱입니다.
-</p>
-
-<p align="center">
-  <a href="https://sniparc.mosuzo.com">공식 사이트</a> ·
-  <a href="https://sniparc.mosuzo.com/ko/versions">버전 비교</a> ·
-  <a href="https://sniparc.mosuzo.com/ko/changelog">업데이트</a> ·
-  <a href="https://sniparc.mosuzo.com/ko/faq">FAQ</a> ·
-  <a href="https://sniparc.mosuzo.com/ko/privacy">개인정보 처리방침</a> ·
-  <a href="https://github.com/mosuzo-studio/SnipArc/issues">피드백</a>
+  <strong>Mosuzo Studio</strong> ·
+  <a href="https://sniparc.mosuzo.com/privacy">개인정보 처리방침</a> ·
+  <a href="https://ko-fi.com/mosuzo">SnipArc 후원</a> ·
+  <a href="#sniparc">맨 위로 ↑</a>
 </p>
