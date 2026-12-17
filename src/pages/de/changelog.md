@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Downloads ansehen](/de/download)
 
+## v8.4.5
+
+- QR-Codes und Barcodes lassen sich offline aus Screenshots und angehefteten Bildern lesen. Ergebnisse können kopiert und in der Sitzungsverlaufsliste erneut geöffnet werden.
+- Ein Doppelklick kann ein angeheftetes Bild als Miniatur anzeigen und anschließend zur vorherigen Vergrößerung zurückkehren. [#3](https://github.com/mosuzo-studio/SnipArc/issues/3)
+- Größere KI-Modelle lassen sich in den Einstellungen separat herunterladen. Das Basispaket enthält Offline-OCR und die standardmäßigen KI-Komponenten. [#4](https://github.com/mosuzo-studio/SnipArc/issues/4)
+- **Windows** Verbessert die Erkennung beim Überfahren mit der Maus und die Position der Administratoroption. Die MSIX-Version korrigiert den Autostart und enthält Offline-KI-Komponenten.
+- **macOS** Die benutzerdefinierte Aufnahme unterstützt Größe, Position, Verzögerung und Vorlagen. Die Originalvorschau unterstützt Retina-Aufnahmen. Die Kopierbenachrichtigung öffnet den Editor.
+- **Linux** Das Kontrollfenster bietet benutzerdefinierte Aufnahme und Scanverlauf. Wayland unterstützt voreingestellte Aufnahmebereiche und Benachrichtigungen beim Kopieren.
+
+[Windows](/de/download#windows-download) · [macOS](/de/download#macos) · [Linux x86_64](/de/download#linux) · [Versionshinweise auf GitHub](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5)
+
 ## v8.4.4
 
 - **LaTeX-Formeln in Textanmerkungen.** Formeln lassen sich im Text oder als eigener Block einfügen und in Echtzeit anzeigen. Der Formeleditor bietet durchsuchbare Vorlagen, LaTeX-Vervollständigung und einen lokalen Verlauf. Formeln bleiben bearbeitbar und erscheinen auch in exportierten Screenshots.

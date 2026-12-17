@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Przejdź do pobierania](/pl/download)
 
+## v8.4.5
+
+- Skanuj kody QR i kody kreskowe offline ze zrzutów i przypiętych obrazów. Kopiuj wyniki i przeglądaj skany z bieżącej sesji.
+- Dwuklik może zmniejszyć przypięty obraz do miniatury, a ponowny dwuklik przywraca poprzednie powiększenie. [#3](https://github.com/mosuzo-studio/SnipArc/issues/3)
+- Większe modele AI można pobrać osobno w ustawieniach. Pakiet podstawowy zawiera OCR offline i domyślne składniki AI. [#4](https://github.com/mosuzo-studio/SnipArc/issues/4)
+- **Windows** Poprawiono wykrywanie po najechaniu kursorem i położenie opcji administratora. Wersja MSIX poprawia autostart i zawiera składniki AI offline.
+- **macOS** Przechwytywanie niestandardowe obsługuje rozmiar, pozycję, opóźnienie i ustawienia wstępne. Podgląd obsługuje Retina, a powiadomienie o skopiowaniu otwiera edytor.
+- **Linux** Okno sterowania udostępnia przechwytywanie niestandardowe i historię skanów. Wayland obsługuje zaprogramowane obszary i powiadomienia po skopiowaniu.
+
+[Windows](/pl/download#windows-download) · [macOS](/pl/download#macos) · [Linux x86_64](/pl/download#linux) · [Informacje o wydaniu na GitHubie](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5)
+
 ## v8.4.4
 
 - **Formuły LaTeX w adnotacjach tekstowych.** Wstawiaj formuły w tekście lub w osobnym bloku i oglądaj podgląd na żywo. Edytor obsługuje wyszukiwanie szablonów, uzupełnianie LaTeX i lokalną historię. Formuły pozostają edytowalne i są widoczne na wyeksportowanych zrzutach.

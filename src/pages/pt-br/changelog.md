@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Ver a página de downloads](/pt-br/download)
 
+## v8.4.5
+
+- Leia códigos QR e de barras sem internet em capturas e imagens fixadas. Copie os resultados e consulte o histórico da sessão atual.
+- O clique duplo em uma imagem fixada pode reduzi-la a uma miniatura e restaurar o zoom anterior com outro clique duplo. [#3](https://github.com/mosuzo-studio/SnipArc/issues/3)
+- Modelos de IA maiores podem ser baixados separadamente nas configurações. O pacote básico inclui OCR offline e os componentes de IA padrão. [#4](https://github.com/mosuzo-studio/SnipArc/issues/4)
+- **Windows** Foram corrigidas falhas na detecção ao passar o mouse e no posicionamento da opção de administrador. A edição MSIX corrige a inicialização automática e inclui os componentes de IA offline.
+- **macOS** A captura personalizada permite definir tamanho, posição, atraso e predefinições. A prévia é compatível com Retina e a notificação de cópia pode abrir o editor.
+- **Linux** A janela de controle oferece captura personalizada e histórico de leitura. O Wayland aceita regiões predefinidas e notificações ao copiar.
+
+[Windows](/pt-br/download#windows-download) · [macOS](/pt-br/download#macos) · [Linux x86_64](/pt-br/download#linux) · [Notas da versão no GitHub](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5)
+
 ## v8.4.4
 
 - **Fórmulas LaTeX nas anotações de texto.** Insira fórmulas na mesma linha do texto ou em um bloco separado, com prévia em tempo real. O editor oferece busca de modelos, preenchimento automático de LaTeX e histórico local. As fórmulas continuam editáveis e aparecem nas capturas exportadas.

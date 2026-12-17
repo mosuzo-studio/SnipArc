@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Voir les téléchargements](/fr/download)
 
+## v8.4.5
+
+- Scannez hors ligne les codes QR et les codes-barres dans les captures et les images épinglées. Copiez le résultat et retrouvez les scans de la session en cours.
+- Le double-clic sur une image épinglée peut la réduire en miniature, puis rétablir le zoom précédent. [#3](https://github.com/mosuzo-studio/SnipArc/issues/3)
+- Les modèles d’IA plus volumineux se téléchargent séparément depuis les réglages. Le paquet de base inclut l’OCR hors ligne et les composants d’IA par défaut. [#4](https://github.com/mosuzo-studio/SnipArc/issues/4)
+- **Windows** Correction des détections manquées au survol et du placement de l’option administrateur. La version MSIX corrige le démarrage automatique et intègre les composants d’IA hors ligne.
+- **macOS** La capture personnalisée accepte les dimensions, la position, le délai et les préréglages. L’aperçu de l’original prend en charge Retina et la notification de copie ouvre l’éditeur.
+- **Linux** La fenêtre de contrôle propose la capture personnalisée et l’historique des scans. Wayland prend en charge les zones prédéfinies et la notification de copie.
+
+[Windows](/fr/download#windows-download) · [macOS](/fr/download#macos) · [Linux x86_64](/fr/download#linux) · [Notes de version sur GitHub](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5)
+
 ## v8.4.4
 
 - **Formules LaTeX dans les annotations de texte.** Insérez une formule en ligne ou sur une ligne distincte et visualisez-la en temps réel. L’éditeur propose la recherche de modèles, la saisie semi-automatique et un historique local. Les formules restent modifiables et figurent dans les captures exportées.

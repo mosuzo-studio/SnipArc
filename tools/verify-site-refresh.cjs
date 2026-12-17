@@ -67,6 +67,15 @@ for (const locale of locales) {
     pages++;
   }
   const changelog = read(prefix + 'changelog');
+  const release845 = changelog.split('<h2 id="v845">')[1]?.split('<h2')[0];
+  assert(release845, prefix + ': v8.4.5 changelog section');
+  for (const id of ['windows-download', 'macos', 'linux']) {
+    assert(release845.includes(`href="/${prefix}download#${id}"`), prefix + ': v8.4.5 download for ' + id);
+  }
+  for (const issue of [3, 4]) {
+    assert(release845.includes(`https://github.com/mosuzo-studio/SnipArc/issues/${issue}`), prefix + ': v8.4.5 issue ' + issue);
+  }
+  assert(release845.includes('https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5'), prefix + ': v8.4.5 release');
   const release844 = changelog.split('<h2 id="v844">')[1]?.split('<h2')[0];
   assert(release844, prefix + ': v8.4.4 changelog section');
   for (const id of ['windows-download', 'macos', 'linux']) {

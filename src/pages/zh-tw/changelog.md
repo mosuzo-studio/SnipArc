@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [查看下載頁面](/zh-tw/download)
 
+## v8.4.5
+
+- 截圖與釘選圖片支援離線辨識 QR Code 和條碼，可複製結果並查看本次工作階段的掃描記錄。
+- 將釘選圖片的雙擊動作設為切換縮圖，即可縮小並再次雙擊還原先前的縮放比例。 [#3](https://github.com/mosuzo-studio/SnipArc/issues/3)
+- 較大的 AI 模型可在設定中單獨下載。基礎離線元件套件包含離線 OCR 與預設 AI 元件。 [#4](https://github.com/mosuzo-studio/SnipArc/issues/4)
+- **Windows** 修正截圖時游標懸停辨識遺漏與管理員選項錯位。MSIX 版修正開機啟動，並內建離線 AI 元件。
+- **macOS** 自訂截圖支援尺寸、位置、延遲和預設。原圖預覽支援 Retina 截圖，也可從複製通知開啟圖片繼續編輯。
+- **Linux** 控制視窗提供自訂截圖和掃描記錄。Wayland 支援預設選取範圍和複製後通知。
+
+[Windows](/zh-tw/download#windows-download) · [macOS](/zh-tw/download#macos) · [Linux x86_64](/zh-tw/download#linux) · [GitHub 發行說明](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5)
+
 ## v8.4.4
 
 - **文字標註支援 LaTeX 公式。** 可插入行內或獨立公式並即時預覽。公式編輯器支援搜尋範本、LaTeX 自動補全與本機歷史記錄。公式可再次編輯，匯出的截圖也會保留排版效果。

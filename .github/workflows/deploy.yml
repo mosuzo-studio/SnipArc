@@ -3,6 +3,8 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [master]
+  release:
+    types: [published, released]
   workflow_dispatch:
 
 permissions:
@@ -15,7 +17,20 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  refresh-release-downloads:
+    if: github.event_name == 'release' && !github.event.release.prerelease
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      # Dispatch from master so the Pages environment sees the allowed branch.
+      - name: Rebuild download pages on master
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref master
+
   build:
+    if: github.event_name != 'release'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout

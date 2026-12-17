@@ -156,7 +156,7 @@ Turn “hard to explain” into a clip anyone can follow.
 
 - **Offline OCR:** multiple languages, copy and paste in one go
 - **Image translation:** read foreign screenshots in your own language
-- **QR & barcode scanning:** links, Wi-Fi, contacts and product codes
+- **QR & barcode scanning:** scan links, Wi-Fi, contacts and product codes offline from screenshots or pinned images on Windows, macOS and Linux
 
 <sub>**In detail:** recognition runs on your device, and results are one click from the clipboard.</sub>
 

@@ -6,6 +6,17 @@ showReleaseDates: true
 
 可用安装包请参见[下载页面](/zh-cn/download)。
 
+## v8.4.5
+
+- 截图和贴图支持离线二维码识别，可识别二维码和条形码、复制结果并查看本次会话的扫码历史。
+- 将贴图的双击动作设为「切换缩略图」，双击一次缩小，再双击恢复之前的缩放比例。 [#3](https://github.com/mosuzo-studio/SnipArc/issues/3)
+- 设置中可独立下载较大的 AI 模型。基础离线组件包包含离线 OCR 和默认 AI 组件。 [#4](https://github.com/mosuzo-studio/SnipArc/issues/4)
+- **Windows** 修复截图悬停识别漏点和设置中管理员选项错位。MSIX 版修复开机启动，并内置离线 AI 组件。
+- **macOS** 自定义截图支持尺寸、位置、延时和预设。原图预览适配 Retina 截图，可从复制通知打开图片继续编辑。
+- **Linux** 控制窗口提供自定义截图和扫码历史。Wayland 支持预设截图选区和复制后通知。
+
+[Windows](/zh-cn/download#windows-download) · [macOS](/zh-cn/download#macos) · [Linux x86_64](/zh-cn/download#linux) · [GitHub 发布说明](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5)
+
 ## v8.4.4
 
 - **文字标注支持 LaTeX 公式。** 可插入行内或独立公式并实时预览。公式编辑器支持搜索模板、LaTeX 补全和本地历史记录。公式可以再次编辑，导出的截图也会保留排版效果。

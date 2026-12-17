@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Bekijk de downloads](/nl/download)
 
+## v8.4.5
+
+- Scan offline QR-codes en barcodes in schermafbeeldingen en vastgemaakte afbeeldingen. Kopieer resultaten en bekijk scans uit de huidige sessie.
+- Met dubbelklikken kun je een vastgemaakte afbeelding verkleinen tot miniatuur en teruggaan naar het vorige zoomniveau. [#3](https://github.com/mosuzo-studio/SnipArc/issues/3)
+- Grotere AI-modellen zijn afzonderlijk te downloaden via Instellingen. Het basispakket bevat offline OCR en de standaard AI-onderdelen. [#4](https://github.com/mosuzo-studio/SnipArc/issues/4)
+- **Windows** Gemiste detecties bij het aanwijzen en de positie van de beheerdersoptie zijn gecorrigeerd. De MSIX-versie herstelt automatisch opstarten en bevat offline AI-onderdelen.
+- **macOS** Aangepaste opname ondersteunt formaat, positie, vertraging en voorinstellingen. Het origineelvoorbeeld ondersteunt Retina en de kopieermelding kan de editor openen.
+- **Linux** Het bedieningsvenster biedt aangepaste opname en scangeschiedenis. Wayland ondersteunt vooraf ingestelde gebieden en een melding na kopiëren.
+
+[Windows](/nl/download#windows-download) · [macOS](/nl/download#macos) · [Linux x86_64](/nl/download#linux) · [Releaseopmerkingen op GitHub](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5)
+
 ## v8.4.4
 
 - **LaTeX-formules in tekstannotaties.** Voeg formules in een tekstregel of in een apart blok in en bekijk meteen het resultaat. De formule-editor biedt doorzoekbare sjablonen, LaTeX-aanvulling en lokale geschiedenis. Formules blijven bewerkbaar en verschijnen ook in geëxporteerde schermafbeeldingen.

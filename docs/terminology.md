@@ -30,6 +30,7 @@
 - v8.4.4 发布用语为 LaTeX 公式 / LaTeX formulas、公式编辑器 / Formula editor、工具栏定制 / Toolbar customization、诊断报告 / Diagnostic report。诊断报告指发送给 SnipArc 团队的报告，保存在本地的 ZIP 称诊断包 / diagnostic package。用户点击「发送 / Send」时如保留「自动发送 / Send automatically」勾选，即授权发送此后产生的崩溃报告，可在设置中关闭。依据 `src/editor/FormulaEditor.cpp`、`src/ui/ToolbarCustomizerDialog.cpp`、`src/app/DiagnosticsReportDialog.cpp` 和简体中文语言包。
 - v8.4.4 在最近 24 小时内使用过 SnipArc 且网络出口确认为中国大陆时，应用内更新下载优先使用腾讯云镜像。其余情况或镜像失败时使用 GitHub。此规则适用于应用内更新，官网安装包仍按 GitHub 正式发布附件解析。
 - v8.4.4 macOS 安装包包含 LaTeX 公式描边、贴图编辑工具栏定位和截图保存闪黑的修复。Linux AppImage 修复 Wayland 下贴图编辑工具栏多余的底板。发布附件与对应平台的验收记录按 SHA-256 核对。
+- v8.4.5 的二维码识别 / QR & barcode scanning 在 Windows、macOS 和 Linux 的截图和贴图中均可离线使用。贴图右键菜单中的「双击 / Double-click」可设为「切换缩略图 / Toggle thumbnail」，再次双击恢复之前的缩放比例。较大的 AI 模型可在设置中独立下载。对应 [Issue #3](https://github.com/mosuzo-studio/SnipArc/issues/3) 和 [Issue #4](https://github.com/mosuzo-studio/SnipArc/issues/4)。
 - 从 v8.4.1 起，SnipArc 内置图片查看与编辑 / Image viewer & editor。macOS 用户打开通用安装包后，将 SnipArc 拖入「应用程序」。v8.4.0 中同时安装 SnipArc 与 ImagePerch 的步骤仅适用于该历史版本。
 - macOS 提供区域与窗口截图、标注、贴图、离线 OCR 及图片翻译。图片翻译需要联网及可用服务，AI 抠图与 AI 擦图取决于可用运行库和模型。长截图、录屏与 GIF 录制、系统音频采集、子控件识别及 WindowSift 属于平台差异。
 - 安装版与便携版是分发方式，不据此推断授权与功能差异。不展示未经核实的 Lite/Standard 比较、免费期限、安装包大小或未来平台路线图。

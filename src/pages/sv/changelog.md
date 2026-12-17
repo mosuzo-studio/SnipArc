@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Visa nedladdningar](/sv/download)
 
+## v8.4.5
+
+- Skanna QR-koder och streckkoder offline från skärmbilder och fästa bilder. Kopiera resultat och se skanningar från den aktuella sessionen.
+- Dubbelklick kan växla en fäst bild till miniatyr. Dubbelklicka igen för att återgå till föregående zoomnivå. [#3](https://github.com/mosuzo-studio/SnipArc/issues/3)
+- Större AI-modeller kan hämtas separat i inställningarna. Baspaketet innehåller offline-OCR och de förvalda AI-komponenterna. [#4](https://github.com/mosuzo-studio/SnipArc/issues/4)
+- **Windows** Åtgärdade missar vid hovring och placeringen av administratörsinställningen. MSIX-versionen rättar autostart och innehåller offlinekomponenter för AI.
+- **macOS** Anpassad skärmbild stöder storlek, position, fördröjning och förinställningar. Originalvyn stöder Retina och kopieringsaviseringen kan öppna redigeraren.
+- **Linux** Kontrollfönstret erbjuder anpassad skärmbild och skanningshistorik. Wayland stöder förinställda områden och aviseringar vid kopiering.
+
+[Windows](/sv/download#windows-download) · [macOS](/sv/download#macos) · [Linux x86_64](/sv/download#linux) · [Versionsinformation på GitHub](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5)
+
 ## v8.4.4
 
 - **LaTeX-formler i textanteckningar.** Infoga formler i löptext eller som separata block och förhandsgranska dem direkt. Formeleditorn har sökbara mallar, LaTeX-komplettering och lokal historik. Formler går att redigera i efterhand och visas i exporterade skärmbilder.

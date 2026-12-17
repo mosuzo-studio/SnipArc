@@ -6,6 +6,17 @@ showReleaseDates: true
 
 Check the [download page](/download) for available packages.
 
+## v8.4.5
+
+- Scan QR codes and barcodes offline from screenshots and pinned images. Copy decoded text and revisit scans from the current session.
+- Set a pinned image’s double-click action to **Toggle thumbnail** to shrink it and then restore its previous zoom level. [#3](https://github.com/mosuzo-studio/SnipArc/issues/3)
+- Larger offline AI models are available as separate downloads in Settings. The base component package includes Offline OCR and the default AI components. [#4](https://github.com/mosuzo-studio/SnipArc/issues/4)
+- **Windows** Fixed missed hover detection during capture and the administrator option’s layout in Settings. The MSIX edition fixes startup and bundles offline AI components.
+- **macOS** Custom capture supports fixed size, position, delay, and presets. Original-image preview supports Retina captures, and copied captures can be opened for editing from the notification.
+- **Linux** The control window offers Custom capture and scan history. Wayland supports preset capture regions and copying with a notification.
+
+[Windows](/download#windows-download) · [macOS](/download#macos) · [Linux x86_64](/download#linux) · [GitHub release](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5)
+
 ## v8.4.4
 
 - **LaTeX formulas in text annotations.** Insert inline or display formulas with a live preview. The formula editor includes searchable templates, LaTeX completion, and local history. Formulas stay editable and render in exported screenshots.

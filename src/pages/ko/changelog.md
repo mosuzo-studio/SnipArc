@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [다운로드 페이지 보기](/ko/download)
 
+## v8.4.5
+
+- 스크린샷과 고정 이미지에서 QR 코드와 바코드를 오프라인으로 읽을 수 있습니다. 결과를 복사하고 현재 세션의 스캔 기록을 볼 수 있습니다.
+- 고정 이미지의 두 번 클릭 동작을 썸네일 전환으로 설정하면 작게 줄였다가 이전 배율로 복원할 수 있습니다. [#3](https://github.com/mosuzo-studio/SnipArc/issues/3)
+- 용량이 큰 AI 모델은 설정에서 개별 다운로드할 수 있습니다. 기본 패키지에는 오프라인 OCR과 기본 AI 구성 요소가 포함됩니다. [#4](https://github.com/mosuzo-studio/SnipArc/issues/4)
+- **Windows** 캡처 중 마우스 오버 감지 누락과 관리자 옵션 배치 문제를 수정했습니다. MSIX 버전은 자동 시작을 수정하고 오프라인 AI 구성 요소를 포함합니다.
+- **macOS** 사용자 지정 캡처에서 크기, 위치, 지연 및 사전 설정을 지원합니다. Retina 원본을 미리 보고 복사 알림에서 편집을 열 수 있습니다.
+- **Linux** 제어 창에서 사용자 지정 캡처와 스캔 기록을 열 수 있습니다. Wayland는 사전 설정 영역과 복사 알림을 지원합니다.
+
+[Windows](/ko/download#windows-download) · [macOS](/ko/download#macos) · [Linux x86_64](/ko/download#linux) · [GitHub 릴리스 정보](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5)
+
 ## v8.4.4
 
 - **텍스트 주석에 LaTeX 수식 지원.** 인라인 수식과 별도 줄 수식을 삽입하고 실시간으로 미리 볼 수 있습니다. 수식 편집기는 템플릿 검색, LaTeX 자동 완성, 로컬 기록을 지원합니다. 수식은 다시 편집할 수 있으며 내보낸 스크린샷에도 표시됩니다.

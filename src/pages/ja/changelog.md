@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [ダウンロードページを見る](/ja/download)
 
+## v8.4.5
+
+- スクリーンショットと固定画像から QR コードやバーコードをオフラインで読み取れます。結果をコピーし、現在のセッションの履歴を確認できます。
+- 固定画像のダブルクリックをサムネイル切り替えに設定すると、縮小と元の倍率への復帰を切り替えられます。 [#3](https://github.com/mosuzo-studio/SnipArc/issues/3)
+- 大きな AI モデルは設定から個別にダウンロードできます。基本パッケージにはオフライン OCR と既定の AI コンポーネントが含まれます。 [#4](https://github.com/mosuzo-studio/SnipArc/issues/4)
+- **Windows** 撮影時のホバー検出漏れと設定の管理者オプションの表示位置を修正しました。MSIX 版は自動起動を修正し、オフライン AI コンポーネントを同梱します。
+- **macOS** カスタムキャプチャでサイズ、位置、遅延、プリセットを指定できます。Retina 画像をプレビューし、コピー通知から編集を開けます。
+- **Linux** コントロールウィンドウからカスタムキャプチャと読み取り履歴を開けます。Wayland でプリセット範囲とコピー通知に対応しました。
+
+[Windows](/ja/download#windows-download) · [macOS](/ja/download#macos) · [Linux x86_64](/ja/download#linux) · [GitHub のリリース情報](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5)
+
 ## v8.4.4
 
 - **テキスト注釈で LaTeX 数式に対応。** インライン数式と独立した数式を挿入し、リアルタイムでプレビューできます。数式エディターはテンプレート検索、LaTeX 補完、ローカル履歴に対応しています。数式は再編集でき、書き出した画像にも反映されます。
