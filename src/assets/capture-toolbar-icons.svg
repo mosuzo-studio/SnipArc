@@ -130,6 +130,9 @@
     <path d="M2 12.5L10.75 3.75L14.25 7.25L5.5 16L1.5 16.5ZM2 12.5L5.5 16"/><path d="M12 2.5L12.75 1.75Q14 .5 15.75 2.25Q17.5 4 16.25 5.25L15.5 6Z" fill="currentColor" stroke="none"/>
   </g>
   </symbol>
+  <symbol id="capture-icon-qr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 13v4h4v4h4M21 13v3M13 21h2M6 6.5h1M17 6.5h1M6 17.5h1"/>
+  </symbol>
   <symbol id="capture-icon-rect" viewBox="0 0 18 18" fill="none">
     <g stroke="currentColor" stroke-width="1.35" stroke-linecap="butt" stroke-linejoin="miter">
     <rect x="2.25" y="3.25" width="13.5" height="11.5"/>

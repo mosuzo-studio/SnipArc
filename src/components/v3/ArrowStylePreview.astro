@@ -1,0 +1,210 @@
+---
+import { siteTranslator } from '~/i18n/refresh';
+import type { Lang } from '~/i18n/utils';
+
+interface Props {
+  lang: Lang;
+}
+
+const t = siteTranslator(Astro.props.lang);
+const tips = [
+  ['none', t('None', '无')],
+  ['dot', t('Dot', '圆点')],
+  ['solid', t('Solid arrowhead', '实心箭头')],
+  ['open', t('Open arrowhead', '开放箭头')],
+];
+const shafts = [
+  ['straight', t('Straight', '等宽直线')],
+  ['arc', t('Arc', '等宽弧线')],
+  ['tapered-straight', t('Tapered straight', '锥形直线')],
+  ['tapered-arc', t('Tapered arc', '锥形弧线')],
+];
+const fields = [
+  { name: t('Start', '起点'), choices: tips, initial: 'none' },
+  { name: t('Shaft', '杆身'), choices: shafts, initial: 'tapered-arc' },
+  { name: t('End', '终点'), choices: tips, initial: 'solid' },
+];
+---
+
+<li id="arrow-style-panel" role="presentation" hidden>
+  <figure class="arrow-style-preview">
+    <svg viewBox="0 0 280 60" role="img" aria-label={t('Live preview', '实时预览')}>
+      <defs>
+        <g id="tip-none"></g>
+        <circle id="tip-dot" r="6"></circle>
+        <!-- The origin is the shaft joint. The tip projects beyond it along the tangent. -->
+        <path id="tip-solid" d="M13 0 -7 -9.5 -3 0 -7 9.5 Z"></path>
+        <path id="tip-open" d="M0 -8.5 16 0 0 8.5 Z" fill="none" stroke="currentColor" stroke-width="2.4"></path>
+        <path id="shaft-straight" d="M24 30 H256" fill="none" stroke="currentColor" stroke-width="3"></path>
+        <path id="shaft-arc" d="M24 46 Q140 -18 256 46" fill="none" stroke="currentColor" stroke-width="3"></path>
+        <path id="shaft-tapered-straight" d="M24 29.5 256 26 V34 L24 30.5 Z"></path>
+        <path id="shaft-tapered-arc" d="M23.76 45.56 Q140 -22 257.93 42.5 L254.07 49.5 Q140 -14 24.24 46.44 Z"></path>
+      </defs>
+      <use data-shaft href="#shaft-tapered-arc"></use>
+      <use data-start href="#tip-none" transform="translate(24 46) rotate(151)"></use>
+      <use data-end href="#tip-solid" transform="translate(256 46) rotate(29)"></use>
+    </svg>
+    <figcaption>
+      {
+        fields.map(({ name, choices, initial }) => (
+          <label>
+            {name}
+            <select>
+              {choices.map(([key, label]) => (
+                <option value={key} selected={key === initial}>
+                  {label}
+                </option>
+              ))}
+            </select>
+          </label>
+        ))
+      }
+    </figcaption>
+  </figure>
+</li>
+
+<script>
+  const presets: Record<string, string[]> = {
+    line: ['none', 'straight', 'none'],
+    arrow: ['none', 'straight', 'solid'],
+    arrow_double: ['solid', 'straight', 'solid'],
+    arrow_arc: ['none', 'tapered-arc', 'solid'],
+  };
+
+  function initArrowPreview() {
+    const preview = document.querySelector<HTMLElement>('.arrow-style-preview');
+    if (!preview || preview.dataset.wired) return;
+    preview.dataset.wired = '1';
+    const buttons = document.querySelectorAll<HTMLButtonElement>('[data-arrow-preset]');
+    const fields = [...preview.querySelectorAll('select')];
+    const shaft = preview.querySelector('[data-shaft]')!;
+    const start = preview.querySelector('[data-start]')!;
+    const end = preview.querySelector('[data-end]')!;
+    const draw = () => {
+      const [left, body, right] = fields.map((field) => field.value);
+      const curved = body.endsWith('arc');
+      shaft.setAttribute('href', `#shaft-${body}`);
+      start.setAttribute('href', `#tip-${left}`);
+      end.setAttribute('href', `#tip-${right}`);
+      start.setAttribute('transform', curved ? 'translate(24 46) rotate(151)' : 'translate(24 30) rotate(180)');
+      end.setAttribute('transform', curved ? 'translate(256 46) rotate(29)' : 'translate(256 30)');
+      buttons.forEach((button) => {
+        const preset = presets[button.dataset.arrowPreset!];
+        button.setAttribute('aria-pressed', String(fields.every((field, i) => field.value === preset[i])));
+      });
+    };
+    buttons.forEach((button) => {
+      button.addEventListener('click', () => {
+        const preset = presets[button.dataset.arrowPreset!];
+        fields.forEach((field, i) => (field.value = preset[i]));
+        draw();
+      });
+    });
+    preview.addEventListener('change', draw);
+    draw();
+  }
+  initArrowPreview();
+  document.addEventListener('astro:page-load', initArrowPreview);
+</script>
+
+<style>
+  li {
+    grid-column: 1 / -1;
+    min-width: 0;
+    scroll-margin-block: 84px 16px;
+  }
+  figure {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(33em, 1fr);
+    align-items: center;
+    gap: 1rem;
+    margin: 0;
+    padding: 0.75rem;
+    border: 1px solid #bfd5f5;
+    border-radius: 10px;
+    background: #fff;
+    font:
+      0.875rem 'Segoe UI',
+      system-ui,
+      sans-serif;
+  }
+  svg {
+    display: block;
+    width: 100%;
+    height: 4.5rem;
+    border-radius: 6px;
+    background: #f5f8fc;
+    fill: currentColor;
+    color: #d71b23;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+  }
+  figcaption {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.45rem;
+    min-width: 0;
+    margin: 0;
+  }
+  figure:not(:lang(en), :lang(zh)) {
+    grid-template-columns: minmax(0, 1fr) minmax(36em, 1fr);
+  }
+  figcaption:lang(ar) {
+    line-height: 1.4;
+  }
+  select {
+    display: block;
+    width: 100%;
+    min-height: 32px;
+    margin-top: 0.25rem;
+    border: 1px solid var(--toolbar-border);
+    border-radius: 5px;
+    padding: 0 0.35rem;
+    cursor: pointer;
+  }
+  select:is(:hover, :focus-visible) {
+    border-color: var(--toolbar-accent);
+  }
+  @media (max-width: 980px) {
+    figure,
+    figure:not(:lang(en), :lang(zh)) {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.5rem;
+    }
+  }
+  @media (max-width: 640px) {
+    figcaption {
+      grid-template-columns: 1fr;
+    }
+    label {
+      display: grid;
+      grid-template-columns: 4em minmax(0, 1fr);
+      align-items: center;
+    }
+    label:lang(ar) {
+      grid-template-columns: 5em minmax(0, 1fr);
+    }
+    select {
+      margin-top: 0;
+      min-height: 40px;
+      font-size: 16px;
+    }
+  }
+  @media (max-width: 360px) {
+    select:not(:lang(en), :lang(zh)) {
+      padding-inline: 2px;
+    }
+  }
+  @media (max-width: 640px) and (max-height: 360px) {
+    figure {
+      padding-block: 6px;
+      gap: 4px;
+    }
+    svg {
+      height: 44px;
+    }
+    select {
+      min-height: 34px;
+    }
+  }
+</style>

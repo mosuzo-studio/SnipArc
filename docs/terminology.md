@@ -131,18 +131,26 @@
 
 ## 截图工具栏展示
 
-| 简体中文 | English |
-| --- | --- |
-| 截图工具栏 | Capture toolbar |
-| 一级工具栏 | Primary toolbar |
-| 二级工具栏 | Secondary toolbars |
-| 经典工具栏 | Classic toolbar |
-| 完整工具栏 | Full toolbar |
+| 简体中文                                       | English                                                 |
+| ---------------------------------------------- | ------------------------------------------------------- |
+| 截图工具栏                                     | Capture toolbar                                         |
+| 一级工具栏                                     | Primary toolbar                                         |
+| 二级工具栏                                     | Secondary toolbars                                      |
+| 经典工具栏                                     | Classic toolbar                                         |
+| 完整工具栏                                     | Full toolbar                                            |
 | 形状、直线 / 箭头、画笔、荧光笔、马赛克 / 模糊 | Shape, Line / arrow, Pencil, Highlighter, Mosaic / blur |
-| 文字、序号、放大镜、橡皮擦 | Text, Step marker, Magnifier, Eraser |
+| 文字、序号、放大镜、橡皮擦                     | Text, Step marker, Magnifier, Eraser                    |
 
 Emoji 贴纸、AI 擦图、图片翻译沿用上文术语。控件提示沿用 SnipArc 的 `ToolbarCatalog` 和 `StylePanel` 界面用语。
 
 v8.4.2 直线 / 箭头二级工具栏的预设为直线 / Line、单箭头 / Single arrow、双向箭头 / Double arrow、弧形箭头 / Curved arrow。样式 / Style 面板按应用界面使用起点 / Start、杆身 / Shaft、终点 / End 和实时预览 / Live preview。
 
+官网的弧形箭头示例默认展示「无 / None、锥形弧线 / Tapered arc、实心箭头 / Solid arrowhead」。这是网页的演示选项。客户端 `ArrowAppearance::curvedArrow()` 使用等宽弧线 / Arc。
+
 Emoji 贴纸快捷位依据 `ToolController::quickEmojiList` 展示。客户端实际显示数量随工具栏宽度变化，「更多表情 / More emoji」仍可使用。
+
+- v8.4.5 的 Windows 完整工具栏把「二维码识别 / QR & barcode scanning」放在图片翻译之后、长截图之前。经典工具栏默认隐藏这一组。点击后显示识别结果，可复制部分或全部文字，在「扫码历史 / QR and barcode history」回看本次运行的记录。它是独立操作，没有对应的二级工具栏。依据 `src/ui/ToolbarLayout.cpp`、`src/ui/ToolBar.cpp` 和 `src/app/CaptureExtras.cpp`。官网门票示例为 Linux 中英文实机截图。
+- 「文字 / Text」标注的 ƒ(x) 按钮在文字框旁，打开「公式编辑器 / Formula editor」，支持行内 / Inline 和独立公式 / Display 两种排版。依据 `src/editor/TextEditBox.cpp` 及 `src/editor/FormulaEditor.cpp`。
+- `src/assets/images/real/windows-8.4.5/` 取自 Windows 版 v8.4.5 的原生 Qt 窗口（`ToolbarCustomizerDialog` 和 `FormulaEditor`，浅色、200% 缩放）。工具栏定制按 15 种界面语言分别截图。「日常标注 / Everyday markup」为演示用的自定义方案，隐藏双向箭头和弧形箭头。公式编辑器展示一元二次方程的求根公式，完全相同的截图共用英文原图。保留客户端实际显示的英文控件。
+- 首页其余实机示例沿用各语言 README 的素材选择。简体中文与繁體中文使用中文原图，其余语言使用英文原图。标题、图注、替代文字和网页交互控件按页面语言翻译。
+- 二级工具栏预览依据 `src/ui/StylePanel.cpp` 与简体中文语言包。箭头两端可选无 / None、圆点 / Dot、实心箭头 / Solid arrowhead、开放箭头 / Open arrowhead，杆身可选等宽直线 / Straight、等宽弧线 / Arc、锥形直线 / Tapered straight、锥形弧线 / Tapered arc。序号可选阿拉伯数字 / Arabic numerals、英文字母 / Letters、罗马数字 / Roman numerals、中文数字 / Chinese numerals、希腊字母 / Greek letters、中文大写数字 / Chinese uppercase numerals、天干地支 / Heavenly stems / Earthly branches。

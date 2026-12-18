@@ -1,0 +1,249 @@
+---
+import { Icon } from 'astro-icon/components';
+import { siteTranslator } from '~/i18n/refresh';
+import type { Lang } from '~/i18n/utils';
+
+interface Props {
+  lang: Lang;
+}
+
+const t = siteTranslator(Astro.props.lang);
+---
+
+<dialog id="snip-shot-viewer" aria-labelledby="snip-shot-title">
+  <div class="viewer">
+    <header>
+      <strong id="snip-shot-title" aria-live="polite"></strong>
+      <button data-zoom aria-pressed="false" aria-label={t('Zoom', '缩放')}>
+        <Icon name="tabler:zoom-in" aria-hidden="true" />
+        <Icon name="tabler:zoom-out" aria-hidden="true" />
+      </button>
+      <form method="dialog">
+        <button autofocus aria-label={t('Close', '关闭')}><Icon name="tabler:x" aria-hidden="true" /></button>
+      </form>
+    </header>
+    <div class="viewport" role="region" aria-labelledby="snip-shot-title">
+      <img alt="" draggable="false" />
+    </div>
+    <footer>
+      <a target="_blank" rel="noopener">
+        {t('View full screenshot', '查看原图')}<Icon name="tabler:external-link" aria-hidden="true" />
+      </a>
+      <button data-prev aria-label={t('Previous screenshot', '上一张')}>
+        <Icon name="tabler:chevron-left" aria-hidden="true" />
+      </button>
+      <span class="position" dir="ltr"></span>
+      <button data-next aria-label={t('Next screenshot', '下一张')}>
+        <Icon name="tabler:chevron-right" aria-hidden="true" />
+      </button>
+    </footer>
+  </div>
+</dialog>
+
+<script>
+  function initShotViewer() {
+    const dialog = document.querySelector<HTMLDialogElement>('#snip-shot-viewer');
+    if (!dialog?.showModal || dialog.dataset.wired) return;
+    dialog.dataset.wired = '1';
+    const shots = [...document.querySelectorAll<HTMLAnchorElement>('[data-snip-shot]')];
+    const viewport = dialog.querySelector<HTMLElement>('.viewport')!;
+    const zoom = dialog.querySelector<HTMLButtonElement>('[data-zoom]')!;
+    const image = dialog.querySelector('img')!;
+    const original = dialog.querySelector('a')!;
+    const title = dialog.querySelector('strong')!;
+    const position = dialog.querySelector('.position')!;
+    const forward = dialog.matches(':dir(rtl)') ? -1 : 1;
+    let index = 0;
+
+    function setZoom(active: boolean, x = 0.5, y = 0.5) {
+      zoom.setAttribute('aria-pressed', String(active));
+      viewport.classList.toggle('zoomed', active);
+      viewport.tabIndex = active ? 0 : -1;
+      viewport.scrollLeft = active ? viewport.scrollWidth * x - viewport.clientWidth / 2 : 0;
+      viewport.scrollTop = active ? viewport.scrollHeight * y - viewport.clientHeight / 2 : 0;
+    }
+
+    function show(next: number) {
+      index = (next + shots.length) % shots.length;
+      const link = shots[index];
+      const thumbnail = link.querySelector('img')!;
+      setZoom(false);
+      title.textContent = link.dataset.caption!;
+      image.alt = thumbnail.alt;
+      image.width = Number(thumbnail.getAttribute('width'));
+      image.height = Number(thumbnail.getAttribute('height'));
+      original.href = link.href;
+      image.src = link.href;
+      position.textContent = `${index + 1} / ${shots.length}`;
+    }
+
+    // Both the feature cards and their toolbar shortcuts work as links without JS.
+    for (const link of document.querySelectorAll<HTMLAnchorElement>('a[data-snip-shot], a[data-shot-target]')) {
+      const target = link.dataset.snipShot ?? link.dataset.shotTarget;
+      const item = shots.findIndex((shot) => shot.dataset.snipShot === target);
+      if (item === -1) continue;
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.addEventListener('click', (event) => {
+        if (event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+        event.preventDefault();
+        show(item);
+        dialog.showModal();
+      });
+    }
+    dialog.querySelector('[data-prev]')!.addEventListener('click', () => show(index - 1));
+    dialog.querySelector('[data-next]')!.addEventListener('click', () => show(index + 1));
+    zoom.addEventListener('click', () => setZoom(!viewport.classList.contains('zoomed')));
+
+    // Touchscreens pan natively. A mouse drag should leave the image zoomed.
+    let dragged = false;
+    let originX = 0;
+    let originY = 0;
+    image.addEventListener('pointerdown', (event) => {
+      dragged = false;
+      if (event.pointerType !== 'mouse' || event.button !== 0 || !viewport.classList.contains('zoomed')) return;
+      originX = viewport.scrollLeft + event.clientX;
+      originY = viewport.scrollTop + event.clientY;
+      image.setPointerCapture(event.pointerId);
+    });
+    image.addEventListener('pointermove', (event) => {
+      if (event.pointerType !== 'mouse' || !image.hasPointerCapture(event.pointerId)) return;
+      const left = originX - event.clientX;
+      const top = originY - event.clientY;
+      if (!dragged && Math.hypot(left - viewport.scrollLeft, top - viewport.scrollTop) < 4) return;
+      dragged = true;
+      viewport.scrollTo(left, top);
+    });
+    image.addEventListener('click', (event) => {
+      if (dragged) return;
+      setZoom(
+        !viewport.classList.contains('zoomed'),
+        event.offsetX / image.clientWidth,
+        event.offsetY / image.clientHeight
+      );
+    });
+    dialog.addEventListener('click', (event) => {
+      if (event.target === dialog) dialog.close();
+    });
+    dialog.addEventListener('keydown', (event) => {
+      if (event.target === viewport && viewport.classList.contains('zoomed')) return;
+      if (event.key === 'ArrowLeft') show(index - forward);
+      if (event.key === 'ArrowRight') show(index + forward);
+    });
+  }
+  initShotViewer();
+  document.addEventListener('astro:page-load', initShotViewer);
+</script>
+
+<style>
+  :global(html:has(#snip-shot-viewer[open])) {
+    overflow: hidden;
+  }
+  dialog {
+    width: min(94vw, 1600px);
+    max-width: none;
+    max-height: 96dvh;
+    margin: auto;
+    padding: 0;
+    border: 0;
+    border-radius: 16px;
+    color: var(--v3-ink);
+    background: #fff;
+  }
+  dialog::backdrop {
+    background: #071429ca;
+  }
+  header,
+  footer,
+  a,
+  button {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  header,
+  footer {
+    padding: 0.5rem 0.75rem 0.5rem 1rem;
+    justify-content: space-between;
+  }
+  strong {
+    margin-inline-end: auto;
+    overflow-wrap: anywhere;
+  }
+  :is([data-prev], [data-next]):dir(rtl) svg {
+    transform: scaleX(-1);
+  }
+  [data-zoom][aria-pressed='false'] svg:last-child,
+  [data-zoom][aria-pressed='true'] svg:first-child {
+    display: none;
+  }
+  .viewport {
+    /* Zoom and pan are measured from the left edge of the image in every locale. */
+    direction: ltr;
+    overflow: auto;
+    max-height: calc(96dvh - 8.5rem);
+    overscroll-behavior: contain;
+    background: #edf2f8;
+  }
+  .viewport img {
+    display: block;
+    margin-inline: auto;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: inherit;
+    user-select: none;
+    cursor: zoom-in;
+  }
+  .viewport.zoomed img {
+    width: max(150%, min(1400px, 360vw));
+    max-height: none;
+    max-width: none;
+    cursor: grab;
+  }
+  .viewport.zoomed img:active {
+    cursor: grabbing;
+  }
+  footer {
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .position {
+    white-space: nowrap;
+  }
+  a {
+    margin-inline-end: auto;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    color: var(--v3-blue);
+    font-weight: 600;
+  }
+  a svg {
+    flex: none;
+    width: 1rem;
+    height: 1rem;
+  }
+  button {
+    flex: none;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  button:is(:hover, :focus-visible) {
+    background: #eaf1ff;
+    color: var(--v3-blue);
+  }
+  button svg {
+    width: 22px;
+    height: 22px;
+  }
+  @media (max-width: 480px) {
+    header,
+    footer {
+      padding-inline: 0.5rem;
+      font-size: 0.8125rem;
+      gap: 0.25rem;
+    }
+  }
+</style>

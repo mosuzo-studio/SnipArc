@@ -34,10 +34,7 @@ for (const locale of locales) {
     assert(!/SnipX(?!\.exe)/.test(html), `${current}: old brand`);
     assert(!/snipx\.mosuzo\.com/i.test(html), `${current}: old domain`);
     assert(html.includes('data-v3-studio-trigger'), `${current}: studio menu trigger`);
-    assert(
-      html.includes('https://github.com/mosuzo-studio/SnipArc'),
-      `${current}: SnipArc GitHub destination`
-    );
+    assert(html.includes('https://github.com/mosuzo-studio/SnipArc'), `${current}: SnipArc GitHub destination`);
     assert(html.includes('https://sniparc.mosuzo.com'), `${current}: production canonical domain`);
     const header = html.match(/<header[\s\S]*?<\/header>/)?.[0] || '';
     const languageMenu = header.match(/<div class="v3-lang-menu"[^>]*>[\s\S]*?<\/div>/)?.[0] || '';
@@ -73,9 +70,15 @@ for (const locale of locales) {
     assert(release845.includes(`href="/${prefix}download#${id}"`), prefix + ': v8.4.5 download for ' + id);
   }
   for (const issue of [3, 4]) {
-    assert(release845.includes(`https://github.com/mosuzo-studio/SnipArc/issues/${issue}`), prefix + ': v8.4.5 issue ' + issue);
+    assert(
+      release845.includes(`https://github.com/mosuzo-studio/SnipArc/issues/${issue}`),
+      prefix + ': v8.4.5 issue ' + issue
+    );
   }
-  assert(release845.includes('https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5'), prefix + ': v8.4.5 release');
+  assert(
+    release845.includes('https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5'),
+    prefix + ': v8.4.5 release'
+  );
   const release844 = changelog.split('<h2 id="v844">')[1]?.split('<h2')[0];
   assert(release844, prefix + ': v8.4.4 changelog section');
   for (const id of ['windows-download', 'macos', 'linux']) {
@@ -89,7 +92,10 @@ for (const locale of locales) {
   assert.equal(Boolean(latest), hasBilingualReleaseNotes, prefix + ': v8.4.3 changelog scope');
   if (latest) {
     assert(latest.includes('https://github.com/mosuzo-studio/SnipArc/issues/2'), prefix + ': v8.4.3 Issue #2 link');
-    assert(latest.includes('https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.3'), prefix + ': v8.4.3 release link');
+    assert(
+      latest.includes('https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.3'),
+      prefix + ': v8.4.3 release link'
+    );
   }
   assert.equal(changelog.includes('id="v842"'), hasBilingualReleaseNotes, prefix + ': v8.4.2 changelog scope');
   for (const version of ['8.4.1', '8.4.0', '8.3.0', '8.2.0', '7.20.8']) {
@@ -107,7 +113,63 @@ for (const locale of locales) {
     ['annotate', 'ocr', 'scrolling', 'editor'],
     prefix + ': screenshot preview order'
   );
-  assert(deferred.every((image) => image.includes('data-srcset=') && !/\ssrc(?:set)?=/.test(image)), prefix + ': alternate previews only load when selected');
+  assert(
+    deferred.every((image) => image.includes('data-srcset=') && !/\ssrc(?:set)?=/.test(image)),
+    prefix + ': alternate previews only load when selected'
+  );
+  const shots = [...home.matchAll(/<a\b[^>]*data-snip-shot="([^"]+)"[^>]*>\s*(<img\b[^>]*>)/g)];
+  const shotIds = shots.map(([, id]) => id);
+  assert.deepEqual(
+    shotIds,
+    ['qr', 'ai', 'capture', 'pin', 'long', 'customize', 'formula'],
+    locale + ': screenshot gallery'
+  );
+  assert(home.includes('id="snip-shot-viewer"'), locale + ': screenshot viewer');
+  if (locale !== 'en' && locale !== 'zh-cn') {
+    const catalog = JSON.parse(fs.readFileSync(path.join('src/i18n/refresh', locale + '.json'), 'utf8'));
+    for (const key of [
+      'SnipArc in action',
+      'QR & barcode scanning',
+      'Toolbar customization',
+      'LaTeX formulas',
+      'Tapered arc',
+      'Number style',
+      'Show more emoji',
+      'Enlarge screenshot',
+      'Next screenshot',
+    ]) {
+      const translation = catalog[key];
+      assert(translation && home.includes(translation.replaceAll('&', '&amp;')), locale + ': localized ' + key);
+    }
+  }
+  const captureLocale = locale.startsWith('zh-') ? 'zh-cn' : 'en';
+  const formulaLocale = ['zh-cn', 'zh-tw', 'ja', 'ko', 'ar'].includes(locale) ? locale : 'en';
+  for (const [link, id, img] of shots) {
+    const original = link.match(/href="([^"]+)"/)?.[1];
+    const expected = id === 'customize' ? locale : id === 'formula' ? formulaLocale : captureLocale;
+    assert(original?.includes('.' + expected + '.'), locale + ': localized original for ' + id);
+    assert(
+      img.includes('loading="lazy"') && img.includes('srcset=') && /alt="[^"]+"/.test(img),
+      locale + ': responsive image for ' + id
+    );
+  }
+  for (const [, target] of home.matchAll(/<a\b[^>]*data-shot-target="([^"]+)"/g)) {
+    assert(shotIds.includes(target), locale + ': toolbar screenshot for ' + target);
+  }
+  const rows = [...home.matchAll(/<div class="primary-row"[^>]*>([\s\S]*?)<\/div>\s*<\/div>\s*<\/div>/g)];
+  assert.equal(rows.length, 2, locale + ': Classic and Full toolbars');
+  const [classic, full] = rows.map(([, row]) => row);
+  assert(!classic.includes('#capture-icon-qr'), locale + ': Classic toolbar excludes scanning');
+  const fullIcons = [...full.matchAll(/#capture-icon-([\w-]+)/g)].map(([, id]) => id);
+  const scan = fullIcons.indexOf('qr');
+  assert.deepEqual(fullIcons.slice(scan - 1, scan + 2), ['translate', 'qr', 'scroll'], locale + ': scan button order');
+  assert(full.includes('data-shot-target="qr"'), locale + ': scan example');
+  assert.equal((home.match(/data-arrow-preset=/g) || []).length, 4, locale + ': arrow presets');
+  assert.equal(
+    (home.match(/class="step-style"[^>]*>[\s\S]*?<\/select>/)?.[0].match(/<option\b/g) || []).length,
+    7,
+    locale + ': step styles'
+  );
   const download = read(prefix + 'download');
   assert(
     download.includes('https://github.com/mosuzo-studio/SnipArc/releases'),
@@ -118,11 +180,13 @@ for (const locale of locales) {
   assert(download.includes('id="macos"'), `${prefix}: macOS download section`);
   assert(download.includes('macOS 15.0') && download.includes('Intel') && download.includes('Apple Silicon'));
   for (const kind of ['setup', 'portable', 'mac']) {
-    if (kind !== 'portable') assert(home.includes(`data-release-asset="${kind}"`), `${prefix}: home download link for ${kind}`);
+    if (kind !== 'portable')
+      assert(home.includes(`data-release-asset="${kind}"`), `${prefix}: home download link for ${kind}`);
     assert(download.includes(`data-release-asset="${kind}"`), `${prefix}: download page link for ${kind}`);
   }
   const backupUrl = 'https://pan.quark.cn/s/2674f3736e50';
-  const appImageUrl = /^https:\/\/github\.com\/mosuzo-studio\/SnipArc\/releases\/download\/v?[\d.]+\/SnipArc-[\d.]+-linux-x86_64\.AppImage$/;
+  const appImageUrl =
+    /^https:\/\/github\.com\/mosuzo-studio\/SnipArc\/releases\/download\/v?[\d.]+\/SnipArc-[\d.]+-linux-x86_64\.AppImage$/;
   assert(download.includes('id="linux"') && download.includes('x86_64 AppImage'), prefix + ': Linux download section');
   assert(download.includes('href="#backup-download"'), prefix + ': backup download jump link');
   for (const html of [home, download]) {

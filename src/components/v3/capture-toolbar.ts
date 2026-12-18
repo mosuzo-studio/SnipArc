@@ -32,18 +32,6 @@ const width = (value = '3', position = 28) => slider(value, position, 'Line widt
 const field = (value: Label, label: Label, dropdown = true): Control => ({ kind: 'field', value, label, dropdown });
 const palette = (color = '#ed1c24'): Control[] => [{ kind: 'palette', color, label: ['Colors', '颜色'] }];
 
-export const arrowStyleGroups = [
-  [width()],
-  [
-    icon('line', 'Line', '直线'),
-    icon('arrow', 'Single arrow', '单箭头'),
-    icon('arrow_double', 'Double arrow', '双向箭头'),
-    icon('arrow_arc', 'Curved arrow', '弧形箭头', true),
-    { kind: 'arrow-style', label: ['Arrow style', '箭头样式'] } satisfies Control,
-  ],
-  palette(),
-];
-
 export const capturePalette = [
   '#000000',
   '#7f7f7f',
@@ -67,6 +55,17 @@ export const capturePalette = [
   '#c8bfe7',
 ];
 
+// First marker in each of the app's numbering styles, including its optional variants.
+export const stepStyles: { label: Label; symbols: string }[] = [
+  { label: ['Arabic numerals', '阿拉伯数字'], symbols: '1' },
+  { label: ['Letters', '英文字母'], symbols: 'Aa' },
+  { label: ['Roman numerals', '罗马数字'], symbols: 'Ⅰⅰ' },
+  { label: ['Chinese numerals', '中文数字'], symbols: '一' },
+  { label: ['Greek letters', '希腊字母'], symbols: 'Αα' },
+  { label: ['Chinese uppercase numerals', '中文大写数字'], symbols: '壹' },
+  { label: ['Heavenly stems / Earthly branches', '天干地支'], symbols: '甲子' },
+];
+
 // Windows capture panels from StylePanel::rebuild and StylePanel::rebuildTranslate.
 export const captureTools = {
   shape: {
@@ -85,11 +84,11 @@ export const captureTools = {
     groups: [
       [width()],
       [
-        icon('line', 'Line', '直线', true),
-        icon('arrow', 'Arrow', '箭头'),
-        icon('arrow_plain', 'Tapered arrow', '锥形箭头'),
-        icon('arrow_open', 'Open arrow', '开放箭头'),
+        icon('line', 'Line', '直线'),
+        icon('arrow', 'Single arrow', '单箭头'),
         icon('arrow_double', 'Double arrow', '双向箭头'),
+        icon('arrow_arc', 'Curved arrow', '弧形箭头', true),
+        { kind: 'arrow-style', label: ['Arrow style', '箭头样式'] } satisfies Control,
       ],
       palette(),
     ],
@@ -162,6 +161,18 @@ export const captureTools = {
         { kind: 'emoji', value: '😎', label: ['Smiling face with sunglasses', '墨镜笑脸'] },
         { kind: 'emoji', value: '🤔', label: ['Thinking face', '思考'] },
         { kind: 'emoji', value: '😅', label: ['Grinning face with sweat', '汗笑'] },
+        { kind: 'emoji', value: '😮', label: ['Face with open mouth', '惊讶'] },
+        { kind: 'emoji', value: '😢', label: ['Crying face', '哭泣'] },
+        { kind: 'emoji', value: '👍', label: ['Thumbs up', '点赞'] },
+        { kind: 'emoji', value: '👎', label: ['Thumbs down', '倒赞'] },
+        { kind: 'emoji', value: '👏', label: ['Clapping hands', '鼓掌'] },
+        { kind: 'emoji', value: '🙏', label: ['Folded hands', '合掌'] },
+        { kind: 'emoji', value: '❤️', label: ['Red heart', '红心'] },
+        { kind: 'emoji', value: '🔥', label: ['Fire', '火焰'] },
+        { kind: 'emoji', value: '🎉', label: ['Party popper', '庆祝'] },
+        { kind: 'emoji', value: '✅', label: ['Check mark', '勾选'] },
+        { kind: 'emoji', value: '⚠️', label: ['Warning', '警告'] },
+        { kind: 'emoji', value: '⭐', label: ['Star', '星星'] },
       ],
       [icon('emoji', 'More emoji', '更多表情')],
     ],
@@ -214,27 +225,14 @@ export const captureTools = {
   },
 } satisfies Record<string, Tool>;
 
-export const expandedEmojiGroups = [
-  [
-    ...captureTools.emoji.groups[0],
-    { kind: 'emoji', value: '😮', label: ['Face with open mouth', '惊讶'] },
-    { kind: 'emoji', value: '😢', label: ['Crying face', '哭泣'] },
-    { kind: 'emoji', value: '👍', label: ['Thumbs up', '点赞'] },
-    { kind: 'emoji', value: '👎', label: ['Thumbs down', '倒赞'] },
-    { kind: 'emoji', value: '👏', label: ['Clapping hands', '鼓掌'] },
-    { kind: 'emoji', value: '🙏', label: ['Folded hands', '合掌'] },
-    { kind: 'emoji', value: '❤️', label: ['Red heart', '红心'] },
-    { kind: 'emoji', value: '🔥', label: ['Fire', '火焰'] },
-    { kind: 'emoji', value: '🎉', label: ['Party popper', '庆祝'] },
-    { kind: 'emoji', value: '✅', label: ['Check mark', '勾选'] },
-    { kind: 'emoji', value: '⚠️', label: ['Warning', '警告'] },
-    { kind: 'emoji', value: '⭐', label: ['Star', '星星'] },
-  ],
-  captureTools.emoji.groups[1],
-] satisfies Control[][];
-
 type ToolId = keyof typeof captureTools;
-type Action = { icon: string; label: Label; target?: ToolId; tone?: 'local-ai' | 'recording' | 'extra' };
+type Action = {
+  icon: string;
+  label: Label;
+  target?: ToolId;
+  shot?: 'qr' | 'ai' | 'long' | 'pin';
+  tone?: 'local-ai' | 'recording' | 'extra';
+};
 
 const toolIds = Object.keys(captureTools) as ToolId[];
 const forTool = (id: ToolId): Action => ({ icon: captureTools[id].icon, label: captureTools[id].label, target: id });
@@ -245,10 +243,13 @@ const history: Action[] = [
 ];
 const output: Action[] = [
   { icon: 'tb_close', label: ['Cancel', '取消'] },
-  { icon: 'tb_pin', label: ['Pin to Desktop', '贴图'] },
+  { icon: 'tb_pin', label: ['Pin to Desktop', '贴图'], shot: 'pin' },
   { icon: 'tb_save', label: ['Save', '保存'] },
   { icon: 'tb_copy', label: ['Copy', '复制'] },
 ];
+
+// ToolbarLayout::captureGroup puts scan first. Classic hides the entire group.
+const scan: Action = { icon: 'qr', label: ['QR & barcode scanning', '二维码识别'], shot: 'qr' };
 
 export const primaryToolbars: { label: Label; groups: Action[][] }[] = [
   { label: ['Classic toolbar', '经典工具栏'], groups: [annotation, history, output] },
@@ -259,11 +260,12 @@ export const primaryToolbars: { label: Label; groups: Action[][] }[] = [
       [
         { icon: 'ai_cutout', label: ['AI cutout', 'AI 抠图'], tone: 'local-ai' },
         { ...forTool('ai-erase'), tone: 'local-ai' },
-        { icon: 'extract', label: ['Offline OCR', '离线 OCR'], tone: 'local-ai' },
+        { icon: 'extract', label: ['Offline OCR', '离线 OCR'], tone: 'local-ai', shot: 'ai' },
         { ...forTool('translate'), tone: 'extra' },
       ],
       [
-        { icon: 'scroll', label: ['Scrolling capture', '长截图'], tone: 'extra' },
+        scan,
+        { icon: 'scroll', label: ['Scrolling capture', '长截图'], tone: 'extra', shot: 'long' },
         { icon: 'tb_record', label: ['Screen recording', '录屏'], tone: 'recording' },
         { icon: 'tb_gif', label: ['GIF recording', 'GIF 录制'], tone: 'recording' },
       ],

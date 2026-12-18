@@ -15,9 +15,18 @@ import ocrEn from '~/assets/images/real/windows-8.4.1/offline-ocr.en.png';
 import ocrZh from '~/assets/images/real/windows-8.4.1/offline-ocr.zh-cn.png';
 import editorEn from '~/assets/images/real/windows-8.4.1/image-editor.en.png';
 import editorZh from '~/assets/images/real/windows-8.4.1/image-editor.zh-cn.png';
-import toolbarDetail from '~/assets/images/real/capture-workflow/toolbar-detail.png';
+import qrEn from '~/assets/images/real/linux/qr-scan.en.png';
+import qrZh from '~/assets/images/real/linux/qr-scan.zh-cn.png';
+import linuxEn from '~/assets/images/real/linux/ubuntu-26.04-annotation.en.png';
+import linuxZh from '~/assets/images/real/linux/ubuntu-26.04-annotation.zh-cn.png';
+import macOcrEn from '~/assets/images/real/macos/offline-ocr.en.webp';
+import macOcrZh from '~/assets/images/real/macos/offline-ocr.zh-cn.webp';
+import pinEn from '~/assets/images/real/macos/desktop.en.webp';
+import pinZh from '~/assets/images/real/macos/desktop.zh-cn.webp';
 import mark from '~/assets/favicons/favicon.svg';
 import CaptureToolbarShowcase from './CaptureToolbarShowcase.astro';
+import FeatureScreenshot from './FeatureScreenshot.astro';
+import ScreenshotViewer from './ScreenshotViewer.astro';
 import LatestReleaseLinks from './LatestReleaseLinks.astro';
 import QuarkDownloadLink from './QuarkDownloadLink.astro';
 import QqGroup from '../QqGroup.astro';
@@ -27,32 +36,27 @@ interface Props {
 }
 const { lang } = Astro.props;
 const t = siteTranslator(lang);
-const bilingualCopy = lang === 'en' || lang === 'zh-cn';
-const chinese = lang === 'zh-cn';
+// Match the real capture sets used by the localized READMEs.
+const chinese = lang === 'zh-cn' || lang === 'zh-tw';
 const l = (path: string) => localizedPath(lang, path);
 const { urls, mac, linux } = await getReleaseDownloads();
 const copy = {
   category: t('Screenshot and annotation tool', '截图与标注工具'),
   headline: [t('Capture it.', '截下所见，'), t('Make it clear.', '标清重点。')],
-  intro: bilingualCopy
-    ? t(
-        'Select a region or window, then add arrows or highlight details right in the selection. Copy or save the annotated screenshot when you’re done.',
-        '框选区域或窗口，直接在选区里画箭头、标出重点。标注完成后即可复制或保存截图。'
-      )
-    : t(
-        'Capture a region or window with SnipArc. Mark it up, pin it to your desktop, or extract its text with offline OCR.',
-        '用 SnipArc 截取区域或窗口，直接标注、贴图，或用离线 OCR 提取截图中的文字。'
-      ),
+  intro: t(
+    'Capture a region or window. Add arrows and highlights right in the selection, then copy or save your screenshot.',
+    '框选区域或窗口，直接在选区里画箭头、标出重点。标注完成后即可复制或保存截图。'
+  ),
   allDownloads: t('All downloads', '所有下载'),
   windowsDownload: t('Download for Windows', '下载 Windows 版'),
   macDownload: t('Download for macOS', '下载 macOS 版'),
   linuxDownload: t('Download for Linux', '下载 Linux 版'),
-  see: t('Explore features', '查看功能'),
+  see: t('Screenshots', '实机截图'),
   linuxPreview: t('Linux preview', 'Linux 体验版'),
   preview: t('Windows screenshots', 'Windows 真机截图'),
   previewLabel: t('Choose a SnipArc screenshot', '切换 SnipArc 实机截图'),
   full: t('View full screenshot', '查看原图'),
-  featureTitle: t('Do more with the screenshot you just took', '截完图，接着做你要做的事'),
+  featureTitle: t('SnipArc in action', '看看 SnipArc 的实际用法'),
   helpTitle: t('Start with your first screenshot', '下载后，从第一张截图开始'),
   helpText: t(
     'The quick start covers installation, your first capture, and everyday shortcuts.',
@@ -63,12 +67,18 @@ const copy = {
   changelog: t('Changelog', '更新日志'),
 };
 
-const shots: ReadonlyArray<{ id: string; image: ImageMetadata; label: string; alt: string }> = [
+const editorLabel = t('Image viewer & editor', '图片查看与编辑');
+// Use the localized action in narrow tabs when the feature name would take three lines.
+const compactEditor = ['pt-br', 'es', 'fr', 'it', 'ru', 'nl', 'pl', 'sv'].includes(lang);
+const shots: ReadonlyArray<{ id: string; image: ImageMetadata; label: string; tab?: string; alt: string }> = [
   {
     id: 'annotate',
     image: chinese ? annotateZh : annotateEn,
     label: t('Annotate', '直接标注'),
-    alt: t('A red rectangle and arrow added inside the SnipArc screenshot selection', '在 SnipArc 截图选区内直接画出的红色矩形和箭头'),
+    alt: t(
+      'A red rectangle and arrow added inside the SnipArc screenshot selection',
+      '在 SnipArc 截图选区内直接画出的红色矩形和箭头'
+    ),
   },
   {
     id: 'ocr',
@@ -91,11 +101,9 @@ const shots: ReadonlyArray<{ id: string; image: ImageMetadata; label: string; al
   {
     id: 'editor',
     image: chinese ? editorZh : editorEn,
-    label: t('Image viewer & editor', '图片查看与编辑'),
-    alt: t(
-      'SnipArc’s image editor showing an annotated route briefing',
-      'SnipArc 图片编辑器正在标注一张路线简报'
-    ),
+    label: editorLabel,
+    tab: compactEditor ? t('View & edit', '查看与编辑') : undefined,
+    alt: t('SnipArc’s image editor showing an annotated route briefing', 'SnipArc 图片编辑器正在标注一张路线简报'),
   },
 ];
 
@@ -114,31 +122,72 @@ const pictures = await Promise.all(
 
 const features = [
   {
+    id: 'qr',
+    icon: 'qrcode',
+    title: t('QR & barcode scanning', '二维码识别'),
+    text: t(
+      'Scan QR codes and barcodes offline in screenshots or pinned images. For this ticket, select and copy just the pass ID.',
+      '离线识别截图或贴图中的二维码和条形码。扫一下这张门票，就能单独选中并复制入场码。'
+    ),
+    example: {
+      image: chinese ? qrZh : qrEn,
+      platform: 'Linux',
+      alt: t(
+        'The Stargazing Night ticket beside the scan result, with only the pass ID selected',
+        '北岭观星夜门票和二维码识别结果并排显示，右侧只选中了入场码'
+      ),
+    },
+  },
+  {
     id: 'ai',
     icon: 'scan',
     title: t('Offline OCR', '离线 OCR'),
     text: t(
-      'Copy text from screenshots of error messages or scanned pages. The screenshot stays on your device.',
-      '提取并复制截图里的文字，例如错误提示或扫描件中的段落。截图无需上传。'
+      'Copy the meeting time and location from a screenshot of your notes. The text is recognized on your device.',
+      '从截图里提取集合时间和地点，选中需要的文字就能复制。整个识别过程在本机完成。'
     ),
+    example: {
+      image: chinese ? macOcrZh : macOcrEn,
+      platform: 'macOS',
+      alt: t(
+        'Offline OCR displays the meeting point, time and packing list next to the field notes',
+        '离线 OCR 在现场记录旁列出识别出的集合地点、时间和随身物品'
+      ),
+    },
   },
   {
     id: 'capture',
     icon: 'screenshot',
     title: t('Screenshot and annotation', '截图与标注'),
     text: t(
-      'Capture a region or window, then point out details with arrows, number steps, or blur sensitive information.',
-      '截取区域或窗口，用箭头指出重点，用编号标明步骤，或模糊敏感信息。'
+      'Show someone where to find their Ubuntu version. Capture the settings window, number the steps and add an arrow.',
+      '截取 Ubuntu 设置窗口，用序号标明操作步骤，再用箭头指出系统版本号。'
     ),
+    example: {
+      image: chinese ? linuxZh : linuxEn,
+      platform: 'Linux',
+      alt: t(
+        'An arrow and two step markers point out the Ubuntu version on the About screen',
+        '在 Ubuntu「关于」页面用序号和箭头标出系统版本的位置'
+      ),
+    },
   },
   {
     id: 'pin',
     icon: 'pin',
     title: t('Pin to Desktop', '贴图'),
     text: t(
-      'Keep a screenshot above other windows while comparing designs or checking a reference.',
-      '让截图浮在其他窗口上方，方便对照设计稿或资料。'
+      'Pin a palette beside your materials list. Choose “Toggle thumbnail” in the Double-click menu to shrink and restore it.',
+      '把色板贴在材料清单旁，方便对照。将「双击」设为「切换缩略图」，就能双击缩小或还原贴图。'
     ),
+    example: {
+      image: chinese ? pinZh : pinEn,
+      platform: 'macOS',
+      alt: t(
+        'A pinned spring palette floats above the paper and ink list on the macOS desktop',
+        'macOS 桌面上，春季色板贴图悬浮在纸张和油墨清单旁'
+      ),
+    },
   },
   {
     id: 'long',
@@ -148,6 +197,14 @@ const features = [
       'Scroll through a page or document and stitch the sections into one image.',
       '滚动截取超过一屏的网页或文档，拼成一张图。'
     ),
+    example: {
+      image: chinese ? scrollingZh : scrollingEn,
+      platform: 'Windows',
+      alt: t(
+        'The completed scrolling capture of the North Ridge Trail Journal with a thumbnail of the entire route on the right',
+        '北岭环线路线笔记的长截图结果，右侧缩略图显示整篇笔记'
+      ),
+    },
   },
   {
     id: 'local-ai',
@@ -188,7 +245,7 @@ const features = [
 ];
 ---
 
-<section class="snip-hero" aria-labelledby="snip-title">
+<section class="snip-hero snip-hero--gallery" aria-labelledby="snip-title">
   <div class="v3-wrap snip-hero-layout">
     <div class="snip-hero-copy">
       <p class="snip-category">{copy.category}</p>
@@ -208,35 +265,46 @@ const features = [
         <a
           class="v3-btn v3-btn-sub"
           href={mac}
+          aria-label={copy.macDownload}
+          title={copy.macDownload}
           data-release-asset="mac"
           data-umami-event="Download click"
           data-umami-event-package="macos-dmg"
         >
           <Icon name="tabler:brand-apple" aria-hidden="true" />
-          {copy.macDownload}
+          {t('macOS', 'macOS 版')}
         </a>
         <a
           class="v3-btn v3-btn-sub"
           href={linux}
+          aria-label={copy.linuxDownload}
+          title={copy.linuxDownload}
           data-release-asset="linux"
           data-umami-event="Download click"
           data-umami-event-package="linux-appimage"
         >
           <Icon name="tabler:terminal-2" aria-hidden="true" />
-          {copy.linuxDownload}
+          {t('Linux', 'Linux 版')}
         </a>
       </div>
       <p class="snip-platform">
-        <bdi>Windows 10 / 11</bdi><span class="snip-platform-separator">·</span><bdi>macOS 15.0+</bdi><span class="snip-platform-separator">·</span>
-        {copy.linuxPreview} <bdi class="snip-platform-session">(X11 / Wayland)</bdi>
+        <bdi>Windows 10 / 11</bdi><span class="snip-platform-separator">·</span><bdi>macOS 15.0+</bdi><span
+          class="snip-platform-separator">·</span
+        >
+        <span class="snip-platform-linux"
+          >{copy.linuxPreview} <bdi class="snip-platform-session">(X11 / Wayland)</bdi></span
+        >
       </p>
       <div class="snip-download-resources">
         <QuarkDownloadLink lang={lang} compact />
-        {bilingualCopy && <QqGroup label={t('QQ group · 418103279', 'QQ 交流群：418103279')} compact />}
+        <QqGroup label={t('QQ group · 418103279', 'QQ 交流群：418103279')} compact />
       </div>
       <div class="snip-hero-links">
         <a class="sx-text-link" href={l('/download')}>{copy.allDownloads}</a>
         <a class="sx-text-link" href="#features">{copy.see}</a>
+        <a class="sx-text-link" href="#capture-toolbar">
+          {t('Capture toolbar', '截图工具栏')}
+        </a>
       </div>
     </div>
 
@@ -248,7 +316,7 @@ const features = [
       <fieldset class="snip-demo-picker">
         <legend class="snip-visually-hidden">{copy.previewLabel}</legend>
         {
-          shots.map(({ id, image, label, alt }, index) => {
+          shots.map(({ id, image, label, alt, tab }, index) => {
             const picture = pictures[index];
             const active = index === 0;
             return (
@@ -260,7 +328,9 @@ const features = [
                   id={`snip-preview-${id}`}
                   checked={active}
                 />
-                <label for={`snip-preview-${id}`}>{label}</label>
+                <label for={`snip-preview-${id}`} title={tab ? label : undefined}>
+                  {tab ?? label}
+                </label>
                 <figure class="snip-demo-frame">
                   <a href={image.src} target="_blank" rel="noopener" aria-label={`${copy.full} · ${label}`}>
                     <img
@@ -276,7 +346,10 @@ const features = [
                       fetchpriority={active ? 'high' : 'low'}
                       decoding="async"
                     />
-                    <span aria-hidden="true">{copy.full}</span>
+                    <span aria-hidden="true">
+                      <Icon name="tabler:maximize" />
+                      {copy.full}
+                    </span>
                   </a>
                 </figure>
               </>
@@ -320,27 +393,27 @@ const features = [
 
 <section class="v3-wrap snip-features" id="features" aria-labelledby="snip-features-title">
   <h2 class="v3-h2" id="snip-features-title">{copy.featureTitle}</h2>
-  <div class="snip-feature-grid" id="feature-modes">
+  <div class="snip-feature-grid with-screenshots" id="feature-modes">
     {
-      features.map(({ id, icon, title, text }) => (
-        <article id={`feature-${id}`}>
-          <span class="snip-feature-icon">
-            <Icon name={`tabler:${icon}`} aria-hidden="true" />
-          </span>
-          <h3>{title}</h3>
-          <p>{text}</p>
-          {bilingualCopy && id === 'long' && (
-            <a class="sx-text-link" href={(chinese ? scrollingZh : scrollingEn).src} target="_blank" rel="noopener">
-              {t('View the completed capture', '查看长截图结果')}
-            </a>
-          )}
-        </article>
-      ))
+      features.map(({ id, icon, title, text, example }) =>
+        example ? (
+          <FeatureScreenshot {id} {icon} {title} {text} {...example} lang={lang} />
+        ) : (
+          <article id={`feature-${id}`}>
+            <span class="snip-feature-icon">
+              <Icon name={`tabler:${icon}`} aria-hidden="true" />
+            </span>
+            <h3>{title}</h3>
+            <p>{text}</p>
+          </article>
+        )
+      )
     }
   </div>
 </section>
 
-<CaptureToolbarShowcase lang={lang} screenshotUrl={bilingualCopy ? toolbarDetail.src : undefined} />
+<CaptureToolbarShowcase lang={lang} />
+<ScreenshotViewer lang={lang} />
 
 <section class="v3-wrap snip-end" id="download" aria-labelledby="snip-end-title">
   <div class="snip-end-panel">
@@ -356,7 +429,6 @@ const features = [
   <div class="snip-help-links">
     <a class="sx-text-link" href={l('/faq')}>{copy.help}</a>
     <a class="sx-text-link" href={l('/changelog')}>{copy.changelog}</a>
-    {!bilingualCopy && <QqGroup label={t('QQ group · 418103279', 'QQ交流群：418103279')} />}
   </div>
 </section>
 
