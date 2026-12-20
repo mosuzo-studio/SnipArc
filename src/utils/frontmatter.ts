@@ -53,13 +53,18 @@ export const releaseDatesRehypePlugin: RehypePlugin = () => {
       const first = heading.children[0];
       if (first?.type !== 'text') return heading;
       const version = first.value.match(/^v\d+\.\d+\.\d+\b/)?.[0];
-      const publishedAt = version && releaseDates[version];
+      if (!version) return heading;
+      const publishedAt = releaseDates[version];
       if (!publishedAt) return heading;
 
       return {
         type: 'element',
         tagName: 'div',
-        properties: { className: ['release-heading'] },
+        properties: {
+          className: ['release-heading'],
+          // Keep short links like #v842 when a milestone is added to a release title.
+          id: first.value.startsWith(version + ' — ') ? version.replaceAll('.', '') : undefined,
+        },
         children: [
           heading,
           {

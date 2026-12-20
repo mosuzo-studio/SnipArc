@@ -6,6 +6,17 @@ showReleaseDates: true
 
 可用安装包请参见[下载页面](/zh-cn/download)。
 
+## v8.4.6
+
+- 截图、贴图和内置图片编辑器共用「更多箭头」面板。从预设打开时默认使用锥形弧线，分别调整起点、杆身和终点后，再次打开会保留当前组合。
+- 画好箭头后将截图贴到桌面，按**空格键**就能继续编辑。修改或删除箭头后，贴图上不再留下残影。
+- 修复点击贴图样式面板后撤销、重做快捷键失效的问题。使用箭头工具时，撤销再重做刚画的箭头，可以直接继续编辑。
+- **远程桌面** 在 Windows、macOS 和 Linux（X11）下截图或标注时，检测到系统指针完全透明后会自动显示软件光标。复制、保存或贴图时，软件光标都不会出现在图片里。
+- **macOS** 可在「选区外观」中开启「截图时使用软件光标」。安装包新增橙色箭头，指引你将 SnipArc 拖到「应用程序」。
+- **Linux** X11 和 Wayland 均可手动开启软件光标。在 Wayland 多显示器选区预览中，点击「编辑或保存…」即可用内置图片编辑器打开选区。
+
+[下载 v8.4.6](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.6)
+
 ## v8.4.5
 
 - 截图和贴图支持离线二维码识别，可识别二维码和条形码、复制结果并查看本次会话的扫码历史。
@@ -15,8 +26,6 @@ showReleaseDates: true
 - **macOS** 自定义截图支持尺寸、位置、延时和预设。原图预览适配 Retina 截图，可从复制通知打开图片继续编辑。
 - **Linux** 控制窗口提供自定义截图和扫码历史。Wayland 支持预设截图选区和复制后通知。
 
-[Windows](/zh-cn/download#windows-download) · [macOS](/zh-cn/download#macos) · [Linux x86_64](/zh-cn/download#linux) · [GitHub 发布说明](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5)
-
 ## v8.4.4
 
 - **文字标注支持 LaTeX 公式。** 可插入行内或独立公式并实时预览。公式编辑器支持搜索模板、LaTeX 补全和本地历史记录。公式可以再次编辑，导出的截图也会保留排版效果。
@@ -25,8 +34,6 @@ showReleaseDates: true
 - **Windows** 修复 WASD 移动光标与标注工具快捷键的冲突，使用 Alt+数字切换工具。切换显示器或缩放比例后，截图放大镜会保持正确尺寸。需要时可从托盘菜单打开快速上手。
 - **macOS** 修复首次截图和编辑贴图时的工具栏偏移。保存时先隐藏截图工具栏，再打开保存对话框，并修复画面闪黑。改善 LaTeX 公式描边，修复标注与导出 PNG 中的英文显示、拼音组合文字和候选窗定位。取消首次启动的引导弹窗。
 - **Linux 体验版** 移除 Wayland 下贴图编辑工具栏多余的底板。快速上手也会说明，贴图将在独立窗口中打开。
-
-[Windows](/zh-cn/download#windows-download) · [macOS](/zh-cn/download#macos) · [Linux x86_64](/zh-cn/download#linux) · [GitHub 发布说明](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4)
 
 ## v8.4.3
 
@@ -38,7 +45,7 @@ showReleaseDates: true
 
 [下载 SnipArc](/zh-cn/download) · [GitHub 发布说明](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.3)
 
-## v8.4.2
+## v8.4.2 — SnipArc 首次支持 Linux
 
 - **各平台**新增箭头样式的实时预览，可选直线、弧线或渐细线身，两端样式可分别设置。
 - **Windows** 修复二级工具栏布局和文字样式保存，输入法候选窗会跟随文字光标。修复副屏放大镜定位和旧版备份中的贴图恢复，备份失败时保留上一份完整备份。

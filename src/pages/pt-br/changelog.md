@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Ver a página de downloads](/pt-br/download)
 
+## v8.4.6
+
+- **More arrows** agora oferece os mesmos controles nas capturas, nas imagens fixadas e no editor de imagens integrado. Ao abrir o painel a partir de um estilo predefinido, você começa com um arco afilado. Ao reabrir o painel, os ajustes de início, haste e fim são mantidos.
+- Depois de desenhar uma seta, fixe a captura na área de trabalho e pressione a **barra de espaço** para continuar a edição. Alterar ou apagar a seta não deixa mais vestígios do traço anterior.
+- Os atalhos de **Desfazer** e **Refazer** continuam funcionando após um clique no painel de estilo da imagem fixada. Com a ferramenta de seta ativa, você pode editar a seta assim que a recupera com Refazer.
+- **Área de trabalho remota.** No Windows, no macOS e no Linux (X11), o SnipArc exibe um cursor de software quando o ponteiro fica totalmente transparente durante a captura ou a anotação. Esse cursor não aparece na imagem final.
+- **macOS** Você pode ativar **Use a software cursor while snipping** nos ajustes de aparência da seleção. No DMG, uma seta laranja indica como arrastar o SnipArc para a pasta Aplicativos.
+- **Linux** É possível ativar o cursor de software manualmente no X11 e no Wayland. Na prévia de vários monitores do Wayland, escolha **Edit or save…** para abrir a seleção no editor de imagens integrado.
+
+[Baixar a versão 8.4.6](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.6)
+
 ## v8.4.5
 
 - Leia códigos QR e de barras sem internet em capturas e imagens fixadas. Copie os resultados e consulte o histórico da sessão atual.

@@ -64,36 +64,57 @@ for (const locale of locales) {
     pages++;
   }
   const changelog = read(prefix + 'changelog');
-  const release845 = changelog.split('<h2 id="v845">')[1]?.split('<h2')[0];
-  assert(release845, prefix + ': v8.4.5 changelog section');
-  for (const id of ['windows-download', 'macos', 'linux']) {
-    assert(release845.includes(`href="/${prefix}download#${id}"`), prefix + ': v8.4.5 download for ' + id);
+  const releaseSection = (version) => {
+    const id = version.replaceAll('.', '');
+    return changelog.split(`<h2 id="${id}">${version}</h2>`)[1]?.split('<h2')[0];
+  };
+  const release846 = releaseSection('v8.4.6');
+  assert(release846?.includes('>2026-12-20</time>'), locale + ': v8.4.6 release date');
+  assert(
+    release846.includes('href="https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.6"'),
+    locale + ': v8.4.6 download'
+  );
+  assert.equal((release846.match(/<a\b/g) || []).length, 1, locale + ': one v8.4.6 download link');
+  assert(!release846.includes('**'), locale + ': v8.4.6 emphasis rendered');
+  for (const platform of ['Windows', 'macOS', 'Linux', 'X11', 'Wayland']) {
+    assert(release846.includes(platform), locale + ': v8.4.6 coverage of ' + platform);
   }
+  for (const version of ['v8.4.5', 'v8.4.4']) {
+    const section = releaseSection(version);
+    assert(section, locale + ': changelog section for ' + version);
+    const showDownloadRow = locale !== 'zh-cn';
+    for (const id of ['windows-download', 'macos', 'linux']) {
+      assert.equal(
+        section.includes(`href="/${prefix}download#${id}"`),
+        showDownloadRow,
+        locale + ': ' + version + ' ' + id
+      );
+    }
+    assert.equal(
+      section.includes('https://github.com/mosuzo-studio/SnipArc/releases/tag/' + version),
+      showDownloadRow,
+      locale + ': release link for ' + version
+    );
+  }
+  const release845 = releaseSection('v8.4.5');
   for (const issue of [3, 4]) {
     assert(
       release845.includes(`https://github.com/mosuzo-studio/SnipArc/issues/${issue}`),
       prefix + ': v8.4.5 issue ' + issue
     );
   }
-  assert(
-    release845.includes('https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.5'),
-    prefix + ': v8.4.5 release'
-  );
-  const release844 = changelog.split('<h2 id="v844">')[1]?.split('<h2')[0];
-  assert(release844, prefix + ': v8.4.4 changelog section');
-  for (const id of ['windows-download', 'macos', 'linux']) {
-    assert(release844.includes(`href="/${prefix}download#${id}"`), prefix + ': v8.4.4 download for ' + id);
-  }
-  assert(
-    release844.includes('https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.4'),
-    prefix + ': v8.4.4 release link'
-  );
-  const latest = changelog.split('<h2 id="v843">')[1]?.split('<h2')[0];
-  assert.equal(Boolean(latest), hasBilingualReleaseNotes, prefix + ': v8.4.3 changelog scope');
-  if (latest) {
-    assert(latest.includes('https://github.com/mosuzo-studio/SnipArc/issues/2'), prefix + ': v8.4.3 Issue #2 link');
+  if (locale === 'zh-cn') {
     assert(
-      latest.includes('https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.3'),
+      /v8\.4\.2 — SnipArc 首次支持 Linux<\/h2><time[^>]*>2026-12-05<\/time>/.test(changelog),
+      'Linux milestone and date'
+    );
+  }
+  const release843 = releaseSection('v8.4.3');
+  assert.equal(Boolean(release843), hasBilingualReleaseNotes, prefix + ': v8.4.3 changelog scope');
+  if (release843) {
+    assert(release843.includes('https://github.com/mosuzo-studio/SnipArc/issues/2'), prefix + ': v8.4.3 Issue #2 link');
+    assert(
+      release843.includes('https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.3'),
       prefix + ': v8.4.3 release link'
     );
   }

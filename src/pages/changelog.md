@@ -6,6 +6,17 @@ showReleaseDates: true
 
 Check the [download page](/download) for available packages.
 
+## v8.4.6
+
+- **More arrows** now offers the same controls in screenshots, pinned images, and the built-in image editor. Open it from a preset to start with a tapered arc. The panel remembers your custom start, shaft, and end.
+- Pin an annotated screenshot and press **Space** to keep editing. Changing or deleting an arrow no longer leaves a trace of the original.
+- **Undo and Redo** shortcuts now work after you click the style panel on a pinned image. With the arrow tool active, you can keep editing a newly drawn arrow after undoing and redoing it.
+- **Remote desktops.** On Windows, macOS, and Linux (X11), SnipArc shows a software cursor if it detects a fully transparent pointer during capture or annotation. The software cursor never appears in the resulting image.
+- **macOS** You can enable **Use a software cursor while snipping** in Selection appearance. An orange arrow in the DMG guides you as you drag SnipArc to Applications.
+- **Linux** You can enable the software cursor manually on X11 and Wayland. In the Wayland multi-monitor preview, choose **Edit or save…** to open the selected region in the built-in image editor.
+
+[Download v8.4.6](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.6)
+
 ## v8.4.5
 
 - Scan QR codes and barcodes offline from screenshots and pinned images. Copy decoded text and revisit scans from the current session.

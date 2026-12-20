@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Ver la página de descargas](/es/download)
 
+## v8.4.6
+
+- **More arrows** ofrece los mismos controles en capturas, imágenes fijadas y el editor de imágenes integrado. Al abrir el panel desde un estilo predefinido, se selecciona un arco cónico. El panel conserva los ajustes de inicio, trazo y final al volver a abrirlo.
+- Fija la captura al escritorio después de dibujar una flecha y pulsa la **barra espaciadora** para seguir editándola. Al modificar o borrar la flecha, ya no quedan rastros del trazo anterior.
+- Los atajos de **Deshacer** y **Rehacer** siguen funcionando después de hacer clic en el panel de estilo de una imagen fijada. Con la herramienta de flecha activa, puedes editar la flecha en cuanto la recuperas con Rehacer.
+- **Escritorio remoto.** En Windows, macOS y Linux (X11), si el puntero se vuelve totalmente transparente al capturar o anotar, SnipArc muestra automáticamente un cursor de software. Este cursor no aparece en la imagen final.
+- **macOS** Puedes activar **Use a software cursor while snipping** en los ajustes de apariencia de la selección. Una flecha naranja en el DMG indica dónde arrastrar SnipArc para instalarlo en Aplicaciones.
+- **Linux** Puedes activar el cursor de software manualmente en X11 y Wayland. En la vista previa de varios monitores de Wayland, elige **Edit or save…** para abrir la selección en el editor de imágenes integrado.
+
+[Descargar la versión 8.4.6](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.6)
+
 ## v8.4.5
 
 - Escanea sin conexión códigos QR y de barras en capturas e imágenes fijadas. Copia los resultados y consulta los escaneos de la sesión actual.

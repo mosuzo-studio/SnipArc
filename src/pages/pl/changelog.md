@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Przejdź do pobierania](/pl/download)
 
+## v8.4.6
+
+- **More arrows** udostępnia te same ustawienia na zrzutach ekranu, przypiętych obrazach i we wbudowanym edytorze obrazów. Po otwarciu panelu z gotowego stylu widoczny jest zwężany łuk. Po ponownym otwarciu panel zachowuje wybrany początek, trzon i koniec strzałki.
+- Po narysowaniu strzałki przypnij zrzut do pulpitu i naciśnij **spację**, aby kontynuować edycję. Zmiana lub usunięcie strzałki nie pozostawia już śladów jej poprzedniego kształtu.
+- Skróty **Cofnij** i **Ponów** działają również po kliknięciu panelu stylu przypiętego obrazu. Gdy narzędzie strzałki jest aktywne, po użyciu polecenia Ponów można od razu edytować przywróconą strzałkę.
+- **Pulpit zdalny.** Jeśli podczas robienia zrzutu lub dodawania adnotacji wskaźnik stanie się całkowicie przezroczysty, SnipArc automatycznie wyświetli kursor programowy w systemach Windows, macOS i Linux (X11). Kursor ten nie jest widoczny na gotowym obrazie.
+- **macOS** W ustawieniach wyglądu zaznaczenia można włączyć opcję **Use a software cursor while snipping**. Pomarańczowa strzałka w oknie obrazu DMG pokazuje, gdzie przeciągnąć SnipArc, aby zainstalować go w folderze Aplikacje.
+- **Linux** Kursor programowy można włączyć ręcznie w X11 i Waylandzie. W podglądzie wielu monitorów w Waylandzie wybierz **Edit or save…**, aby otworzyć zaznaczony obszar we wbudowanym edytorze obrazów.
+
+[Pobierz wersję 8.4.6](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.6)
+
 ## v8.4.5
 
 - Skanuj kody QR i kody kreskowe offline ze zrzutów i przypiętych obrazów. Kopiuj wyniki i przeglądaj skany z bieżącej sesji.

@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Downloads ansehen](/de/download)
 
+## v8.4.6
+
+- **More arrows** bietet für Screenshots, angeheftete Bilder und den integrierten Bildeditor dieselben Einstellungen. Beim Wechsel von einer Vorlage ist ein keilförmiger Bogen voreingestellt. Die eigene Kombination aus Anfang, Schaft und Ende bleibt beim erneuten Öffnen erhalten.
+- Nach dem Anheften eines Screenshots lässt sich der eingezeichnete Pfeil mit der **Leertaste** weiterbearbeiten. Beim Ändern oder Löschen bleiben keine Reste des alten Pfeils zurück.
+- Die Tastenkürzel für **Rückgängig** und **Wiederholen** funktionieren auch nach einem Klick in die Stilpalette eines angehefteten Bildes. Ist das Pfeilwerkzeug aktiv, lässt sich ein mit „Wiederholen“ wiederhergestellter Pfeil sofort bearbeiten.
+- **Remotedesktop.** Wenn der Mauszeiger beim Aufnehmen oder Kommentieren vollständig transparent wird, blendet SnipArc unter Windows, macOS und Linux (X11) automatisch einen Softwarezeiger ein. Er erscheint nicht im fertigen Bild.
+- **macOS** In den Einstellungen für das Aussehen der Auswahl lässt sich **Use a software cursor while snipping** aktivieren. Ein orangefarbener Pfeil im DMG zeigt, wie Sie SnipArc zur Installation in den Ordner „Programme“ ziehen.
+- **Linux** Unter X11 und Wayland lässt sich der Softwarezeiger manuell aktivieren. In der Mehrbildschirmvorschau unter Wayland öffnet **Edit or save…** den ausgewählten Bereich im integrierten Bildeditor.
+
+[v8.4.6 herunterladen](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.6)
+
 ## v8.4.5
 
 - QR-Codes und Barcodes lassen sich offline aus Screenshots und angehefteten Bildern lesen. Ergebnisse können kopiert und in der Sitzungsverlaufsliste erneut geöffnet werden.

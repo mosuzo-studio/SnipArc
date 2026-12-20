@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Bekijk de downloads](/nl/download)
 
+## v8.4.6
+
+- **More arrows** biedt nu dezelfde opties voor schermafbeeldingen, vastgemaakte afbeeldingen en de ingebouwde afbeeldingseditor. Open het paneel vanuit een voorinstelling om met een tapse boog te beginnen. Bij het opnieuw openen blijven je keuzes voor begin, schacht en einde behouden.
+- Maak de schermafbeelding na het tekenen van een pijl vast op het bureaublad en druk op de **spatiebalk** om verder te bewerken. Bij het wijzigen of verwijderen van de pijl blijven er geen sporen meer achter.
+- De sneltoetsen voor **Ongedaan maken** en **Opnieuw** werken ook nadat je in het stijlpaneel van een vastgemaakte afbeelding hebt geklikt. Als het pijlgereedschap actief is, kun je een met Opnieuw herstelde pijl meteen bewerken.
+- **Extern bureaublad.** In Windows, macOS en Linux (X11) toont SnipArc automatisch een softwarecursor als de aanwijzer tijdens het maken of annoteren van een schermafbeelding volledig doorzichtig wordt. Deze cursor verschijnt niet op de uiteindelijke afbeelding.
+- **macOS** Je kunt **Use a software cursor while snipping** inschakelen bij de weergave-instellingen voor de selectie. Een oranje pijl in het DMG-bestand laat zien hoe je SnipArc naar de map Apps sleept.
+- **Linux** In X11 en Wayland kun je de softwarecursor handmatig inschakelen. Kies **Edit or save…** in het Wayland-voorbeeld met meerdere schermen om de selectie in de ingebouwde afbeeldingseditor te openen.
+
+[v8.4.6 downloaden](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.6)
+
 ## v8.4.5
 
 - Scan offline QR-codes en barcodes in schermafbeeldingen en vastgemaakte afbeeldingen. Kopieer resultaten en bekijk scans uit de huidige sessie.

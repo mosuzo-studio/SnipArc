@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Voir les téléchargements](/fr/download)
 
+## v8.4.6
+
+- **More arrows** propose les mêmes réglages pour les captures, les images épinglées et l’éditeur d’images intégré. Depuis un préréglage, le panneau s’ouvre sur un arc effilé. Il conserve ensuite votre combinaison de départ, de corps et d’arrivée.
+- Épinglez une capture après avoir tracé une flèche, puis appuyez sur **Espace** pour poursuivre la retouche. Modifier ou supprimer la flèche ne laisse plus de trace de l’ancien tracé.
+- Les raccourcis **Annuler** et **Rétablir** fonctionnent même après un clic dans le panneau de style d’une image épinglée. Si l’outil Flèche est actif, vous pouvez modifier une flèche dès que vous la rétablissez.
+- **Bureau à distance.** Sous Windows, macOS et Linux (X11), SnipArc affiche automatiquement un curseur logiciel si le pointeur devient entièrement transparent pendant la capture ou l’annotation. Ce curseur n’apparaît pas dans l’image finale.
+- **macOS** Vous pouvez activer **Use a software cursor while snipping** dans les réglages d’apparence de la sélection. Dans le DMG, une flèche orange vous guide pour glisser SnipArc dans le dossier Applications.
+- **Linux** Le curseur logiciel peut être activé manuellement sous X11 et Wayland. Dans l’aperçu de plusieurs écrans sous Wayland, choisissez **Edit or save…** pour ouvrir la sélection dans l’éditeur d’images intégré.
+
+[Télécharger la version 8.4.6](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.6)
+
 ## v8.4.5
 
 - Scannez hors ligne les codes QR et les codes-barres dans les captures et les images épinglées. Copiez le résultat et retrouvez les scans de la session en cours.

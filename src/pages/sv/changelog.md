@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Visa nedladdningar](/sv/download)
 
+## v8.4.6
+
+- **More arrows** ger nu samma inställningar för skärmbilder, fästa bilder och den inbyggda bildredigeraren. Öppnar du panelen från ett förval börjar du med en avsmalnande båge. Dina val för start, skaft och slut finns kvar när du öppnar panelen igen.
+- Rita en pil, fäst skärmbilden på skrivbordet och tryck på **mellanslag** för att fortsätta redigera. När du ändrar eller tar bort pilen lämnar den inte längre några spår.
+- Kortkommandona för **Ångra** och **Gör om** fungerar även efter att du har klickat i stilpanelen för en fäst bild. Med pilverktyget aktivt kan du redigera en pil direkt efter att du har återställt den med Gör om.
+- **Fjärrskrivbord.** I Windows, macOS och Linux (X11) visar SnipArc automatiskt en programvarumarkör om muspekaren blir helt genomskinlig när du tar en skärmbild eller lägger till anteckningar. Markören syns inte i den färdiga bilden.
+- **macOS** Du kan aktivera **Use a software cursor while snipping** i inställningarna för markeringens utseende. En orange pil i DMG-fönstret visar hur du drar SnipArc till mappen Program.
+- **Linux** Du kan aktivera programvarumarkören manuellt i X11 och Wayland. Välj **Edit or save…** i förhandsvisningen av flera skärmar i Wayland för att öppna det markerade området i den inbyggda bildredigeraren.
+
+[Hämta version 8.4.6](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.6)
+
 ## v8.4.5
 
 - Skanna QR-koder och streckkoder offline från skärmbilder och fästa bilder. Kopiera resultat och se skanningar från den aktuella sessionen.

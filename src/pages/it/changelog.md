@@ -6,6 +6,17 @@ showReleaseDates: true
 
 [Vai ai download](/it/download)
 
+## v8.4.6
+
+- **More arrows** offre gli stessi controlli nelle catture, nelle immagini fissate e nell’editor di immagini integrato. Se apri il pannello da uno stile predefinito, parti da un arco affusolato. Quando lo riapri, ritrovi le tue impostazioni per inizio, asta e fine.
+- Dopo aver disegnato una freccia, fissa la cattura al desktop e premi la **barra spaziatrice** per continuare a modificarla. Se modifichi o elimini la freccia, non restano più tracce del disegno precedente.
+- Le scorciatoie **Annulla** e **Ripeti** funzionano anche dopo un clic sul pannello dello stile di un’immagine fissata. Con lo strumento freccia attivo, puoi modificare subito la freccia ripristinata con Ripeti.
+- **Desktop remoto.** Su Windows, macOS e Linux (X11), se il puntatore diventa completamente trasparente durante la cattura o l’annotazione, SnipArc mostra automaticamente un cursore software. Il cursore non compare nell’immagine finale.
+- **macOS** Puoi attivare **Use a software cursor while snipping** nelle impostazioni dell’aspetto della selezione. Nel DMG una freccia arancione indica come trascinare SnipArc nella cartella Applicazioni.
+- **Linux** Puoi attivare manualmente il cursore software su X11 e Wayland. Nell’anteprima di più monitor su Wayland, scegli **Edit or save…** per aprire la selezione nell’editor di immagini integrato.
+
+[Scarica la versione 8.4.6](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.6)
+
 ## v8.4.5
 
 - Leggi offline codici QR e codici a barre da schermate e immagini fissate. Copia i risultati e consulta le scansioni della sessione corrente.
