@@ -101,25 +101,23 @@
 
 ![macOS 桌面上，春季色票釘選在紙張和油墨清單旁](src/assets/images/real/macos/desktop.zh-cn.webp)
 
-<table>
-  <tr>
-    <td width="39.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/pinned-image.zh-cn.webp" width="100%" alt="macOS 上釘選的四張色票與旁邊的材料清單" /><br />
-      <strong>釘選</strong><br />
-      <sub>比對油墨</sub>
-    </td>
-    <td width="29.2%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/capture-annotation.zh-cn.webp" width="100%" alt="macOS 上的工作坊邀請函，開場時間和預約按鈕已標紅" /><br />
-      <strong>標註</strong><br />
-      <sub>圈出時間</sub>
-    </td>
-    <td width="31.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/offline-ocr.zh-cn.webp" width="100%" alt="macOS 離線 OCR 從場勘筆記中辨識出集合時間、地點和攜帶物品" /><br />
-      <strong>複製文字</strong><br />
-      <sub>擷取集合時間</sub>
-    </td>
-  </tr>
-</table>
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **分享工作坊邀請函**　框選海報，用編號標出 18:30 的入場時間和「預約席位」按鈕。
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/region.zh-cn.png" width="380" alt="在 Mac 上框選工作坊海報，將網頁導覽列留在選取範圍外" />
+  <img src="src/assets/images/readme/macos/annotation.zh-cn.png" width="380" alt="同一張海報上以紅框和編號標出 18:30 開放入場和預約席位按鈕" />
+</p>
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **準備現場勘查**　用離線 OCR 複製集合時間「週五上午 09:15」，再放大等高線圖，確認標高。
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/offline-ocr.zh-cn.png" width="380" alt="macOS 離線 OCR 從場勘通知中辨識出北門和週五上午 09:15" />
+  <img src="src/assets/images/readme/macos/image-viewer.zh-cn.png" width="380" alt="在 Mac 上放大等高線圖，查看 118.2 和 124.5 兩處標高" />
+</p>
+
+<p align="center">
+  <sub>查看實機細節　<a href="src/assets/images/real/macos/pinned-image.zh-cn.webp">釘選</a> · <a href="src/assets/images/real/macos/capture-annotation.zh-cn.webp">標註</a> · <a href="src/assets/images/real/macos/offline-ocr.zh-cn.webp">離線&nbsp;OCR</a> · <a href="src/assets/images/real/macos/image-viewer.zh-cn.png">圖片編輯器</a></sub>
+</p>
 
 ### Linux
 

@@ -101,25 +101,23 @@
 
 ![macOS のデスクトップで紙とインクのリストの隣に固定された春の色見本](src/assets/images/real/macos/desktop.en.webp)
 
-<table>
-  <tr>
-    <td width="39.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="macOS で材料リストの横に固定した 4 色のサンプル" /><br />
-      <strong>固定</strong><br />
-      <sub>インクを比較</sub>
-    </td>
-    <td width="29.2%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="macOS でワークショップ案内の開始時刻と予約ボタンを赤で示した画面" /><br />
-      <strong>注釈</strong><br />
-      <sub>時刻を強調</sub>
-    </td>
-    <td width="31.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="macOS のオフライン OCR で下見メモから集合場所、時刻、持ち物を抽出した結果" /><br />
-      <strong>文字をコピー</strong><br />
-      <sub>集合時刻を抽出</sub>
-    </td>
-  </tr>
-</table>
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **ワークショップの案内を送る**　ポスターだけを選択し、開場時刻と予約ボタンに番号を付けます。
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/region.en.png" width="380" alt="Mac でページ上部のメニューを除き、ワークショップのポスターだけを選択した画面" />
+  <img src="src/assets/images/readme/macos/annotation.en.png" width="380" alt="同じポスターの開場時刻 18:30 と予約ボタンを赤い枠と番号で示した画面" />
+</p>
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **現地調査の準備をする**　オフライン OCR で金曜日の集合時刻をコピーし、地図を拡大して標高を確認します。
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/offline-ocr.en.png" width="380" alt="macOS のオフライン OCR で現地調査の案内から集合場所の北門と金曜日の 9:15 を読み取った画面" />
+  <img src="src/assets/images/readme/macos/image-viewer.en.png" width="380" alt="Mac で等高線図を拡大し、118.2 と 124.5 の標高を確認している画面" />
+</p>
+
+<p align="center">
+  <sub>拡大して見る　<a href="src/assets/images/real/macos/pinned-image.en.webp">画面に固定</a> · <a href="src/assets/images/real/macos/capture-annotation.en.webp">注釈</a> · <a href="src/assets/images/real/macos/offline-ocr.en.webp">オフライン&nbsp;OCR</a> · <a href="src/assets/images/real/macos/image-viewer.en.png">画像エディター</a></sub>
+</p>
 
 ### Linux
 

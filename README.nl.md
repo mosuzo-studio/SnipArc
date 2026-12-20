@@ -101,25 +101,23 @@
 
 ![Lentepalet naast de lijst met papier en inkt op het bureaublad van macOS](src/assets/images/real/macos/desktop.en.webp)
 
-<table>
-  <tr>
-    <td width="39.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="Vier vastgemaakte kleurstalen naast de materiaallijst op macOS" /><br />
-      <strong>Vastmaken</strong><br />
-      <sub>Vergelijk inkten</sub>
-    </td>
-    <td width="29.2%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="Uitnodiging voor een workshop op macOS met de begintijd en de reserveringsknop in het rood" /><br />
-      <strong>Markeren</strong><br />
-      <sub>Geef de tijd aan</sub>
-    </td>
-    <td width="31.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="Verzamelplaats, tijd en benodigdheden uit veldnotities gehaald met offline OCR op macOS" /><br />
-      <strong>Tekst kopiëren</strong><br />
-      <sub>Tijd van de afspraak</sub>
-    </td>
-  </tr>
-</table>
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Deel een uitnodiging voor een workshop** Selecteer de poster en geef met twee nummers aan hoe laat de deuren opengaan en waar je een plek reserveert.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/region.en.png" width="380" alt="Op de Mac is alleen de poster van de workshop geselecteerd, zonder het menu van de website" />
+  <img src="src/assets/images/readme/macos/annotation.en.png" width="380" alt="Op dezelfde poster staan genummerde rode kaders om de openingstijd van 18.30 uur en de reserveringsknop" />
+</p>
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **Bereid een locatiebezoek voor** Kopieer met offline OCR het tijdstip van de afspraak op vrijdag. Zoom in op de kaart om de hoogtes af te lezen.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/offline-ocr.en.png" width="380" alt="Offline OCR op macOS herkent de noordpoort als verzamelplaats en vrijdag om 09.15 uur als tijdstip" />
+  <img src="src/assets/images/readme/macos/image-viewer.en.png" width="380" alt="Een uitvergrote kaart op de Mac met de waarden 118,2 en 124,5 tussen de hoogtelijnen" />
+</p>
+
+<p align="center">
+  <sub>Bekijk de details <a href="src/assets/images/real/macos/pinned-image.en.webp">Vastmaken</a> · <a href="src/assets/images/real/macos/capture-annotation.en.webp">Markeringen</a> · <a href="src/assets/images/real/macos/offline-ocr.en.webp">Offline&nbsp;OCR</a> · <a href="src/assets/images/real/macos/image-viewer.en.png">Afbeeldingseditor</a></sub>
+</p>
 
 ### Linux
 

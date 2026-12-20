@@ -101,25 +101,23 @@
 
 ![Paleta de primavera fixada ao lado da lista de papéis e tintas na mesa do macOS](src/assets/images/real/macos/desktop.en.webp)
 
-<table>
-  <tr>
-    <td width="39.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="Detalhe de quatro amostras fixadas ao lado da lista de materiais no macOS" /><br />
-      <strong>Fixar</strong><br />
-      <sub>Compare tintas</sub>
-    </td>
-    <td width="29.2%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="Convite de uma oficina no macOS com o horário de início e o botão de reserva destacados em vermelho" /><br />
-      <strong>Anotar</strong><br />
-      <sub>Marque o horário</sub>
-    </td>
-    <td width="31.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="OCR offline no macOS com local, horário e materiais extraídos das anotações de campo" /><br />
-      <strong>Copiar texto</strong><br />
-      <sub>Hora do encontro</sub>
-    </td>
-  </tr>
-</table>
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Compartilhe o convite da oficina** Selecione só o cartaz e use dois marcadores numerados para indicar o horário de entrada e o botão de reserva.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/region.en.png" width="380" alt="Seleção do cartaz da oficina no Mac, sem a barra de navegação do site" />
+  <img src="src/assets/images/readme/macos/annotation.en.png" width="380" alt="O mesmo cartaz com a entrada às 18h30 e o botão de reserva destacados com números e contornos vermelhos" />
+</p>
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **Prepare a visita de campo** Use o OCR offline para copiar o horário do encontro de sexta-feira. Amplie o mapa para conferir as altitudes.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/offline-ocr.en.png" width="380" alt="O OCR offline no macOS identifica o portão norte e o horário do encontro, sexta-feira às 9h15" />
+  <img src="src/assets/images/readme/macos/image-viewer.en.png" width="380" alt="Mapa ampliado no Mac com as cotas 118,2 e 124,5 entre as curvas de nível" />
+</p>
+
+<p align="center">
+  <sub>Ver em detalhe <a href="src/assets/images/real/macos/pinned-image.en.webp">Fixar</a> · <a href="src/assets/images/real/macos/capture-annotation.en.webp">Anotações</a> · <a href="src/assets/images/real/macos/offline-ocr.en.webp">OCR&nbsp;offline</a> · <a href="src/assets/images/real/macos/image-viewer.en.png">Editor&nbsp;de&nbsp;imagens</a></sub>
+</p>
 
 ### Linux
 

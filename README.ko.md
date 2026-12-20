@@ -101,25 +101,23 @@
 
 ![macOS 데스크탑에서 종이와 잉크 목록 옆에 고정한 봄 색상표](src/assets/images/real/macos/desktop.en.webp)
 
-<table>
-  <tr>
-    <td width="39.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="macOS에서 재료 목록 옆에 고정한 네 가지 색상 견본의 확대 화면" /><br />
-      <strong>고정</strong><br />
-      <sub>잉크 비교</sub>
-    </td>
-    <td width="29.2%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="macOS에서 워크숍 초대장의 시작 시간과 예약 버튼을 빨간색으로 표시한 화면" /><br />
-      <strong>주석</strong><br />
-      <sub>시간 표시</sub>
-    </td>
-    <td width="31.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="macOS의 오프라인 OCR로 현장 메모에서 모임 장소와 시간, 준비물을 추출한 결과" /><br />
-      <strong>텍스트 복사</strong><br />
-      <sub>모임 시간</sub>
-    </td>
-  </tr>
-</table>
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **워크숍 초대장 공유하기**　포스터만 선택한 뒤 입장 시간과 예약 버튼에 번호를 매겨 보세요.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/region.en.png" width="380" alt="Mac에서 웹사이트 메뉴를 제외하고 워크숍 포스터만 선택한 화면" />
+  <img src="src/assets/images/readme/macos/annotation.en.png" width="380" alt="같은 포스터에서 오후 6시 30분 입장 안내와 좌석 예약 버튼을 빨간 테두리와 번호로 표시한 모습" />
+</p>
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **현장 답사 준비하기**　오프라인 OCR로 모임 시간인 금요일 오전 9시 15분을 복사하고 지도를 확대해 고도를 확인하세요.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/offline-ocr.en.png" width="380" alt="macOS의 오프라인 OCR로 답사 안내문에서 북문과 금요일 오전 9시 15분을 인식한 화면" />
+  <img src="src/assets/images/readme/macos/image-viewer.en.png" width="380" alt="Mac에서 등고선 지도를 확대한 화면에 고도 118.2와 124.5가 표시된 모습" />
+</p>
+
+<p align="center">
+  <sub>크게 보기　<a href="src/assets/images/real/macos/pinned-image.en.webp">바탕&nbsp;화면에&nbsp;고정</a> · <a href="src/assets/images/real/macos/capture-annotation.en.webp">주석</a> · <a href="src/assets/images/real/macos/offline-ocr.en.webp">오프라인&nbsp;OCR</a> · <a href="src/assets/images/real/macos/image-viewer.en.png">이미지&nbsp;편집기</a></sub>
+</p>
 
 ### Linux
 

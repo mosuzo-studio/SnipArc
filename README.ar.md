@@ -101,25 +101,23 @@
 
 ![لوحة ألوان الربيع مثبّتة بجانب قائمة الورق والحبر على سطح مكتب macOS](src/assets/images/real/macos/desktop.en.webp)
 
-<table dir="rtl">
-  <tr>
-    <td width="39.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="أربع عينات ألوان مثبّتة بجانب قائمة المواد على macOS" /><br />
-      <strong>تثبيت</strong><br />
-      <sub>قارن الأحبار</sub>
-    </td>
-    <td width="29.2%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="دعوة إلى ورشة عمل على macOS مع تحديد وقت البدء وزر الحجز باللون الأحمر" /><br />
-      <strong>تعليق</strong><br />
-      <sub>حدّد الوقت</sub>
-    </td>
-    <td width="31.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="نتيجة استخراج مكان اللقاء وموعده والمستلزمات من الملاحظات الميدانية دون اتصال على macOS" /><br />
-      <strong>نسخ النص</strong><br />
-      <sub>موعد اللقاء</sub>
-    </td>
-  </tr>
-</table>
+<p dir="rtl"><img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> <strong>شارك دعوة إلى ورشة عمل</strong> حدّد الملصق وحده، ثم ضع رقمًا بجوار وقت فتح الأبواب وآخر بجوار زر حجز المقعد.</p>
+
+<p align="center" dir="rtl">
+  <img src="src/assets/images/readme/macos/region.en.png" width="380" alt="تحديد ملصق ورشة العمل على جهاز Mac مع ترك قائمة الموقع خارج اللقطة" />
+  <img src="src/assets/images/readme/macos/annotation.en.png" width="380" alt="إطاران أحمران مرقّمان حول وقت فتح الأبواب عند الساعة 18:30 وزر حجز المقعد على الملصق نفسه" />
+</p>
+
+<p dir="rtl"><img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> <strong>استعدّ للزيارة الميدانية</strong> استخدم ميزة استخراج النص دون اتصال لنسخ موعد اللقاء يوم الجمعة الساعة 09:15، ثم كبّر الخريطة لقراءة الارتفاعات.</p>
+
+<p align="center" dir="rtl">
+  <img src="src/assets/images/readme/macos/offline-ocr.en.png" width="380" alt="استخراج النص دون اتصال على macOS يحدّد موعد اللقاء عند البوابة الشمالية يوم الجمعة الساعة 09:15" />
+  <img src="src/assets/images/readme/macos/image-viewer.en.png" width="380" alt="خريطة مكبّرة على جهاز Mac تظهر فيها قيمتا الارتفاع 118.2 و124.5 بين خطوط الكنتور" />
+</p>
+
+<p align="center" dir="rtl">
+  <sub>عرض التفاصيل <a href="src/assets/images/real/macos/pinned-image.en.webp">التثبيت</a> · <a href="src/assets/images/real/macos/capture-annotation.en.webp">التعليقات</a> · <a href="src/assets/images/real/macos/offline-ocr.en.webp">استخراج&nbsp;النص&nbsp;دون&nbsp;اتصال</a> · <a href="src/assets/images/real/macos/image-viewer.en.png">محرّر&nbsp;الصور</a></sub>
+</p>
 
 ### Linux
 

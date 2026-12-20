@@ -101,25 +101,23 @@
 
 ![Nuancier de printemps épinglé à côté de la liste des papiers et encres sur le bureau de macOS](src/assets/images/real/macos/desktop.en.webp)
 
-<table>
-  <tr>
-    <td width="39.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="Détail des quatre teintes épinglées à côté de la liste de fournitures sur macOS" /><br />
-      <strong>Épingler</strong><br />
-      <sub>Comparer les encres</sub>
-    </td>
-    <td width="29.2%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="Invitation à un atelier sur macOS avec l’heure de début et le bouton de réservation en rouge" /><br />
-      <strong>Annoter</strong><br />
-      <sub>Indiquer l’heure</sub>
-    </td>
-    <td width="31.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="Lieu, heure et matériel extraits des notes de terrain par l’OCR hors ligne sur macOS" /><br />
-      <strong>Copier</strong><br />
-      <sub>Heure du rendez-vous</sub>
-    </td>
-  </tr>
-</table>
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Partager une invitation à un atelier** Sélectionnez l’affiche, puis utilisez deux repères numérotés pour indiquer l’heure d’ouverture et le bouton de réservation.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/region.en.png" width="380" alt="Sur Mac, la sélection englobe uniquement l’affiche de l’atelier et laisse de côté le menu du site" />
+  <img src="src/assets/images/readme/macos/annotation.en.png" width="380" alt="Sur la même affiche, deux cadres rouges numérotés indiquent l’ouverture des portes à 18 h 30 et le bouton de réservation" />
+</p>
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **Préparer une visite sur le terrain** Utilisez l’OCR hors ligne pour copier l’heure du rendez-vous de vendredi. Agrandissez la carte pour lire les altitudes.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/offline-ocr.en.png" width="380" alt="Sous macOS, l’OCR hors ligne repère le rendez-vous à la porte nord, vendredi à 9 h 15" />
+  <img src="src/assets/images/readme/macos/image-viewer.en.png" width="380" alt="Carte agrandie sur Mac avec les cotes 118,2 et 124,5 entre les courbes de niveau" />
+</p>
+
+<p align="center">
+  <sub>Vues en détail <a href="src/assets/images/real/macos/pinned-image.en.webp">Épinglage</a> · <a href="src/assets/images/real/macos/capture-annotation.en.webp">Annotations</a> · <a href="src/assets/images/real/macos/offline-ocr.en.webp">OCR&nbsp;hors&nbsp;ligne</a> · <a href="src/assets/images/real/macos/image-viewer.en.png">Éditeur&nbsp;d’images</a></sub>
+</p>
 
 ### Linux
 

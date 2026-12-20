@@ -101,25 +101,23 @@
 
 ![Paleta de primavera fijada junto a la lista de papeles y tintas en el escritorio de macOS](src/assets/images/real/macos/desktop.en.webp)
 
-<table>
-  <tr>
-    <td width="39.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="Detalle de cuatro muestras fijadas junto a la lista de materiales en macOS" /><br />
-      <strong>Fijar</strong><br />
-      <sub>Compara tintas</sub>
-    </td>
-    <td width="29.2%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="Invitación a un taller en macOS con la hora de inicio y el botón de reserva marcados en rojo" /><br />
-      <strong>Anotar</strong><br />
-      <sub>Marca la hora</sub>
-    </td>
-    <td width="31.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="OCR sin conexión en macOS con el lugar de encuentro, la hora y los materiales de unas notas de campo" /><br />
-      <strong>Copiar texto</strong><br />
-      <sub>Hora de la cita</sub>
-    </td>
-  </tr>
-</table>
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Comparte la invitación al taller** Selecciona el cartel y marca con dos números la hora de entrada y el botón para reservar plaza.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/region.en.png" width="380" alt="Selección del cartel del taller en un Mac, sin la barra de navegación del sitio" />
+  <img src="src/assets/images/readme/macos/annotation.en.png" width="380" alt="El mismo cartel con la hora de entrada, las 18:30, y el botón de reserva destacados con recuadros rojos y números" />
+</p>
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **Prepara la visita de campo** Usa el OCR sin conexión para copiar la hora de la cita del viernes. Amplía el mapa para consultar las cotas.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/offline-ocr.en.png" width="380" alt="El OCR sin conexión de macOS identifica la puerta norte como punto de encuentro y el viernes a las 09:15 como hora de la cita" />
+  <img src="src/assets/images/readme/macos/image-viewer.en.png" width="380" alt="Mapa ampliado en un Mac con las cotas 118,2 y 124,5 entre las curvas de nivel" />
+</p>
+
+<p align="center">
+  <sub>Ver de cerca <a href="src/assets/images/real/macos/pinned-image.en.webp">Fijar</a> · <a href="src/assets/images/real/macos/capture-annotation.en.webp">Anotaciones</a> · <a href="src/assets/images/real/macos/offline-ocr.en.webp">OCR&nbsp;sin&nbsp;conexión</a> · <a href="src/assets/images/real/macos/image-viewer.en.png">Editor&nbsp;de&nbsp;imágenes</a></sub>
+</p>
 
 ### Linux
 

@@ -101,25 +101,23 @@
 
 ![Палитра весенней коллекции рядом со списком бумаги и чернил на рабочем столе macOS](src/assets/images/real/macos/desktop.en.webp)
 
-<table>
-  <tr>
-    <td width="39.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="Четыре образца цвета рядом со списком материалов в macOS крупным планом" /><br />
-      <strong>Закрепить</strong><br />
-      <sub>Сравнить чернила</sub>
-    </td>
-    <td width="29.2%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="Приглашение на мастер-класс в macOS с выделенными красным временем начала и кнопкой бронирования" /><br />
-      <strong>Отметить</strong><br />
-      <sub>Время начала</sub>
-    </td>
-    <td width="31.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="Место и время встречи и список вещей, распознанные в полевых заметках без интернета в macOS" /><br />
-      <strong>Скопировать</strong><br />
-      <sub>Время встречи</sub>
-    </td>
-  </tr>
-</table>
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Поделитесь приглашением на мастер-класс** Выделите афишу и отметьте цифрами время открытия дверей и кнопку бронирования.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/region.en.png" width="380" alt="На Mac выделена только афиша мастер-класса без меню сайта" />
+  <img src="src/assets/images/readme/macos/annotation.en.png" width="380" alt="На той же афише красными рамками с номерами выделены время открытия дверей в 18:30 и кнопка бронирования места" />
+</p>
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **Спланируйте выезд на место** Скопируйте время встречи с помощью офлайн-распознавания текста. Увеличьте карту, чтобы рассмотреть отметки высот.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/offline-ocr.en.png" width="380" alt="На macOS в объявлении распознаны место и время встречи у северных ворот в пятницу в 09:15" />
+  <img src="src/assets/images/readme/macos/image-viewer.en.png" width="380" alt="На увеличенной карте на Mac между горизонталями видны отметки высот 118,2 и 124,5" />
+</p>
+
+<p align="center">
+  <sub>Крупным планом <a href="src/assets/images/real/macos/pinned-image.en.webp">Закрепление</a> · <a href="src/assets/images/real/macos/capture-annotation.en.webp">Пометки</a> · <a href="src/assets/images/real/macos/offline-ocr.en.webp">Распознавание&nbsp;текста</a> · <a href="src/assets/images/real/macos/image-viewer.en.png">Редактор&nbsp;изображений</a></sub>
+</p>
 
 ### Linux
 

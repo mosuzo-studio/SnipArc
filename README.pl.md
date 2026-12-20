@@ -101,25 +101,23 @@
 
 ![Wiosenna paleta przypięta obok listy papierów i tuszów na biurku w macOS](src/assets/images/real/macos/desktop.en.webp)
 
-<table>
-  <tr>
-    <td width="39.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="Cztery próbki kolorów przypięte obok listy materiałów w macOS" /><br />
-      <strong>Przypnij</strong><br />
-      <sub>Porównaj tusze</sub>
-    </td>
-    <td width="29.2%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="Zaproszenie na warsztaty w macOS z godziną rozpoczęcia i przyciskiem rezerwacji zaznaczonymi na czerwono" /><br />
-      <strong>Oznacz</strong><br />
-      <sub>Wskaż godzinę</sub>
-    </td>
-    <td width="31.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="Miejsce i czas zbiórki oraz lista wyposażenia odczytane z notatek terenowych przez OCR offline w macOS" /><br />
-      <strong>Kopiuj tekst</strong><br />
-      <sub>Godzina zbiórki</sub>
-    </td>
-  </tr>
-</table>
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Udostępnij zaproszenie na warsztaty** Zaznacz sam plakat, a następnie oznacz numerami godzinę otwarcia drzwi i przycisk rezerwacji miejsca.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/region.en.png" width="380" alt="Na Macu zaznaczono plakat warsztatów bez paska nawigacji strony" />
+  <img src="src/assets/images/readme/macos/annotation.en.png" width="380" alt="Na tym samym plakacie czerwone ramki z numerami wskazują godzinę otwarcia drzwi (18:30) i przycisk rezerwacji" />
+</p>
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **Zaplanuj wyjazd w teren** Skopiuj z notatki godzinę piątkowej zbiórki za pomocą OCR offline. Powiększ mapę, by odczytać wysokości.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/offline-ocr.en.png" width="380" alt="OCR offline w macOS rozpoznaje miejsce i termin zbiórki przy północnej bramie w piątek o 9:15" />
+  <img src="src/assets/images/readme/macos/image-viewer.en.png" width="380" alt="Na powiększonej mapie na Macu widać wysokości 118,2 i 124,5 między poziomicami" />
+</p>
+
+<p align="center">
+  <sub>Zobacz szczegóły <a href="src/assets/images/real/macos/pinned-image.en.webp">Przypinanie</a> · <a href="src/assets/images/real/macos/capture-annotation.en.webp">Adnotacje</a> · <a href="src/assets/images/real/macos/offline-ocr.en.webp">OCR&nbsp;offline</a> · <a href="src/assets/images/real/macos/image-viewer.en.png">Edytor&nbsp;obrazów</a></sub>
+</p>
 
 ### Linux
 

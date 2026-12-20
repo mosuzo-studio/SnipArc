@@ -97,29 +97,27 @@
 
 ### macOS
 
-<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **为春季系列挑配色**　选纸张、配油墨时，贴图会一直浮在清单旁，切换窗口也能对照。
+<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **为春季系列挑配色**　把色板贴在清单旁，切换窗口也能对照纸张和油墨的颜色。
 
 ![macOS 桌面上的春季色板贴图悬浮在纸张和油墨清单旁](src/assets/images/real/macos/desktop.zh-cn.webp)
 
-<table>
-  <tr>
-    <td width="39.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/pinned-image.zh-cn.webp" width="100%" alt="贴图细节，燕麦、薄荷、松绿和陶橙四色与材料清单并排显示" /><br />
-      <strong>贴图</strong><br />
-      <sub>放大色板看细节</sub>
-    </td>
-    <td width="29.2%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/capture-annotation.zh-cn.webp" width="100%" alt="macOS 上的活动页，用红框和序号标出了入场时间和预约按钮" /><br />
-      <strong>标注</strong><br />
-      <sub>圈出预约入口</sub>
-    </td>
-    <td width="31.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/offline-ocr.zh-cn.webp" width="100%" alt="macOS 离线 OCR 在截图右侧列出现场踏勘的集合地点、时间和随身物品" /><br />
-      <strong>离线 OCR</strong><br />
-      <sub>复制集合时间</sub>
-    </td>
-  </tr>
-</table>
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **把工作坊邀请发给朋友**　框选海报，用序号标出 18:30 的入场时间和「预约席位」按钮。
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/region.zh-cn.png" width="380" alt="在 Mac 上框选工作坊海报，保留活动时间和预约按钮，去掉网页导航" />
+  <img src="src/assets/images/readme/macos/annotation.zh-cn.png" width="380" alt="在同一张海报上，用红框和序号标出 18:30 开放入场和预约席位按钮" />
+</p>
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **准备现场踏勘**　用离线 OCR 复制集合时间「周五上午 09:15」，再放大等高线图，核对标高。
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/offline-ocr.zh-cn.png" width="380" alt="macOS 离线 OCR 从现场踏勘通知中识别出北门和周五上午 09:15" />
+  <img src="src/assets/images/readme/macos/image-viewer.zh-cn.png" width="380" alt="在 Mac 的图片查看与编辑窗口中放大等高线图，查看 118.2 和 124.5 两处标高" />
+</p>
+
+<p align="center">
+  <sub>查看实机细节　<a href="src/assets/images/real/macos/pinned-image.zh-cn.webp">贴图</a> · <a href="src/assets/images/real/macos/capture-annotation.zh-cn.webp">标注</a> · <a href="src/assets/images/real/macos/offline-ocr.zh-cn.webp">离线 OCR</a> · <a href="src/assets/images/real/macos/image-viewer.zh-cn.png">图片查看与编辑</a></sub>
+</p>
 
 ### Linux
 

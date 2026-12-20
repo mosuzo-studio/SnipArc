@@ -101,25 +101,23 @@
 
 ![Auf dem macOS-Schreibtisch angeheftete Frühlingspalette neben der Papier- und Tintenliste](src/assets/images/real/macos/desktop.en.webp)
 
-<table>
-  <tr>
-    <td width="39.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="Vier angeheftete Farbmuster neben der Materialliste unter macOS" /><br />
-      <strong>Anheften</strong><br />
-      <sub>Tinten vergleichen</sub>
-    </td>
-    <td width="29.2%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="Einladung zum Workshop unter macOS mit rot markierter Startzeit und Buchungsschaltfläche" /><br />
-      <strong>Markieren</strong><br />
-      <sub>Zeit zeigen</sub>
-    </td>
-    <td width="31.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="Offline-OCR unter macOS mit Treffpunkt, Uhrzeit und Ausrüstung aus den Notizen zur Exkursion" /><br />
-      <strong>Text kopieren</strong><br />
-      <sub>Treffzeit</sub>
-    </td>
-  </tr>
-</table>
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Eine Workshop-Einladung teilen** Wähle das Plakat aus und markiere die Einlasszeit und die Schaltfläche für die Reservierung.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/region.en.png" width="380" alt="Auf dem Mac ist nur das Workshop-Plakat ausgewählt. Die Navigation der Website liegt außerhalb des Ausschnitts." />
+  <img src="src/assets/images/readme/macos/annotation.en.png" width="380" alt="Auf dem Plakat sind der Einlass um 18:30 Uhr und die Schaltfläche zur Reservierung rot umrahmt und nummeriert." />
+</p>
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **Den Ortstermin vorbereiten** Kopiere die Uhrzeit für Freitag mit der Offline-OCR. Vergrößere dann die Karte, um die Höhenangaben zu lesen.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/offline-ocr.en.png" width="380" alt="Die Offline-OCR unter macOS erkennt das Nordtor als Treffpunkt und Freitag um 09:15 Uhr als Termin." />
+  <img src="src/assets/images/readme/macos/image-viewer.en.png" width="380" alt="Die vergrößerte Karte auf dem Mac zeigt die Werte 118,2 und 124,5 zwischen den Höhenlinien." />
+</p>
+
+<p align="center">
+  <sub>Detailansichten <a href="src/assets/images/real/macos/pinned-image.en.webp">Anheften</a> · <a href="src/assets/images/real/macos/capture-annotation.en.webp">Anmerkungen</a> · <a href="src/assets/images/real/macos/offline-ocr.en.webp">Offline-OCR</a> · <a href="src/assets/images/real/macos/image-viewer.en.png">Bildeditor</a></sub>
+</p>
 
 ### Linux
 

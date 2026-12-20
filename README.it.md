@@ -101,25 +101,23 @@
 
 ![Tavolozza primaverile fissata accanto alla lista di carte e inchiostri sulla scrivania di macOS](src/assets/images/real/macos/desktop.en.webp)
 
-<table>
-  <tr>
-    <td width="39.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="Dettaglio dei quattro campioni fissati accanto all’elenco dei materiali su macOS" /><br />
-      <strong>Fissa</strong><br />
-      <sub>Confronta gli inchiostri</sub>
-    </td>
-    <td width="29.2%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="Invito a un laboratorio su macOS con orario di inizio e pulsante di prenotazione in rosso" /><br />
-      <strong>Annota</strong><br />
-      <sub>Segna l’ora</sub>
-    </td>
-    <td width="31.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="Luogo, orario e materiali estratti dagli appunti del sopralluogo con l’OCR offline su macOS" /><br />
-      <strong>Copia testo</strong><br />
-      <sub>Ora del ritrovo</sub>
-    </td>
-  </tr>
-</table>
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Condividi l’invito a un workshop** Seleziona la locandina e usa due riquadri numerati per indicare l’orario di ingresso e il pulsante di prenotazione.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/region.en.png" width="380" alt="Sul Mac è selezionata solo la locandina del workshop, senza il menu del sito" />
+  <img src="src/assets/images/readme/macos/annotation.en.png" width="380" alt="Nella stessa locandina due riquadri rossi numerati evidenziano l’ingresso alle 18:30 e il pulsante per prenotare un posto" />
+</p>
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **Prepara il sopralluogo** Usa l’OCR offline per copiare l’orario del ritrovo di venerdì. Ingrandisci la mappa per leggere le quote.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/offline-ocr.en.png" width="380" alt="Su macOS l’OCR offline riconosce il punto di ritrovo all’ingresso nord e l’orario di venerdì alle 9:15" />
+  <img src="src/assets/images/readme/macos/image-viewer.en.png" width="380" alt="Mappa ingrandita sul Mac con le quote 118,2 e 124,5 tra le curve di livello" />
+</p>
+
+<p align="center">
+  <sub>Vedi i dettagli <a href="src/assets/images/real/macos/pinned-image.en.webp">Fissa&nbsp;sul&nbsp;desktop</a> · <a href="src/assets/images/real/macos/capture-annotation.en.webp">Annotazioni</a> · <a href="src/assets/images/real/macos/offline-ocr.en.webp">OCR&nbsp;offline</a> · <a href="src/assets/images/real/macos/image-viewer.en.png">Editor&nbsp;di&nbsp;immagini</a></sub>
+</p>
 
 ### Linux
 

@@ -97,29 +97,27 @@
 
 ### macOS
 
-<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **Choose colors for the spring collection** Pin the swatches beside your list to compare paper and ink at a glance.
+<img src="src/assets/images/readme/icons/pin.svg" width="21" align="absmiddle" alt="" /> **Choose a spring palette** Keep the swatches pinned beside your list as you compare paper and ink.
 
 ![A spring palette pinned next to the paper and ink list on the macOS desktop](src/assets/images/real/macos/desktop.en.webp)
 
-<table>
-  <tr>
-    <td width="39.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="Close-up of a pinned palette with four swatches next to the materials list on macOS" /><br />
-      <strong>Pin</strong><br />
-      <sub>Compare inks</sub>
-    </td>
-    <td width="29.2%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="A workshop invitation on macOS with the opening time and the reservation button marked in red" /><br />
-      <strong>Annotate</strong><br />
-      <sub>Mark the time</sub>
-    </td>
-    <td width="31.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="Offline OCR on macOS showing the meeting place, time and supplies beside a screenshot of field notes" /><br />
-      <strong>Copy text</strong><br />
-      <sub>Meeting time</sub>
-    </td>
-  </tr>
-</table>
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Share a workshop invitation** Select the poster and mark when doors open and where to book a seat.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/region.en.png" width="380" alt="Selecting the workshop poster on a Mac, leaving the site navigation outside the screenshot" />
+  <img src="src/assets/images/readme/macos/annotation.en.png" width="380" alt="The same poster with numbered red boxes around the 18:30 opening time and the Reserve a seat button" />
+</p>
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **Plan a site visit** Copy “09:15 on Friday” with Offline OCR, then zoom in on the map to check elevations.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/offline-ocr.en.png" width="380" alt="Offline OCR on macOS picks out North Gate and 09:15 on Friday from a site visit notice" />
+  <img src="src/assets/images/readme/macos/image-viewer.en.png" width="380" alt="A contour map in the Mac image viewer with the elevations 118.2 and 124.5 visible between the fine lines" />
+</p>
+
+<p align="center">
+  <sub>Close-ups  <a href="src/assets/images/real/macos/pinned-image.en.webp">Pin</a> · <a href="src/assets/images/real/macos/capture-annotation.en.webp">Annotations</a> · <a href="src/assets/images/real/macos/offline-ocr.en.webp">Offline&nbsp;OCR</a> · <a href="src/assets/images/real/macos/image-viewer.en.png">Image&nbsp;viewer&nbsp;&amp;&nbsp;editor</a></sub>
+</p>
 
 ### Linux
 

@@ -101,25 +101,23 @@
 
 ![Vårpalett fäst bredvid listan över papper och bläck på skrivbordet i macOS](src/assets/images/real/macos/desktop.en.webp)
 
-<table>
-  <tr>
-    <td width="39.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/pinned-image.en.webp" width="100%" alt="Närbild av fyra färgprover bredvid materiallistan i macOS" /><br />
-      <strong>Fäst</strong><br />
-      <sub>Jämför bläck</sub>
-    </td>
-    <td width="29.2%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/capture-annotation.en.webp" width="100%" alt="Inbjudan till en workshop i macOS med starttid och bokningsknapp markerade i rött" /><br />
-      <strong>Markera</strong><br />
-      <sub>Visa tiden</sub>
-    </td>
-    <td width="31.4%" align="center" valign="top">
-      <img src="src/assets/images/real/macos/offline-ocr.en.webp" width="100%" alt="Mötesplats, tid och utrustning från fältanteckningar med OCR offline i macOS" /><br />
-      <strong>Kopiera text</strong><br />
-      <sub>Mötestid</sub>
-    </td>
-  </tr>
-</table>
+<img src="src/assets/images/readme/icons/capture.svg" width="21" align="absmiddle" alt="" /> **Dela en inbjudan till en workshop** Markera affischen och visa med två numrerade rutor när dörrarna öppnas och var man bokar en plats.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/region.en.png" width="380" alt="På Mac är bara affischen markerad. Webbplatsens meny ligger utanför markeringen." />
+  <img src="src/assets/images/readme/macos/annotation.en.png" width="380" alt="Två numrerade röda rutor på samma affisch markerar insläppet kl. 18.30 och bokningsknappen." />
+</p>
+
+<img src="src/assets/images/readme/icons/ocr.svg" width="21" align="absmiddle" alt="" /> **Förbered ett platsbesök** Kopiera tiden för fredagens möte med OCR offline. Zooma sedan in på kartan för att läsa av höjderna.
+
+<p align="center">
+  <img src="src/assets/images/readme/macos/offline-ocr.en.png" width="380" alt="OCR offline i macOS läser ut att gruppen samlas vid norra porten på fredag kl. 09.15." />
+  <img src="src/assets/images/readme/macos/image-viewer.en.png" width="380" alt="Förstorad karta på Mac med värdena 118,2 och 124,5 mellan höjdkurvorna." />
+</p>
+
+<p align="center">
+  <sub>Se detaljer <a href="src/assets/images/real/macos/pinned-image.en.webp">Fäst</a> · <a href="src/assets/images/real/macos/capture-annotation.en.webp">Markeringar</a> · <a href="src/assets/images/real/macos/offline-ocr.en.webp">OCR&nbsp;offline</a> · <a href="src/assets/images/real/macos/image-viewer.en.png">Bildredigerare</a></sub>
+</p>
 
 ### Linux
 
