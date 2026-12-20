@@ -212,6 +212,13 @@ for (const locale of locales) {
   assert(download.includes('href="#backup-download"'), prefix + ': backup download jump link');
   for (const html of [home, download]) {
     assert(html.includes(`href="${backupUrl}"`), prefix + ': version-independent Quark Drive backup link');
+    for (const [link] of html.matchAll(/<a\b[^>]*data-release-asset="[^"]+"[^>]*>/g)) {
+      const version = link.match(/\/releases\/download\/v?(\d+\.\d+\.\d+)\//)?.[1];
+      assert(
+        version && version.localeCompare('8.4.6', 'en', { numeric: true }) >= 0,
+        `${locale}: expected v8.4.6 or later, got ${link.match(/href="([^"]+)"/)?.[1]}`
+      );
+    }
     const appImageHref = html.match(/<a\b[^>]*href="([^"]+)"[^>]*data-release-asset="linux"/)?.[1];
     assert(appImageUrl.test(appImageHref), prefix + ': AppImage link');
   }

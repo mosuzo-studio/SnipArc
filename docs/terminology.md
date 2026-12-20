@@ -15,7 +15,7 @@
 - 产品名称 SnipArc；适用于 Windows、macOS 和 Linux 的截图与标注工具 / screenshot and annotation tool for Windows, macOS and Linux；Qt 原生实现。
 - 支持 Windows 10 / 11（x64）以及 macOS 15.0 或更新版本（Intel 与 Apple Silicon）。首个面向用户的 macOS 版本为 v8.4.0。平台要求与打包方式依据 SnipArc 提交 `c6a4c458` 的 `macos/README.md` 和打包脚本。
 - 分发名称：Windows 安装版 / Windows installer（EXE）、Windows 便携版 / Windows portable（7z）、macOS 通用安装包 / macOS Universal DMG（Intel x86_64 与 Apple Silicon arm64 共用）、Linux 版 / Linux（x86_64 AppImage）。
-- 下载 Windows 版 / Download for Windows、下载 macOS 版 / Download for macOS 和下载 Linux 版 / Download for Linux 对应安装包直链。所有下载 / All downloads 导向平台选择页；前往 GitHub 下载页 / View downloads on GitHub 打开发行列表。按包型优先使用最新稳定版的正式附件，查询失败时使用 v8.4.4 附件。
+- 下载 Windows 版 / Download for Windows、下载 macOS 版 / Download for macOS 和下载 Linux 版 / Download for Linux 对应安装包直链。所有下载 / All downloads 导向平台选择页；前往 GitHub 下载页 / View downloads on GitHub 打开发行列表。按包型优先使用最新稳定版的正式附件，查询失败时使用已核验的 [v8.4.6 正式附件](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.6)。
 - Linux 版支持 Wayland 和 X11 / supports Wayland and X11。面向满足运行要求的各 Linux 发行版提供同一个 x86_64 AppImage，兼容基线为 Ubuntu 24.04 x86_64，依据应用仓库的《SnipArc Linux 移植计划》和 Linux 发行说明。依据 [v8.4.2 发布说明](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.2)，Linux 支持在 X11 和 Wayland 下截图、标注、复制、保存及贴图，可在没有系统托盘时使用控制窗口。Wayland 支持手动长截图，X11 可选取顶层窗口，GNOME Wayland 可通过选装扩展选取顶层窗口。主要测试环境为 Ubuntu 26.04 GNOME Wayland。
 - 夸克网盘下载 / Download from Quark Drive 在首页和下载详情页均指向历次发布下载包的汇总分享页。用户进入 SnipArc 文件夹后可按版本查找所需的下载包。
 - 官网访问统计 / Website analytics 指通过自托管 Umami 统计官网页面浏览和下载链接点击。下载链接点击次数不代表安装包下载完成次数。
