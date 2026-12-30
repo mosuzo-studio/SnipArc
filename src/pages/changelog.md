@@ -6,6 +6,19 @@ showReleaseDates: true
 
 Check the [download page](/download) for available packages.
 
+## v8.4.7
+
+- **Save the highlighted area without clicking first.** When the outline matches a window or control, press `Ctrl+Shift+S` on Windows or Linux, or `⇧⌘S` on macOS. Use `Ctrl+S` or `⌘S` for Save As.
+- **Resize pinned images** by dragging an edge or corner. Press `Esc` while dragging to restore the previous size and position.
+- **Customize the toolbar** with five sizes from 80% to 125% and a choice of Lightweight or Classic icons. Your button layout stays the same.
+- **Silent recognition** lets you select text directly on a screenshot without opening the results panel. Enable **Extract text automatically after capture**, then select **Silent recognition** under **Recognition mode**.
+- Hide the tray or menu bar icon and keep using the capture shortcut. Assign a shortcut to **Open settings** or launch SnipArc again to open Preferences. New settings and prompts are available in all 15 interface languages.
+- **Windows** HDR screenshots retain more highlight detail when shared in sRGB. The first capture detects SnipArc windows more reliably. Offline OCR requires the Offline AI components.
+- **macOS** Capturing a pinned image excludes its shadow and preserves odd pixel dimensions on Retina displays. Color is more consistent across previews, pinned images, and exported PNGs. OCR uses Apple Vision.
+- **Linux** The Linux preview supports X11 and Wayland and includes offline OCR for English and Simplified Chinese. The Wayland multi-monitor preview saves at the original resolution, and newly authorized shortcuts work without a restart.
+
+[Download v8.4.7](https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.7)
+
 ## v8.4.6
 
 - **More arrows** now offers the same controls in screenshots, pinned images, and the built-in image editor. Open it from a preset to start with a tapered arc. The panel remembers your custom start, shaft, and end.

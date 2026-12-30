@@ -68,6 +68,19 @@ for (const locale of locales) {
     const id = version.replaceAll('.', '');
     return changelog.split(`<h2 id="${id}">${version}</h2>`)[1]?.split('<h2')[0];
   };
+  if (hasBilingualReleaseNotes) {
+    const release847 = releaseSection('v8.4.7');
+    assert(release847?.includes('>2026-12-30</time>'), locale + ': v8.4.7 release date');
+    assert(
+      release847.includes('href="https://github.com/mosuzo-studio/SnipArc/releases/tag/v8.4.7"'),
+      locale + ': v8.4.7 download'
+    );
+    assert.equal((release847.match(/<a\b/g) || []).length, 1, locale + ': one v8.4.7 download link');
+    assert(!release847.includes('**'), locale + ': v8.4.7 emphasis rendered');
+    for (const label of ['Windows', 'macOS', 'Linux', 'X11', 'Wayland', 'Ctrl+Shift+S', '⇧⌘S']) {
+      assert(release847.includes(label), locale + ': v8.4.7 coverage of ' + label);
+    }
+  }
   const release846 = releaseSection('v8.4.6');
   assert(release846?.includes('>2026-12-20</time>'), locale + ': v8.4.6 release date');
   assert(
@@ -215,8 +228,8 @@ for (const locale of locales) {
     for (const [link] of html.matchAll(/<a\b[^>]*data-release-asset="[^"]+"[^>]*>/g)) {
       const version = link.match(/\/releases\/download\/v?(\d+\.\d+\.\d+)\//)?.[1];
       assert(
-        version && version.localeCompare('8.4.6', 'en', { numeric: true }) >= 0,
-        `${locale}: expected v8.4.6 or later, got ${link.match(/href="([^"]+)"/)?.[1]}`
+        version && version.localeCompare('8.4.7', 'en', { numeric: true }) >= 0,
+        `${locale}: expected v8.4.7 or later, got ${link.match(/href="([^"]+)"/)?.[1]}`
       );
     }
     const appImageHref = html.match(/<a\b[^>]*href="([^"]+)"[^>]*data-release-asset="linux"/)?.[1];
